@@ -1,0 +1,6 @@
+group,routes,trips,median_headway,median_kmh,vehicle_km
+City and other,90,5969,23.0,19.5,140103.9
+Express (X),9,709,20.0,22.1,23722.7
+Intercity (E),14,1044,27.8,27.4,56838.9
+Metro feeder (F),65,4533,20.0,19.2,70242.3
+Night (N),2,53,,30.2,2965.5

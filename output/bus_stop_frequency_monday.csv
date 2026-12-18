@@ -1,0 +1,2653 @@
+stop_id,day_departures,am_departures_per_hour,routes,stop_name,lat,lon
+921101,1133,74.5,12,Rashidiya Bus Station Parking (Non Stop),25.2,55.4
+238102,888,56.5,17,"Satwa, Masjid 2",25.2,55.3
+460001,867,54.5,16,"Satwa, Post Office",25.2,55.3
+112001,748,43.5,16,Naif Intersection 1,25.3,55.3
+112002,719,41.0,16,Naif Intersection 2,25.3,55.3
+459001,712,42.0,13,"Satwa, Masjid 1",25.2,55.3
+114001,712,42.0,16,"Burj Nahar, Intersection 1",25.3,55.3
+501001,679,41.0,12,"Satwa, Clinic",25.2,55.3
+114002,658,38.5,15,"Burj Nahar, Intersection 2",25.3,55.3
+202101,649,40.0,17,Sharaf DG Metro Bus Stop 1-1,25.3,55.3
+882002,632,42.5,9,NMC Hospital 2,25.3,55.4
+302101,611,42.5,7,"Al Nahda 1, Terminus 2",25.3,55.4
+202102,602,33.0,16,Sharaf DG Metro Bus Stop 1-2,25.3,55.3
+882001,597,39.5,9,NMC Hospital 1,25.3,55.4
+406001,576,36.0,15,Rolla,25.3,55.3
+392001,576,36.0,15,Raffa 1,25.3,55.3
+407001,574,29.0,15,Nahda Street,25.3,55.3
+234102,574,29.0,15,Raffa 2,25.3,55.3
+961508,573,35.0,12,Rashidiya Bus Station Arrival,25.2,55.4
+108001,551,31.5,12,Khaleej Road,25.3,55.3
+885001,539,37.0,8,"Al Qusais, Public Transport Depot 1",25.3,55.4
+131102,538,30.0,12,Max Metro Bus Stop Landside 2,25.2,55.3
+884001,525,34.0,7,Dubai Carmel School 1,25.3,55.4
+376501,514,32.0,12,Union Metro Bus Stop 1-1,25.3,55.3
+198102,513,30.5,9,Al Nahda  Metro Bus Stop 2,25.3,55.4
+327001,509,27.0,10,"Muhaisnah 4, FEWA-1",25.3,55.4
+186001,501,26.5,11,Dnata 1,25.3,55.3
+165101,497,30.5,5,"Al Quoz, Al Khail Gate 1",25.1,55.3
+461001,488,30.0,8,Max Metro Bus Stop Seaside,25.2,55.3
+312101,485,33.5,6,Al Maaref Private School,25.3,55.4
+280101,485,33.5,6,"Al Nahda 1, DEWA-1",25.3,55.4
+388001,481,29.5,13,Four Point Sheraton Hotel1,25.3,55.3
+136001,479,26.0,11,Al Nakhal,25.3,55.3
+137002,477,25.0,10,Al Nakhal 1-2,25.3,55.3
+455002,477,31.0,8,Hana Center 2,25.2,55.3
+458002,471,30.5,9,"Satwa, Roundabout 2",25.2,55.3
+631001,467,28.0,10,Queen Palace Factory 1,25.2,55.2
+163002,462,26.0,9,"Abu Hail, Clinic 2",25.3,55.3
+784001,453,23.0,7,Parco Hypermarket,25.0,55.1
+228102,452,26.5,10,City Centre Metro Bus Stop 2-1,25.3,55.3
+451501,452,27.0,8,ADCB Metro Bus Stop Seaside,25.2,55.3
+453002,449,28.0,7,"Hudheiba, Turnoff 2",25.2,55.3
+454001,449,27.0,7,"Hoot, Eppco",25.2,55.3
+186002,442,25.0,10,Dnata 2,25.3,55.3
+166101,441,28.0,5,"Al Quoz, Al Khail Gate 2",25.1,55.3
+311101,441,26.0,7,"Al Quoz, Latifa Bint Hamdan Street 1",25.2,55.2
+572001,441,25.5,7,Khaleej Times 1,25.2,55.2
+211901,440,21.5,2,Onpassive Bus Terminus 2,25.2,55.2
+388002,433,23.0,12,Four Point Sheraton Hotel 2,25.3,55.3
+203201,433,23.0,12,Sharaf DG Metro Bus Stop 3-1,25.3,55.3
+540101,427,25.5,6,"Al Quoz, Al Khail Gate Entrance 1",25.1,55.2
+791502,426,22.0,4,"Sharjah, Al Jubail Bus Station 2",25.4,55.4
+167101,416,25.0,10,Galadari Printing & Publishing 1,25.2,55.2
+280102,411,28.5,5,"Al Nahda 1, DEWA-2",25.3,55.4
+286202,409,23.0,8,"Muhaisnah 4, 76th Street 2",25.3,55.4
+376502,403,22.0,9,Union Metro Bus Stop 1-2,25.3,55.3
+255501,403,27.0,8,"International City, Civil Defence1",25.2,55.4
+332002,402,21.5,8,Emirates Housing 2,25.3,55.4
+321501,401,25.5,8,"International City, Post office 1",25.2,55.4
+139102,401,26.0,8,"International City, Rivera Dreams Apartments 1-2",25.2,55.4
+324501,401,25.5,8,"International City, CBD Buildings",25.2,55.4
+633502,400,21.5,8,"Muhaisnah 4, New Housing 2",25.3,55.4
+426002,399,24.0,9,Karama Ent. 2,25.2,55.3
+391002,397,21.0,9,Department of Ports & Customs 2,25.3,55.3
+658001,395,23.0,8,Interchange 4-1,25.1,55.2
+808501,394,25.5,5,Business Bay Metro Bus Stop Seaside,25.2,55.3
+466101,392,24.5,5,"Al Quoz, Al Khail Gate 3",25.1,55.3
+603501,392,21.5,6,Danube Metro Bus Stop Landside,25.0,55.1
+455001,389,24.0,7,Hana Center 1,25.2,55.3
+925001,384,21.0,4,DAFZA,25.3,55.4
+237102,384,22.0,8,Al Wasl University 2,25.2,55.3
+504002,380,23.5,8,"Satwa, Square 2",25.2,55.3
+422001,379,22.0,8,Al Wasl University 1,25.3,55.3
+400001,379,22.5,9,BurJuman Metro Bus Stop 2-1,25.3,55.3
+506002,379,23.0,8,Khadri Masjid 2,25.2,55.3
+423001,379,22.0,8,Central Post Office 1,25.2,55.3
+359502,378,22.0,9,Russian International School 2,25.3,55.4
+290002,375,23.0,8,Ministry of Information 2,25.3,55.4
+197102,375,23.5,8,Stadium Metro Bus Stop 2,25.3,55.4
+257101,374,25.5,4,"Al Nahda 1, Mai Tower",25.3,55.4
+335001,372,20.0,7,"Dubai Taxi Corparation, Main Office 3",25.3,55.4
+286201,370,21.5,7,"Muhaisnah 4, 76th Street 1",25.3,55.4
+232001,370,20.5,8,"Garhoud, Intersection 1",25.3,55.3
+163001,370,20.0,7,"Abu Hail, Clinic 1",25.3,55.3
+417001,369,23.5,7,Department of Health 1,25.2,55.3
+138101,367,22.5,7,ADCB Metro Bus Stop Landside,25.2,55.3
+143002,367,22.5,9,Maktoum Road 2,25.3,55.3
+144002,367,22.0,9,Etisalat Head Office 2,25.3,55.3
+228001,367,19.5,7,Mahlab School 1,25.3,55.3
+788001,365,18.5,6,Jebel Ali Industrial Area 11,25.0,55.1
+303501,365,27.0,7,"Al Nahda 1, Burj Al Noor 1",25.3,55.4
+785001,365,18.5,6,Qaser Al Kabayel Center,25.0,55.1
+510502,364,21.0,8,New Dawn Private School 2,25.3,55.4
+195101,364,21.0,8,Gold Souq Bus Station External,25.3,55.3
+453001,362,21.5,6,"Hudheiba, Turnoff 1",25.2,55.3
+464101,362,17.5,6,"Airport Terminal 2, Departure",25.3,55.4
+144001,361,19.5,8,Etisalat Head Office 1,25.3,55.3
+143001,361,19.5,8,Maktoum Road 1,25.3,55.3
+290001,361,21.0,9,Ministry of Information 1,25.3,55.4
+391001,360,21.0,8,Department of Ports & Customs 1,25.3,55.3
+156001,358,17.0,8,"Muhaisnah 2, Masjid Hamad Abdul Karim 1",25.3,55.4
+377001,358,17.0,8,"Muhaisnah 2, Al Shirawi Labour Camp 1",25.3,55.4
+960001,357,25.5,6,"Ras Al Khor, Terminus 1",25.2,55.3
+270001,354,18.5,6,"Airport Terminal 2, Arrival",25.3,55.4
+161002,353,20.5,8,"Hor Al Anz, Turnoff 2",25.3,55.3
+658002,352,21.0,7,Interchange 4-2,25.1,55.2
+424001,351,23.0,7,"Karama, Dubai Municipality Center 1",25.2,55.3
+424002,349,20.5,7,"Karama, Dubai Municipality Center 2",25.2,55.3
+156002,348,20.0,8,"Muhaisnah 2, Masjid Hamad Abdul Karim 2",25.3,55.4
+377002,348,20.0,8,"Muhaisnah 2, Al Shirawi Labour Camp 2",25.3,55.4
+359501,345,21.0,8,Russian International School 1,25.3,55.4
+887002,343,19.0,7,Galadari Driving School 2,25.3,55.4
+641501,342,22.0,5,"Dubai Festival City, Festival Centre 1",25.2,55.4
+196501,337,23.0,5,"Al Nahda, The Sheffeild Private School 1",25.3,55.4
+189001,336,16.0,7,Flame Intersection 1,25.3,55.3
+883001,336,23.0,5,Sahara Center 1,25.3,55.4
+344001,335,24.5,3,Al Qusais Industrial Area 2 Terminus,25.3,55.4
+188001,334,17.5,7,Clock Tower Roundabout 1,25.3,55.3
+312502,333,23.5,6,"Al Nahda, Madina Super Market 2",25.3,55.4
+228002,332,18.0,6,Mahlab School 2,25.3,55.3
+123501,330,21.0,11,Oud Metha Road 2-1,25.2,55.3
+505001,330,20.5,6,Bada'a,25.2,55.3
+633501,328,18.0,7,"Muhaisnah 4, New Housing 1",25.3,55.4
+288001,322,18.0,8,"Al Nahda, Shabab Alahli Club 1",25.3,55.4
+197101,322,18.5,8,Stadium Metro Bus Stop 1,25.3,55.4
+332001,321,17.5,7,Emirates Housing 1,25.3,55.4
+978001,321,18.0,4,"Al Quoz, Emirates Housing Al Khail Gate 2",25.1,55.3
+525101,321,18.0,4,"Al Quoz, Gargash Construction Accommodation 2",25.1,55.3
+953001,320,23.5,5,"Ras Al Khor, Tawoon Trans.",25.2,55.4
+114501,320,20.5,6,Manama Road 4-1,25.2,55.4
+150501,320,21.0,6,"International City, Greece 1",25.2,55.4
+325501,319,20.5,6,"Al Nahda, Canary Bldg 1",25.3,55.4
+954001,317,23.5,5,"Ras Al Khor, Mega Star Trdg.",25.2,55.4
+259502,316,17.0,6,"Dubai Studio City, Operation Office 2",25.0,55.3
+458001,315,20.5,6,"Satwa, Roundabout 1",25.2,55.3
+427001,314,18.0,9,Broadcast Interchange,25.2,55.3
+321101,313,20.0,4,"Dubai Outsource City, Al Shiba Complex",25.1,55.4
+305001,311,18.5,7,Damascus Road 1-1,25.3,55.4
+323001,311,17.5,7,Damascus Road 3-1,25.3,55.4
+233001,311,18.0,7,Cargo Village,25.3,55.3
+304002,309,18.0,7,Dubai Grand Hotel 2,25.3,55.4
+294001,309,16.5,7,Al Khulafaa Al Rashideen Boys School 1,25.3,55.4
+110001,309,17.5,8,Hyatt Regency Hotel,25.3,55.3
+621002,308,16.0,3,"Al Quoz, New Housing Junction 2",25.1,55.2
+311102,308,15.0,3,"Al Quoz, Latifa Bint Hamdan Street 2",25.2,55.2
+319501,307,20.0,6,"International City, Dragon Mart 1-1",25.2,55.4
+352501,307,16.5,6,Public Transport Agency 1,25.3,55.4
+889001,301,19.5,4,"Nahda 1, Enoc",25.3,55.4
+334001,301,15.5,6,"Muhaisnah 2, Entrance 1",25.3,55.4
+885002,300,22.5,4,"Al Qusais, Public Transport Depot 2",25.3,55.4
+884002,300,22.0,4,Dubai Carmel School 2,25.3,55.4
+504001,300,17.5,6,"Satwa, Square 1",25.2,55.3
+506001,300,18.0,6,Khadri Masjid 1,25.2,55.3
+883002,300,22.0,4,Sahara Center 2,25.3,55.4
+492101,299,25.5,6,Bay Square 1,25.2,55.3
+779001,299,16.5,7,Grand HyperMarket B-1,25.0,55.1
+123502,297,18.5,10,Oud Metha Road 2-2,25.2,55.3
+334002,297,17.5,6,"Muhaisnah 2, Entrance 2",25.3,55.4
+781001,296,14.5,5,Landmark Group 1,25.0,55.1
+400002,296,18.0,7,BurJuman Metro Bus Stop 2-2,25.3,55.3
+432001,294,17.5,7,Centre Point Shopping Centre 1,25.2,55.3
+488002,294,17.5,5,Hassa Bint Al Murr Masjid 2,25.2,55.2
+510501,294,19.5,7,New Dawn Private School 1,25.3,55.4
+430001,292,19.5,7,"Umm Hurair, Road 2",25.2,55.3
+954501,291,16.0,3,Equiti Metro Bus Stop Landside 1,25.1,55.2
+199001,288,17.5,7,City Centre Metro Bus Stop 1-1,25.3,55.3
+266501,288,19.5,4,Silicon Oasis HQ 2,25.1,55.4
+101502,286,14.5,3,"Al Quoz, AST Company 2",25.1,55.2
+445001,286,18.0,10,Oud Metha Road 1-1,25.2,55.3
+624002,286,14.5,3,Oasis Village 2,25.1,55.2
+973001,284,13.0,7,Amssar Wood Manufacturing 1,25.0,55.1
+510002,282,18.0,6,"Wasl, Emirates Bank 2",25.2,55.3
+782001,282,14.0,4,Al Khaleej Al Madina Supermarket 1,25.0,55.1
+783001,282,14.0,4,Nuzul labour Accommodation 1,25.0,55.1
+234001,281,15.5,6,Emirates Airlines Headquarters 1,25.2,55.4
+199102,281,17.0,7,Dubai Airport Free Zone Metro Bus Stop 2,25.3,55.4
+423002,280,14.5,6,Central Post Office 2,25.2,55.3
+235001,280,17.0,5,Emirates Metro Bus Stop 1,25.2,55.4
+630002,280,13.5,3,Emirates Gas Factory 2,25.1,55.2
+140001,277,13.5,6,Salah Al Din Metro Bus Stop 1,25.3,55.3
+304001,276,14.5,6,Dubai Grand Hotel 1,25.3,55.4
+734001,276,13.5,6,"Ibn Battuta, Food Court 3",25.0,55.1
+238001,274,16.0,5,Mawakeb School 1,25.2,55.4
+657001,274,16.0,6,Classic Crystal 1,25.1,55.2
+300002,274,18.5,3,"Dubai Outsource City, Royal Bank of Scotland 2",25.1,55.4
+313502,273,19.5,5,"Al Nahda, 12 St 2",25.3,55.4
+500002,273,16.0,6,"Jumeirah, Post Office 2",25.2,55.3
+212001,272,20.5,2,Onpassive Bus Terminus 1,25.2,55.2
+544501,271,13.0,4,Airport Terminal 3,25.2,55.4
+303502,270,19.0,5,"Al Nahda 1, Burj Al Noor 2",25.3,55.4
+546502,270,16.0,4,DIP Metro Bus Stop 2,25.0,55.2
+782002,270,13.5,6,Al Khaleej Al Madina Supermarket 2,25.0,55.1
+238002,270,16.5,5,Mawakeb School 2,25.2,55.4
+134002,269,16.5,6,Islamic Institute 2,25.3,55.3
+638002,268,14.5,3,"Khaleej, Metal Coating 2",25.1,55.2
+639002,268,13.5,3,Rostamani Steel Mills 2,25.1,55.2
+632002,268,14.5,3,Majid Industries 2,25.1,55.2
+999002,268,13.5,3,Joton Paints 2,25.1,55.2
+643002,268,13.5,3,ETA Steel Works 2,25.1,55.2
+640002,268,13.5,3,Bartawi Camps 2,25.1,55.2
+637002,268,14.0,3,Emirates Industries 2,25.1,55.2
+644002,268,14.0,3,Emirates Printing Press 2,25.1,55.2
+188002,267,15.0,5,Clock Tower Roundabout 2,25.3,55.3
+161001,267,16.5,6,"Hor Al Anz, Turnoff 1",25.3,55.3
+325002,266,15.0,6,Al Qusais Industrial Area 2,25.3,55.4
+156501,265,16.0,6,Beirut Road 1,25.3,55.4
+209102,263,14.5,9,Oud Metha Metro Bus Stop 2,25.2,55.3
+325502,261,21.0,6,"Al Nahda, Canary Bldg 2",25.3,55.4
+312501,261,20.5,6,"Al Nahda, Madina Super Market 1",25.3,55.4
+440001,260,15.0,6,Rashid Hospital Roundabout 1,25.2,55.3
+618002,259,16.0,6,Speedwell Decor 2,25.1,55.2
+313001,259,13.5,5,"Al Twar 4, Qutami Al Suweidi Masjid 1",25.3,55.4
+961503,259,13.5,8,Rashidiya Bus Station Gate 3,25.2,55.4
+409002,259,15.0,4,Sheikh Rashid Road Intersection 2,25.2,55.3
+410001,259,15.5,4,"Dubai Real Estate, Headquarters",25.3,55.3
+305002,259,14.0,6,Damascus Road 1-2,25.3,55.4
+323002,259,14.5,6,Damascus Road 3-2,25.3,55.4
+326001,259,12.5,5,Technical School 1,25.3,55.4
+259501,258,13.5,6,"Dubai Studio City, Operation Office 1",25.0,55.3
+443001,258,14.0,4,British Council 1,25.2,55.3
+316501,255,18.5,4,"International City, Morocco 1",25.2,55.4
+318501,255,18.5,4,"International City, China 2-1",25.2,55.4
+445002,255,15.5,9,Oud Metha Road 1-2,25.2,55.3
+331001,253,15.0,5,Oxford School 1,25.3,55.4
+107101,247,11.0,5,"Sharjah, King Faisal Road, Jumbo-Sony 1",25.3,55.4
+422501,247,10.5,5,"Sharjah, King Faisal Road, Adnoc Petrol Station 1",25.3,55.4
+106101,247,10.0,5,"Sharjah, King Faisal Road, Old Gold Souq",25.3,55.4
+104101,247,12.0,5,"Sharjah, Al Wahda Rd, Al Wahda Center 2-1",25.3,55.4
+102101,247,12.0,5,"Sharjah, Al Wahda Road, City Center 1",25.3,55.4
+509002,247,14.5,5,Rehabilitation Center 2,25.2,55.3
+507002,247,15.5,5,"Satwa, Road 2",25.2,55.3
+103101,247,12.0,5,"Sharjah, Al Wahda Rd, Subway 1-1",25.3,55.4
+509001,246,14.5,5,Rehabilitation Center 1,25.2,55.3
+507001,246,14.5,5,"Satwa, Road 1",25.2,55.3
+508001,246,14.5,5,Bilal Bin Ribah School,25.2,55.3
+556501,246,13.0,5,"Airport Terminal 1, External Parking",25.2,55.3
+276101,245,15.0,3,"DIP, Madina Supermarket Terminus",25.0,55.2
+703501,244,15.5,3,"Al Qusais Industrial Area 3, Masjid Mustaqeem 1",25.3,55.4
+887001,244,13.5,5,Galadari Driving School 1,25.3,55.4
+401001,244,15.0,7,BurJuman Metro Bus Stop 3-1,25.3,55.3
+511102,244,19.5,5,XL Tower 2,25.2,55.3
+548102,244,19.0,5,Lillian Tower 2,25.2,55.3
+552102,244,19.5,5,U BORA Tower 2,25.2,55.3
+866001,243,13.0,5,"Muhaisnah 1, Intersection 1",25.3,55.4
+173102,241,14.0,3,Dunes Village 2,25.0,55.2
+866002,241,12.0,5,"Muhaisnah 1, Intersection 2",25.3,55.4
+875001,241,12.0,5,Tunis Road 1,25.3,55.4
+983001,238,11.5,4,Dubai Investment Park 1,25.0,55.2
+803002,238,18.0,5,"Ras Al Khor, Veg. Mkt. 2",25.2,55.4
+487001,238,13.5,5,Mercato Shopping Mall 1,25.2,55.3
+484001,237,14.5,5,Century Plaza 2,25.2,55.3
+487002,237,15.0,5,Mercato Shopping Mall 2,25.2,55.3
+482002,237,14.5,5,"Jumeirah, Grand Masjid 2",25.2,55.3
+665002,236,12.0,4,National Cement Corporation Staff Accommodation 2,25.1,55.2
+237001,236,14.0,4,Dubai Municipality Garage 1,25.2,55.4
+664002,236,12.0,4,7 Up Staff Accommodation 2,25.1,55.2
+352502,235,14.0,5,Public Transport Agency 2,25.3,55.4
+322001,235,13.5,5,Damascus Road 2-1,25.3,55.4
+783002,235,11.5,5,Nuzul labour Accommodation 2,25.0,55.1
+615002,234,11.0,2,"Honda, Training Center 2",25.1,55.2
+496101,234,19.0,5,Coral Tower 1,25.2,55.3
+493101,234,18.5,5,Canal Views Hotel Apartments 1,25.2,55.3
+162501,233,11.5,6,"International City, Post office 2",25.2,55.4
+150502,233,11.5,6,"International City, Greece 2",25.2,55.4
+255502,233,12.0,6,"International City, Civil Defence2",25.2,55.4
+510001,232,13.5,5,"Wasl, Emirates Bank 1",25.2,55.3
+237002,232,15.0,4,Dubai Municipality Garage 2,25.2,55.4
+235002,232,15.0,4,Emirates Metro Bus Stop 2,25.2,55.4
+401002,232,15.0,7,BurJuman Metro Bus Stop 3-2,25.3,55.3
+363502,231,17.0,4,MAN Motors 2,25.3,55.4
+136101,231,15.0,4,Emirates Tower Metro Bus Stop Seaside,25.2,55.3
+163501,231,12.5,3,Lulu Village 1,25.3,55.4
+152001,231,12.5,6,Al Bakhit Center 1,25.3,55.3
+498001,230,13.0,5,Police Training School,25.2,55.3
+500001,230,13.5,5,"Jumeirah, Post Office 1",25.2,55.3
+801002,230,18.0,5,"Ras Al Khor, Ducamz - 2-2",25.2,55.4
+452102,230,14.0,5,"Dubai Festival City, Marks & Spencer 2",25.2,55.4
+167102,229,10.5,2,Galadari Printing & Publishing 2,25.2,55.2
+631002,229,10.5,2,Queen Palace Factory 2,25.2,55.2
+503010,228,16.0,1,"Satwa, Bus Station 10",25.2,55.3
+326501,227,17.0,4,"Al Nahda, Motawa Building 1",25.3,55.4
+879002,226,13.5,4,Ministry Of Human Resources & Emiratisation 2,25.3,55.4
+878002,226,13.0,4,Emirates Driving Institute 2,25.3,55.4
+302501,226,20.0,5,"Al Nahda 1, Terminus 1",25.3,55.4
+877002,226,13.5,4,Sheikh Rashid Colony 1-2,25.3,55.4
+172501,223,14.5,4,Dragon Mart 2 External,25.2,55.4
+305502,221,15.5,4,"Al Nahda 1, Zaafranah 2",25.3,55.4
+338001,221,17.0,4,East Height Towers Entrance G,25.2,55.3
+600102,221,13.5,5,"Sports City, ICC Headquarter 2",25.0,55.2
+433002,219,13.0,6,Karama 1-2,25.2,55.3
+704501,219,14.5,1,"Al Qusais Industrial Area 3, Terminus",25.3,55.4
+311501,219,14.0,4,"Al Nahda, 19A Street 1",25.3,55.4
+435002,219,13.0,6,Karama 2-2,25.2,55.3
+101003,219,14.0,1,Stadium Bus Station 3,25.3,55.4
+509102,218,14.5,4,South Ridge Tower 2,25.2,55.3
+292001,218,13.5,5,"Al Twar, Union Cooperative Society",25.3,55.4
+425002,218,13.5,6,Schools Health Center 2,25.2,55.3
+142002,218,11.5,5,Abu Baker Al Siddique Road 2,25.3,55.3
+537002,218,13.5,5,"Wasl Road, Box Park 2-2",25.2,55.2
+607102,218,14.5,4,Burj View central Tower 2,25.2,55.3
+425001,217,12.0,6,Schools Health Center 1,25.2,55.3
+803001,217,14.5,6,"Ras Al Khor, Veg. Mkt. 1",25.2,55.4
+209101,217,13.5,8,Oud Metha Metro Bus Stop 1,25.2,55.3
+752501,217,10.5,5,Capital Hotel 1,25.2,55.3
+435001,216,14.0,6,Karama 2-1,25.2,55.3
+216001,216,11.5,5,"Wuhaida, Road 1",25.3,55.4
+433001,216,14.0,6,Karama 1-1,25.2,55.3
+452002,215,12.0,5,Etihad Museum 2,25.2,55.3
+752502,215,10.5,5,Capital Hotel 2,25.2,55.3
+448002,215,10.5,5,Hudheiba 2,25.2,55.3
+456001,214,9.5,5,2nd December Street  1,25.2,55.3
+137001,214,11.0,5,Al Nakhal 1-1,25.3,55.3
+157502,213,14.0,5,Beirut Road 2-2,25.3,55.4
+536001,213,13.0,4,"Wasl Road, Box Park 1-1",25.2,55.3
+391201,213,11.5,5,Department of Ports & Customs 3,25.3,55.3
+546501,213,12.0,3,DIP Metro Bus Stop 1,25.0,55.2
+456002,212,11.0,5,2nd December Street 2,25.2,55.3
+103102,212,13.0,4,"Sharjah, Al Wahda Rd, Subway 1-2",25.3,55.4
+102102,212,13.0,4,"Sharjah, Al Wahda Road, City Center 2",25.3,55.4
+104102,212,13.0,4,"Sharjah, Al Wahda Rd, Al Wahda Center 2-2",25.3,55.4
+107102,212,13.5,4,"Sharjah, King Faisal Road, Jumbo-Sony 2",25.3,55.4
+422502,212,13.5,4,"Sharjah, King Faisal Road, Adnoc Petrol Station 2",25.3,55.4
+804002,211,15.5,4,"Ras Al Khor, Veg. Mkt. Union Coop. Society 2",25.2,55.4
+549001,211,13.5,4,City Walk 1,25.2,55.3
+158501,211,16.0,3,Dubai Textile City Main Gate,25.2,55.4
+547102,210,15.5,4,Lake Central Tower 2,25.2,55.3
+441503,209,17.5,3,Dubai Mall Metro Bus Stop Landside 3,25.2,55.3
+317501,208,15.0,4,"International City, China 3-1",25.2,55.4
+468001,207,12.0,6,Latifa Hospital,25.2,55.3
+499001,207,13.5,4,"Safa, Emarat Petrol Stn.",25.2,55.3
+969501,207,12.5,4,"Al Barsha Heights, Mashael Building 1",25.1,55.2
+536002,207,13.5,4,"Wasl Road, Box Park 1-2",25.2,55.2
+215124,207,10.0,1,Etisalat Bus Station 24,25.3,55.4
+486001,206,12.0,4,Jumeirah St.Dubai Islamic Bank 1,25.2,55.3
+488001,206,12.0,4,Hassa Bint Al Murr Masjid 1,25.2,55.2
+470002,206,12.5,7,"Wasl, Wasl Club 2",25.2,55.3
+485001,206,12.0,4,Beach Center 1,25.2,55.3
+513501,205,13.0,6,Dubai Courts 1,25.2,55.3
+198101,204,13.0,5,Al Nahda  Metro Bus Stop 1,25.3,55.4
+253101,204,15.0,4,Silicon Oasis North Park 1,25.1,55.4
+149001,204,10.5,3,"International City, Dragon Mart 2",25.2,55.4
+485002,204,12.5,4,Beach Center 2,25.2,55.3
+486002,204,12.5,4,Jumeirah St.Dubai Islamic Bank 2,25.2,55.3
+254101,204,15.0,4,Silicon Oasis SIT Tower 1,25.1,55.4
+343001,202,12.0,2,"Al Qusais Industrial Area, Terminus 1",25.3,55.4
+286101,202,10.5,3,"Muhaisnah 4, Jamal Building 1",25.3,55.4
+648501,202,11.0,3,"Muhaisnah 4, Lootah Building 1",25.3,55.4
+130101,202,12.5,3,Dubai Internet City Metro Bus Stop Landside 1,25.1,55.2
+101008,201,10.0,1,Stadium Bus Station 8,25.3,55.4
+472501,201,12.0,2,Baniyas Square Metro Bus Stop,25.3,55.3
+511501,201,14.0,4,Silicon Oasis HQ 1,25.1,55.4
+141501,201,9.0,2,"Abu Dhabi, Central Bus Station 1",24.5,54.4
+313501,200,17.5,5,"Al Nahda, 12 St 1",25.3,55.4
+226102,200,9.5,4,"Muraqqabat, Police Station 2",25.3,55.3
+411102,200,15.0,2,E311 Road 2 (Non Stop),25.2,55.4
+213102,200,10.0,4,Reef Mall 2,25.3,55.3
+393001,198,11.5,4,Silicon Oasis High Bay 1,25.1,55.4
+400501,198,10.0,4,Algeria Street 5-1,25.3,55.4
+796002,196,14.5,5,Ras Al Khor 4-2,25.2,55.3
+793002,196,15.0,5,Ras Al Khor 2-2,25.2,55.3
+299501,196,11.0,4,"Dubai Outsource City, Arab Company 1",25.1,55.4
+286001,195,12.0,2,Arabian Orchard Complex A-1,25.0,55.2
+287001,195,11.5,2,Arabian Orchard Complex B-1,25.0,55.2
+213101,195,10.5,5,Reef Mall 1,25.3,55.3
+411101,195,15.0,2,E311 Road 1 (Non Stop),25.2,55.4
+289001,195,11.5,2,Arabian Orchard Complex C-1,25.0,55.2
+291001,195,11.5,2,Arabian Orchard Complex D-1,25.0,55.2
+972001,194,8.0,5,Dutco 1,25.0,55.1
+804001,193,12.0,5,"Ras Al Khor, Veg. Mkt. Union Coop. Society 1",25.2,55.4
+799001,193,14.5,5,Ras Al Khor 7-1,25.2,55.4
+599501,193,13.0,2,Life Pharmacy Metro Bus Stop Seaside 2,25.0,55.1
+797001,193,14.0,5,Ras Al Khor 5-1,25.2,55.3
+285001,193,10.5,3,"Al Twar 1, Emarat Pertol Stn-Al Mawred 1",25.3,55.4
+793001,193,14.0,5,Ras Al Khor 2-1,25.2,55.3
+796001,193,13.5,5,Ras Al Khor 4-1,25.2,55.3
+185101,193,13.5,4,"Al Nahda, Park 2",25.3,55.4
+134001,191,12.5,4,Islamic Institute 1,25.3,55.3
+662001,190,11.0,3,Gold & Diamond Park 1,25.1,55.2
+502002,190,14.5,4,"Hudheiba, Road 2",25.2,55.3
+132002,190,11.5,4,"Hor Al Anz, Roundabout 2",25.3,55.3
+324001,190,10.5,4,Damascus Road 4-1,25.3,55.4
+133002,190,11.5,4,Rasheed Road 2,25.3,55.3
+130201,190,12.5,2,Dubai Internet City Metro Bus Stop Seaside,25.1,55.2
+432002,190,11.0,4,Centre Point Shopping Centre 2,25.2,55.3
+548101,189,17.0,4,Lillian Tower 1,25.2,55.3
+552101,189,16.0,4,U BORA Tower 1,25.2,55.3
+549101,189,15.5,4,Mayfair Residency 1,25.2,55.3
+546101,189,15.0,4,Fairview Residency 1,25.2,55.3
+492002,189,12.0,4,Iranian Hospital 2,25.2,55.3
+493002,189,11.5,4,"Wasl, Park 2",25.2,55.3
+511101,189,16.0,4,XL Tower 1,25.2,55.3
+297001,188,9.5,4,"Al Twar 4, Al Qusais Police Station 1",25.3,55.4
+314102,188,13.5,3,Business Bay Metro Bus Stop Landside 2,25.2,55.3
+240001,188,14.5,5,"Rashidiya, Village",25.2,55.4
+243001,188,13.5,5,"Rashidiya, Civil Defence 1",25.2,55.4
+877001,187,10.5,4,Sheikh Rashid Colony 1-1,25.3,55.4
+132001,187,13.0,4,"Hor Al Anz, Roundabout 1",25.3,55.3
+666002,187,9.5,3,Atlas Marine Service 2,25.1,55.2
+101005,187,13.0,1,Stadium Bus Station 5,25.3,55.4
+197002,187,10.5,4,Abu Hail Center 2,25.3,55.3
+297002,186,10.5,4,"Al Qusais, Police Station 2",25.3,55.4
+327002,186,10.5,4,"Muhaisnah 4, FEWA-2",25.3,55.4
+313002,186,10.5,4,"Al Qusais, Qutami Al Suweidi Masjid 2",25.3,55.4
+326002,186,11.0,4,Technical School 2,25.3,55.4
+210101,186,10.0,4,"Al Qusais, Civil Defence Intersection",25.3,55.4
+947001,185,13.5,5,Waha Community Center 1,25.2,55.4
+158001,185,11.5,4,"Deira, Abu Hail Park 4 1",25.3,55.3
+231502,184,8.5,4,Al Arouba Street 2,25.2,55.2
+322002,183,10.5,4,Damascus Road 2-2,25.3,55.4
+903001,183,13.0,5,Nadd Al Hamar Park 1,25.2,55.4
+567503,183,10.5,2,Mall of the Emirates Bus Station 3,25.1,55.2
+977501,181,11.5,4,Trade Center Metro Bus Stop,25.2,55.3
+227102,181,10.0,4,"Deira, Abu Hail Park 4 2",25.3,55.3
+484002,181,9.0,4,Century Plaza 1,25.2,55.3
+452001,181,9.0,4,Etihad Museum 1,25.2,55.3
+481001,181,9.0,4,"Jumeirah, Grand Masjid 1",25.2,55.3
+513001,181,12.0,4,Durrah Tower,25.2,55.3
+512001,181,11.0,4,White Crown Tower,25.2,55.3
+966001,180,11.5,5,Aden Street 1,25.2,55.3
+515001,180,12.0,4,Rostamani Tower,25.2,55.3
+369001,180,9.0,2,"Muhaisnah 2, 7th Street-1",25.3,55.4
+100101,179,8.0,3,"Sharjah, Ithihad Road, Ansar Mall 1",25.3,55.4
+101101,179,8.5,3,"Sharjah, Ithihad Road - Al Safeer Mall 1",25.3,55.4
+150001,178,9.0,4,The Center 1,25.3,55.3
+121101,178,8.5,3,"Muhaisnah 2, Bu Haleeba Contracting Camp 1",25.3,55.4
+657002,177,10.0,4,Classic Crystal 2,25.1,55.2
+325001,177,10.0,4,Al Qusais Industrial Area 1,25.3,55.4
+366002,176,9.0,5,"Mirdiff, Private School 2",25.2,55.4
+551102,176,12.5,3,The Binary Tower 2,25.2,55.3
+446001,176,12.0,7,Wafi City 1,25.2,55.3
+495102,176,12.0,3,Clover Bay Tower 2,25.2,55.3
+966501,175,3.5,5,"Rashidiya, Street 38",25.2,55.4
+149101,173,10.5,3,"Muhaisnah 4, Awqaf Housings 1",25.3,55.4
+522601,173,10.5,4,Silicon Oasis Emirates Building 1,25.1,55.4
+150101,173,11.0,3,Oxford School Gate 4 1,25.3,55.4
+935001,171,11.0,5,Dubai Polo Club,25.2,55.3
+409001,171,9.5,3,Sheikh Rashid Road Intersection 1,25.2,55.3
+315501,171,12.5,3,"International City, Lake Entrance 1",25.2,55.4
+573001,170,10.0,4,Oasis Center 1,25.2,55.2
+622002,170,11.0,4,"Shirawi, Scania 2",25.2,55.2
+243102,170,11.0,4,Bosch Center 2,25.2,55.2
+136501,170,10.0,4,"Al Quoz, Al Futtaim Motors",25.2,55.2
+242102,170,11.0,4,Marine Center 2,25.2,55.2
+723002,170,8.0,3,"Jumeirah Beach Residence 2, Landside",25.1,55.1
+180101,170,11.0,4,Memorial Plaza,25.3,55.3
+496102,170,13.5,4,Coral Tower 2,25.2,55.3
+120001,170,11.0,4,"Deira, Beniyas Square 1",25.3,55.3
+493102,170,13.5,4,Canal Views Hotel Apartments 2,25.2,55.3
+492102,170,13.5,4,Bay Square 2,25.2,55.3
+962002,169,12.0,4,Ras Al Khor 9-2,25.2,55.4
+795001,169,11.5,4,Ras Al Khor 3-1,25.2,55.3
+794001,169,11.0,4,"Ras Al Khor, Customs",25.2,55.3
+792001,169,11.5,4,Ras Al Khor 1-1,25.2,55.3
+805002,169,12.5,4,"Ras Al Khor, Used Cars Exb. 1-2",25.2,55.4
+806001,169,10.5,4,"Ras Al Khor, Used Cars Exb. 2",25.2,55.4
+807001,169,12.5,4,"Ras Al Khor, Used Cars Exb. 3",25.2,55.4
+798001,169,11.5,4,Ras Al Khor 6-1,25.2,55.3
+795002,169,12.0,4,Ras Al Khor 3-2,25.2,55.3
+555502,168,9.0,3,Dubai Contracting Labour Camp 2,25.0,55.2
+197501,168,12.5,4,"Al Nahda, Zuleikha Hospital 1",25.3,55.4
+500502,168,9.0,3,Seven Seas Steel Industries 2,25.0,55.2
+554502,168,9.0,3,Insulite Block Factory 2,25.0,55.2
+373501,168,10.0,4,Union Metro Bus Stop 3-1,25.3,55.3
+252502,166,9.5,4,Wild Wadi 2,25.1,55.2
+608001,166,9.0,4,Umm Suqeim 1-1,25.2,55.2
+122101,166,7.5,3,"Muhaisnah 2, Grand City Mall 1",25.3,55.4
+490001,166,9.0,4,Rashid Al Hadees Masjid 1,25.2,55.2
+567002,166,9.5,4,"Jumeirah 3, Masjid 2",25.2,55.2
+592001,166,9.0,4,Abu Manara Masjid,25.2,55.2
+648001,166,9.0,4,Burj Al Arab Hotel 1,25.1,55.2
+647001,166,9.0,4,Maharba Masjid 1,25.1,55.2
+564001,166,10.0,4,Majlis Al Ghoreifa 1,25.2,55.2
+252501,166,9.0,4,Wild Wadi 1,25.1,55.2
+608002,166,9.0,4,Umm Suqeim 1-2,25.2,55.2
+609001,166,9.5,4,"Umm Suqeim, Library 1",25.2,55.2
+564002,166,9.5,4,Majlis Al Ghoreifa 2,25.2,55.2
+609002,166,9.0,4,"Umm Suqeim, Library 2",25.2,55.2
+533002,166,9.5,4,Hilton Beach Club 2,25.2,55.2
+566002,166,9.5,4,Saeed Majid Bil Yoha Masjid 2,25.2,55.2
+566001,166,9.5,4,Saeed Majid Bil Yoha Masjid 1,25.2,55.2
+567001,166,9.0,4,"Jumeirah 3, Masjid 1",25.2,55.2
+535001,166,9.0,4,Rashid Bin Bakhait Masjid 1,25.2,55.2
+201101,166,11.0,4,Al Ghubaiba Metro Bus Stop,25.3,55.3
+535002,166,9.0,4,Rashid Bin Bakhait Masjid 2,25.2,55.2
+594001,166,9.0,4,Abdallah Mleih Masjid,25.2,55.2
+590002,166,9.5,4,Dubai Offshore Sailing Club 2,25.2,55.2
+590001,166,9.0,4,Dubai Offshore Sailing Club 1,25.2,55.2
+648002,166,9.5,4,Burj Al Arab Hotel 2,25.1,55.2
+647002,166,9.5,4,Maharba Masjid 2,25.1,55.2
+610001,166,9.5,4,"Umm Suqeim, Park 1",25.1,55.2
+610002,166,9.0,4,"Umm Suqeim, Park 2",25.1,55.2
+593001,166,9.5,4,"Umm Suqeim, Dubai Municipality Center 1",25.2,55.2
+591002,166,9.5,4,"Manara, Enoc 2",25.2,55.2
+109001,166,10.0,4,Murar Jadeed 1,25.3,55.3
+490002,166,9.0,4,Rashid Al Hadees Masjid 2,25.2,55.2
+607001,166,9.5,4,Saeed Bin Huzeim Masjid 1,25.2,55.2
+607002,166,9.0,4,Saeed Bin Huzeim Masjid 2,25.2,55.2
+591001,166,9.0,4,"Manara, Enoc 1",25.2,55.2
+593002,166,9.0,4,"Umm Suqeim, Dubai Municipality Center 2",25.2,55.2
+314103,165,11.0,2,Business Bay Metro Bus Stop Landside 3,25.2,55.3
+205002,165,8.0,4,"Hamriya, Port 2",25.3,55.3
+253102,164,10.5,3,Silicon Oasis North Park 2,25.1,55.4
+254102,164,11.0,3,Silicon Oasis SIT Tower 2,25.1,55.4
+735502,164,11.0,3,Silicon Oasis Al Waha Masjid 2,25.1,55.4
+342502,164,10.5,3,Silicon Oasis SP Oasis 2,25.1,55.4
+123005,164,7.0,1,Union Bus Station 5,25.3,55.3
+653102,163,8.5,3,"Dubai Production City, Centrium Tower 2",25.0,55.2
+157501,163,10.0,3,Beirut Road 2-1,25.3,55.4
+151001,163,8.5,4,"Muraqqabat, Police Station 1",25.3,55.3
+442001,163,9.0,5,Rashid Hospital,25.2,55.3
+607101,162,12.5,3,Burj View central Tower 1,25.2,55.3
+800001,162,11.5,5,"Ras Al Khor, Ducamz - 1-1",25.2,55.4
+509101,162,12.5,3,South Ridge Tower 1,25.2,55.3
+549002,162,9.0,3,City Walk 2,25.2,55.3
+467002,161,10.5,4,World Trade Centre Hotel 2,25.2,55.3
+353501,161,10.0,3,"Al Nahda 1, Burj Al Nahda 1",25.3,55.4
+305501,161,10.0,3,"Al Nahda 1, Zaafranah 1",25.3,55.4
+248501,161,10.0,3,"Al Nahda 1, Masjid Rada 1",25.3,55.4
+360001,161,10.0,3,"Al Nahda 1, Al Banai 1",25.3,55.4
+360002,160,10.5,3,"Al Nahda 1, Al Banai 2",25.3,55.4
+248502,160,11.0,3,"Al Nahda 1, Masjid Rada 2",25.3,55.4
+353502,160,11.0,3,"Al Nahda 1, Burj Al Nahda 2",25.3,55.4
+465101,160,8.5,2,Oud Metha Metro Bus Stop Terminus,25.2,55.3
+363501,159,9.0,3,MAN Motors 1,25.3,55.4
+467001,159,9.5,4,World Trade Centre Hotel 1,25.2,55.3
+220102,158,9.0,4,"Deira, Fish Roundabout 2",25.3,55.3
+493001,158,11.0,3,"Wasl, Park 1",25.2,55.3
+331501,157,9.5,3,Bits Pilani 1,25.1,55.4
+331602,157,9.5,3,University of Birmingham Dubai 2,25.1,55.4
+255102,157,9.0,3,Manipal University 2,25.1,55.4
+140002,157,8.5,3,Salah Al Din Metro Bus Stop 2,25.3,55.3
+333502,157,9.0,3,Dubai Academic City 2-2,25.1,55.4
+266101,157,9.5,3,DE MONTFORT University Dubai Campus 1,25.1,55.4
+595501,156,10.0,2,Globalink Westar Shipping Company,25.0,55.1
+447001,156,8.5,4,Al Mina Road 1,25.2,55.3
+255101,156,10.5,3,Manipal University 1,25.1,55.4
+733001,156,10.0,3,"Jebel Ali Free Zone, Roundabout 12-A",25.0,55.1
+331601,156,10.5,3,University of Birmingham Dubai 1,25.1,55.4
+333501,156,10.0,3,Dubai Academic City 2-1,25.1,55.4
+448001,156,7.5,4,Hudheiba 1,25.2,55.3
+200101,156,11.0,4,Al Qusais Metro Bus Stop 1,25.3,55.4
+658101,156,13.5,3,"Ras Al Khor, Samari Residency",25.2,55.4
+121501,156,12.5,2,Dubai Textile City,25.2,55.4
+331502,156,10.5,3,Bits Pilani 2,25.1,55.4
+330501,156,10.5,3,Dubai Outsource City 4-1,25.1,55.4
+266102,156,10.5,3,DE MONTFORT University Dubai Campus 2,25.1,55.4
+652002,155,10.0,3,TV Relay Station 2,25.1,55.2
+614002,155,10.0,3,Thanaya Junction 2,25.1,55.2
+654002,155,10.0,3,Umm Sheif 2,25.1,55.2
+612002,155,9.5,3,"Wasl, Road 6-2",25.1,55.2
+613002,155,9.5,3,"Wasl, Road 7-2",25.1,55.2
+447002,155,7.0,4,Al Mina Road 2,25.2,55.3
+522101,155,13.0,3,Volante Dubai Tower 1,25.2,55.3
+599002,155,9.5,3,"Ghadeer, Emarat 2",25.2,55.2
+624001,155,9.0,4,Oasis Village 1,25.1,55.2
+600002,155,10.0,3,"Safa, Veterinary Clinic 2",25.1,55.2
+878001,155,9.0,4,Emirates Driving Institute 1,25.3,55.4
+331701,155,10.0,1,University of Dubai,25.1,55.4
+503009,154,6.5,1,"Satwa, Bus Station 9",25.2,55.3
+494101,154,10.5,3,Clayton Residency 1,25.2,55.3
+114502,153,8.0,4,Manama Road 4-2,25.2,55.4
+408001,153,9.5,3,"Mankhool, Standard Chartered Bank 1",25.3,55.3
+408002,153,9.0,3,"Mankhool, Standard Chartered Bank 2",25.3,55.3
+503502,153,9.5,2,"The Green Community, East Gate Entrance 2",25.0,55.2
+502502,153,9.5,2,"The Green Community, West Gate Entrance 2",25.0,55.2
+205101,153,8.0,4,Abu Baker Al Siddique Metro Bus Stop 1,25.3,55.3
+170001,153,8.5,4,Dubai Scout Mission 1,25.3,55.3
+160002,152,8.5,3,Ittehad School 2,25.3,55.3
+600101,152,9.0,4,"Sports City, ICC Headquarter 1",25.0,55.2
+417002,151,8.5,3,Department of Health 2,25.2,55.3
+231501,151,7.5,3,Al Arouba Street 1,25.2,55.2
+203001,151,9.0,3,Abu Hail Road 1,25.3,55.3
+547101,151,12.5,3,Lake Central Tower 1,25.2,55.3
+956001,151,11.5,4,"Ras Al Khor, Rahmani Trdg.",25.2,55.4
+345502,151,9.0,3,Vegetable Market 2,25.2,55.4
+159001,150,9.0,3,Hamriya Shopping Center 1,25.3,55.3
+206101,150,8.0,4,Abu Baker Al Siddique Metro Bus Stop 2,25.3,55.3
+506502,150,9.0,2,"Dubai Lagoon, Nibras International School 2",25.0,55.2
+170002,150,8.0,4,Dubai Scout Mission 2,25.3,55.3
+528102,150,9.0,2,"The Green Community, AA Building 2",25.0,55.2
+207102,150,8.0,4,Al Jadeed Bakery 2,25.3,55.3
+961509,149,11.5,2,Rashidiya Bus Station Gate 9,25.2,55.4
+483001,149,7.5,3,Jumeirah Centre,25.2,55.3
+702101,149,11.0,3,Dubai Fountain Street 1,25.2,55.3
+414002,149,11.5,3,"Mankhool, Center Point 2",25.2,55.3
+133001,148,10.0,3,Rasheed Road 1,25.3,55.3
+662002,147,7.5,3,Gold & Diamond Park 2,25.1,55.2
+101009,147,14.0,1,Stadium Bus Station 9,25.3,55.4
+294002,147,8.5,4,Al Khulafaa Al Rashideen Boys School 2,25.3,55.4
+285002,147,8.0,3,"Al Twar 1, Emarat Pertol Stn-Al Mawred 2",25.3,55.4
+502001,147,11.0,3,"Hudheiba, Road 1",25.2,55.3
+568001,147,9.5,3,"Al Wasl Road, Ferdous Building 1",25.2,55.2
+262502,147,7.5,2,"Ajman, Al Musallah Bus Station",25.4,55.4
+236001,146,7.5,4,Gulf & Safa Dairies 1,25.2,55.4
+800002,146,10.5,4,"Ras Al Khor, Ducamz - 1-2",25.2,55.4
+961504,145,10.5,3,Rashidiya Bus Station Gate 4,25.2,55.4
+216002,145,8.5,4,"Wuhaida, Road 2",25.3,55.4
+172101,145,9.0,3,Pace Food Stuff Trading 1,25.0,55.2
+175101,145,8.5,3,Dubai Pearl Gypsum Industries 1,25.0,55.2
+802001,145,11.5,4,"Ras Al Khor, Comm. Complex 1",25.2,55.4
+173101,145,9.0,3,Dunes Village 1,25.0,55.2
+273001,144,7.5,4,Traffic Police Department 1,25.3,55.4
+273002,144,7.0,4,Traffic Police Department 2,25.3,55.4
+859001,144,8.5,3,"Al Quoz, Dubai Center Driving School 1",25.1,55.2
+507501,144,8.5,3,"Dubai Lagoon, Ewan Residence 1",25.0,55.2
+278101,144,8.5,3,Dubai Lagoon 1,25.0,55.2
+597002,143,8.5,3,Falcon House 2,25.2,55.2
+596002,143,8.5,3,"Wasl, Rawdhat Al Abraar Masjid 2",25.2,55.2
+595002,143,9.0,3,"Wasl, Road 4-2",25.2,55.2
+520101,143,8.5,3,Dubai Lagoon 2,25.0,55.2
+172102,143,8.0,3,Pace Food Stuff Trading 2,25.0,55.2
+507502,143,8.5,3,"Dubai Lagoon, Ewan Residence 2",25.0,55.2
+598002,143,8.5,3,"Wasl, Road 5-2",25.2,55.2
+569001,143,9.0,3,"Safa, Shoping Center 1",25.2,55.2
+568002,143,9.0,3,"Al Wasl Road, Ferdous Building 2",25.2,55.2
+570002,143,9.0,3,"Safa, Spinneys 2",25.2,55.2
+101102,142,8.0,2,"Sharjah, Ithihad Road - Al Safeer Mall 2",25.3,55.4
+638501,142,7.0,2,"Muhaisnah 2, 6th Street",25.3,55.4
+122001,142,7.0,2,"Muhaisnah 2, Medical Centre",25.3,55.4
+215121,142,7.0,1,Etisalat Bus Station 21,25.3,55.4
+617001,142,6.5,2,"Muhaisnah 2, Pioneer Labour Camp 1",25.3,55.4
+100102,142,8.5,2,"Sharjah, Ithihad Road, Ansar Mall 2",25.3,55.4
+567501,142,7.0,2,Mall of the Emirates Bus Station 1,25.1,55.2
+620001,142,7.0,2,"Muhaisnah 2, Gargash Labour Camp",25.3,55.4
+374001,142,6.5,2,"Muhaisnah 2, Madina Supermarket 2",25.3,55.4
+263501,142,7.0,2,"Muhaisnah 2, Galadari Labour Camp 1",25.3,55.4
+348501,141,7.0,2,"Hamriya Port, Control Tower 1",25.3,55.3
+640501,141,9.0,3,"Dubai Festival City, IKEA1",25.2,55.4
+203101,141,7.5,3,Sharaf DG Metro Bus Stop 2-1,25.3,55.3
+289501,141,7.5,2,"Muhaisnah 2, Madina Supermarket 1",25.3,55.4
+121102,141,7.5,2,"Muhaisnah 2, Bu Haleeba Contracting Camp 2",25.3,55.4
+122102,141,7.5,2,"Muhaisnah 2, Grand City Mall 2",25.3,55.4
+263502,141,7.5,2,"Muhaisnah 2, Galadari Labour Camp 2",25.3,55.4
+617002,141,7.0,2,"Muhaisnah 2, Pioneer Labour Camp 2",25.3,55.4
+370001,141,7.0,2,"Muhaisnah 2, 7th Street-2",25.3,55.4
+371001,141,7.5,2,"Muhaisnah 2, Al Ghandi Labour Camp",25.3,55.4
+888802,140,13.0,2,Dubai Mall Bus Stop 2,25.2,55.3
+148002,140,7.5,4,Hamarain Center 2,25.3,55.3
+324002,140,8.0,3,Damascus Road 4-2,25.3,55.4
+629001,140,8.5,3,Telaa Tech Industrial 1,25.1,55.2
+152002,140,7.5,4,Al Bakhit Center 2,25.3,55.3
+346501,139,8.0,4,Emirates Engineering 1,25.3,55.4
+674001,139,7.5,3,Al Quoz Depot 1,25.1,55.2
+148001,139,7.5,4,Hamarain Center 1,25.3,55.3
+647101,139,7.5,3,"Airport Terminal 1, External",25.2,55.4
+426501,138,7.0,4,"Mirdiff, 20D Street",25.2,55.4
+636001,138,7.5,3,"Hilton Jumeirah Hotel, Accomodation",25.1,55.2
+801001,138,9.0,4,"Ras Al Khor, Ducamz - 2-1",25.2,55.4
+244102,138,8.0,3,"Al Quoz, Emirates Glass 2",25.1,55.2
+179104,137,7.5,2,"Al Quoz, Bus Station 4",25.1,55.2
+397501,137,8.0,3,Union Metro Bus Stop 2-1,25.3,55.3
+173501,137,7.5,3,"Al Quoz, T. Choithram Stores 1",25.1,55.2
+611102,137,11.0,2,Business Bay 2 Bus Station 2,25.2,55.3
+184101,137,8.5,2,"Al Nahda, Park 1",25.3,55.4
+216501,137,11.5,2,Avanti Tower,25.2,55.3
+215501,137,11.5,2,Capital Golden Tower,25.2,55.3
+677001,137,7.5,3,"Al Quoz, Emirates Glass 1",25.1,55.2
+675001,137,7.0,3,Habtoor Equipment Corporation 1,25.1,55.2
+626001,137,7.5,3,"Qumaish Cont, Labour Camp 1",25.1,55.2
+625002,137,7.5,3,"Ahmadya Cont., Labour Camp 2",25.1,55.2
+120002,136,8.0,3,"Deira, Beniyas Square 2",25.3,55.3
+567504,136,11.0,1,Mall of the Emirates Bus Station 4,25.1,55.2
+258502,136,7.0,3,Media City Tram Bus Station 2,25.1,55.2
+545102,136,10.5,3,Empire Heights Towers 2,25.2,55.3
+385044,136,10.5,1,Al Ghubaiba Bus Station 44,25.3,55.3
+256105,135,7.5,1,Al Jafiliya Bus Station 5,25.2,55.3
+202001,135,7.5,3,"Abu Hail, Masjid 1",25.3,55.3
+483102,135,8.0,2,"International City, Persia M03-2",25.2,55.4
+552001,134,7.5,3,"Emarat, Headquarters",25.2,55.3
+125502,134,10.0,2,Kuwait Road 2,25.3,55.3
+432501,133,8.0,1,Dubai Production City,25.0,55.2
+378002,133,8.0,1,"Al Qusais, Bus Station 2",25.3,55.4
+880001,133,7.0,3,Dubai Womens College 1,25.3,55.4
+366001,132,7.0,4,"Mirdiff, Private School 1",25.2,55.4
+972501,132,8.0,3,"Al Barsha Heights, Saleh Bin Lahej Building 1",25.1,55.2
+199101,132,8.5,3,Dubai Airport Free Zone Metro Bus Stop 1,25.3,55.4
+524501,132,7.0,4,Uptown Mirdif 1,25.2,55.4
+971501,132,7.5,3,"Al Barsha Heights, Ramee Guestline Hotel 1",25.1,55.2
+209201,131,7.0,1,Oud Metha Bus Station 1,25.2,55.3
+969502,131,7.0,3,"Al Barsha Heights, Mashael Building 2",25.1,55.2
+549501,131,9.0,3,"Al Quoz, Bin Hindi 2",25.2,55.2
+361001,131,11.5,2,"Al Nahda 1, Fatma Mohammad Masjid 1",25.3,55.4
+888806,131,6.5,1,Dubai Mall Bus Stop 6,25.2,55.3
+545101,130,10.0,3,Empire Heights Towers 1,25.2,55.3
+135101,130,8.0,3,"Al Barsha Heights, Mazoon Hotel & Apartments 1",25.1,55.2
+229102,130,6.5,3,"Abu Hail, Masjid 2",25.3,55.3
+705002,129,5.0,4,"Jebel Ali Gardens, Turnoff 2",25.0,55.1
+201002,129,5.5,3,"Abu Hail, Roundabout 2",25.3,55.3
+100010,129,7.5,1,Gold Souq Bus Station 10,25.3,55.3
+121001,129,7.5,3,"Deira, Taxi Station 1",25.3,55.3
+113102,128,6.5,3,"Dubai Production City, City Centre Meaisem 2",25.0,55.2
+602102,128,7.0,3,"Sports City, Dubai Cricket Stadium 2",25.0,55.2
+516001,128,9.0,2,Silicon Oasis Axiom 1,25.1,55.4
+904502,128,6.5,3,"Dubai Production City, The Crescent, Tower 2",25.0,55.2
+605102,128,6.5,3,"Sports City, Victory Heights West Gate 2",25.0,55.2
+603102,128,7.0,3,"Sports City, Dubai Sports City Offices 2",25.0,55.2
+601102,128,7.0,3,"Sports City, Victory Heights East Gate 2",25.0,55.2
+604102,128,7.5,3,"Sports City, Golf Tower 2",25.0,55.2
+189002,128,6.0,3,Flame Intersection 2,25.3,55.3
+201001,127,7.0,3,"Abu Hail, Roundabout 1",25.3,55.3
+143502,127,11.0,2,Silicon Oasis Masjid 2,25.1,55.4
+474001,127,9.0,2,"Jaddaf, Police Officers Club",25.2,55.3
+519002,127,8.5,3,"Wasl, Masjid 2",25.2,55.3
+205001,127,7.0,3,"Hamriya, Port 1",25.3,55.3
+520002,127,8.5,3,"Wasl, School 2",25.2,55.3
+530102,126,7.5,3,Union Residence 2,25.0,55.2
+283501,126,7.0,2,"Al Quoz, Emirates Post Office 1",25.1,55.2
+248101,126,8.5,2,Belhasa Driving Center,25.2,55.3
+207301,126,8.0,2,"Al Jaddaf, Binghatti Avenue 1",25.2,55.3
+238502,125,7.0,3,Naif Park 2,25.3,55.3
+491001,125,7.5,3,Mahboubi Clinic 1,25.2,55.3
+281001,125,8.5,2,"Al Quoz, Cement Factory",25.2,55.2
+411001,125,6.5,2,Rais Center,25.3,55.3
+879001,125,7.0,3,Ministry Of Human Resources & Emiratisation 1,25.3,55.4
+133501,125,6.5,2,"Al Quoz, Clinical Pathology Services 1",25.1,55.2
+378008,125,8.0,1,"Al Qusais, Bus Station 8",25.3,55.4
+955001,124,9.0,3,"Ras Al Khor, Aya Trdg.",25.2,55.4
+233502,124,7.0,3,"Infotech, Dubai Internet City 2",25.1,55.2
+957001,124,9.0,3,"Ras Al Khor, Areej Trdg.",25.2,55.4
+737501,123,7.0,3,"Al Badia, Hillside Village A-1",25.2,55.4
+452201,123,6.5,3,"Dubai Festival City, Holiday Inn",25.2,55.4
+639501,123,6.5,3,"Dubai Festival City, Marks & Spencer 1",25.2,55.4
+421002,123,7.0,4,"Karama, Commercial Center 2",25.2,55.3
+864502,123,7.0,3,"Al Badia Residence 1&8, A2-2",25.2,55.4
+191501,123,8.5,2,Al Barsha A-1,25.1,55.2
+684001,123,9.0,2,Dubai American Academy 1,25.1,55.2
+551502,122,7.0,3,Sobha Contracting Labour Camp 2,25.0,55.2
+687002,122,8.5,2,Silicon Oasis Avenue Mall 2,25.1,55.4
+552502,122,6.5,3,Depa Contracting Labour Camp 2,25.0,55.2
+659502,122,8.5,2,Silicon Oasis Arch Building 2,25.1,55.4
+556001,122,8.0,3,"Safa, Lufthansa 1",25.2,55.3
+341502,122,8.5,2,Silicon Oasis Palace Tower 2,25.1,55.4
+664101,122,5.0,2,"Al Maktoum International Airport, Arrivals",24.9,55.2
+267502,122,8.0,2,Silicon Oasis Silicon Park 2,25.1,55.4
+190502,121,8.0,2,"Al Barsha, Lulu Supermarket 2",25.1,55.2
+503012,121,6.0,1,"Satwa, Bus Station 12",25.2,55.3
+191502,121,8.0,2,Al Barsha A-2,25.1,55.2
+457001,120,5.5,3,Jumeirah Rotana Hotel 1,25.2,55.3
+509501,120,5.5,5,Grand Mini Mall,25.0,55.1
+161502,120,8.0,1,Deira City Center Bus Station 2,25.3,55.3
+207101,120,6.5,3,Al Jadeed Bakery 1,25.3,55.3
+231001,120,6.5,2,Bustan Rotana Hotel 1,25.2,55.3
+342501,119,9.5,2,Silicon Oasis SP Oasis 1,25.1,55.4
+341501,119,9.0,2,Silicon Oasis Palace Tower 1,25.1,55.4
+447102,119,10.0,2,Al Noor Building 2,25.3,55.4
+681002,119,6.5,3,King Salman Bin Abdulaziz Al Saud Street 3-2,25.1,55.2
+682001,119,6.5,3,Dubai College 1,25.1,55.2
+680002,119,6.5,3,King Salman Bin Abdulaziz Al Saud Street 2-2,25.1,55.2
+194501,119,7.0,3,"Sheikh Zayed Service Rd, Coral Boutique Hotel 1",25.1,55.2
+314101,119,11.5,2,Business Bay Metro Bus Stop Landside 1,25.2,55.3
+679001,119,6.5,3,King Salman Bin Abdulaziz Al Saud Street 1-1,25.1,55.2
+678002,119,7.0,3,Madinat Jumeirah 2,25.1,55.2
+678001,119,7.0,3,Madinat Jumeirah 1,25.1,55.2
+608501,119,7.0,2,Lucy Switchgear 1,25.0,55.1
+659501,119,9.5,2,Silicon Oasis Arch Building 1,25.1,55.4
+623501,119,7.0,2,Pharma Care 1,25.0,55.1
+267501,119,8.5,2,Silicon Oasis Silicon Park 1,25.1,55.4
+598501,119,7.0,2,Inter Equipment Company 1,25.0,55.1
+290501,119,8.5,2,Silicon Oasis RAK Bank Headquarter,25.1,55.4
+680001,119,6.5,3,King Salman Bin Abdulaziz Al Saud Street 2-1,25.1,55.2
+679002,119,7.0,3,King Salman Bin Abdulaziz Al Saud Street 1-2,25.1,55.2
+682002,119,6.5,3,Dubai College 2,25.1,55.2
+691001,119,6.5,3,"Villas Complex, Tecom",25.1,55.2
+735501,119,9.5,2,Silicon Oasis Al Waha Masjid 1,25.1,55.4
+681001,119,6.5,3,King Salman Bin Abdulaziz Al Saud Street 3-1,25.1,55.2
+687001,119,8.5,2,Silicon Oasis Avenue Mall 1,25.1,55.4
+551101,118,9.0,2,The Binary Tower 1,25.2,55.3
+124001,118,6.5,3,"Deira, Beniyas Road 1",25.3,55.3
+103001,118,6.5,3,"Al Ras, Public Library",25.3,55.3
+126002,118,6.5,3,Al Sabkha Marine Bus Stop 2,25.3,55.3
+186101,118,6.5,3,Al Ras Metro Bus Stop 1,25.3,55.3
+495101,118,9.0,2,Clover Bay Tower 1,25.2,55.3
+608502,118,7.0,2,Lucy Switchgear 2,25.0,55.1
+104001,118,6.5,3,Emirates NBD-1,25.3,55.3
+105001,118,6.5,3,"Deira, Old Souq 1",25.3,55.3
+623502,118,7.0,2,Pharma Care 2,25.0,55.1
+598502,118,7.0,2,Inter Equipment Company 2,25.0,55.1
+169002,118,6.0,3,"Hor Al Anz, Mashreq Bank 2",25.3,55.3
+261001,117,6.0,4,"Rashidiya, Emarat Petrol Station",25.2,55.4
+101501,117,7.0,3,"Al Quoz, AST Company 1",25.1,55.2
+260002,117,5.5,4,Rashidiya 1-2,25.2,55.4
+250001,117,6.5,4,"Rashidiya, Police Station 1",25.2,55.4
+722002,117,5.5,3,"Jumeirah Beach Residence 1, Landside",25.1,55.1
+641002,117,5.5,3,"Mina Al Siyahi, Le Meridien Hotel 2",25.1,55.1
+642002,117,5.0,3,"Jumeirah, Royal Meridian 2",25.1,55.1
+650001,116,7.0,2,"Wasl Road, Enoc 1",25.1,55.2
+612001,116,8.0,2,"Wasl, Road 6-1",25.1,55.2
+337502,116,7.0,2,Al Ghurair University 3-2,25.1,55.4
+598001,116,7.5,2,"Wasl, Road 5-1",25.2,55.2
+595001,116,7.5,2,"Wasl, Road 4-1",25.2,55.2
+337501,116,7.5,2,Al Ghurair University 3-1,25.1,55.4
+336502,116,7.0,2,Al Ghurair University 2-2,25.1,55.4
+597001,116,7.5,2,Falcon House 1,25.2,55.2
+903506,116,7.5,1,Ibn Battuta Bus Station 6,25.0,55.1
+652001,116,8.0,2,TV Relay Station 1,25.1,55.2
+389001,116,6.5,2,Silicon Oasis Lagoon,25.1,55.4
+654001,116,7.0,2,Umm Sheif 1,25.1,55.2
+651001,116,7.5,2,"Umm Suqeim, Etisalat",25.1,55.2
+570001,116,8.0,2,"Safa, Spinneys 1",25.2,55.2
+211001,116,9.0,2,"Muhaisnah 4, Wasl Oasis 2",25.3,55.4
+599001,116,8.0,2,"Ghadeer, Emarat 1",25.2,55.2
+340501,116,7.0,2,Silicon Oasis Lake 1,25.1,55.4
+339502,116,7.0,2,Dubai Mens College 2-2,25.1,55.4
+332501,116,6.0,2,Dubai Academic City 1-1,25.1,55.4
+339501,116,7.0,2,Dubai Mens College 2-1,25.1,55.4
+429002,116,6.5,3,"Umm Hurair, Road 1-2",25.2,55.3
+285501,116,6.5,2,Al Ghurair University Road,25.1,55.4
+614001,116,8.0,2,Thanaya Junction 1,25.1,55.2
+613001,116,8.0,2,"Wasl, Road 7-1",25.1,55.2
+335501,116,7.5,2,Emirates Aviation University 1,25.1,55.4
+351501,116,6.0,3,"Hamriya Port,Sheikh Almar Masjid 1",25.3,55.3
+554501,116,5.0,3,Insulite Block Factory 1,25.0,55.2
+336501,116,7.5,2,Al Ghurair University 2-1,25.1,55.4
+335502,116,6.5,2,Emirates Aviation University 2,25.1,55.4
+596001,116,7.5,2,"Wasl, Rawdhat Al Abraar Masjid 1",25.2,55.2
+600001,116,8.0,2,"Safa, Veterinary Clinic 1",25.1,55.2
+569002,116,8.0,2,"Safa, Shoping Center 2",25.2,55.2
+500501,116,5.0,3,Seven Seas Steel Industries 1,25.0,55.2
+555501,116,5.0,3,Dubai Contracting Labour Camp 1,25.0,55.2
+123008,115,6.5,1,Union Bus Station 8,25.3,55.3
+641001,115,5.5,3,"Mina Al Siyahi, Le Meridien Hotel 1",25.1,55.1
+332502,115,7.5,2,Dubai Academic City 1-2,25.1,55.4
+642001,115,5.0,3,"Jumeirah, Royal Meridian 1",25.1,55.1
+723001,115,5.0,3,"Jumeirah Beach Residence 2, Seaside",25.1,55.1
+722001,115,5.0,3,"Jumeirah Beach Residence 1, Seaside",25.1,55.1
+429001,114,6.5,3,"Umm Hurair, Road 1-1",25.2,55.3
+902001,114,6.0,1,Nadd Al Hamar Terminus,25.2,55.4
+299502,114,7.5,2,"Dubai Outsource City, Arab Company 2",25.1,55.4
+161503,114,8.5,1,Deira City Center Bus Station 3,25.3,55.3
+837601,113,6.5,1,"Al Garhoud, Dubai Autism Center",25.2,55.3
+755002,113,6.0,2,Aster Cedars Hospital 2,25.0,55.1
+844502,113,5.5,3,"Muhaisnah 1, Islamic School 2",25.2,55.4
+844501,113,7.0,3,"Muhaisnah 1, Islamic School 1",25.2,55.4
+730501,112,7.0,2,The Gardens Metro Bus Stop 1,25.0,55.1
+230102,112,6.0,3,Dubai Folklore Theatre 2,25.3,55.3
+650002,112,7.5,2,"Wasl Road, Enoc 2",25.1,55.2
+653001,112,7.5,2,"Umm Suqeim, Junction",25.1,55.2
+160101,112,7.5,2,Discovery Garden 16-1,25.0,55.1
+729501,112,7.0,2,Discovery Garden 14-1,25.0,55.1
+728501,112,7.0,2,Discovery Garden 13,25.0,55.1
+649101,112,6.5,2,Dubai Natural Gas Co Limited,25.0,55.1
+208001,112,6.0,3,"Al Mamzar, Century Mall 1",25.3,55.3
+897001,111,8.5,3,Damac Park Tower 1,25.2,55.3
+702501,111,7.0,1,"Al Qusais Ind Area 3, Atiq Abdullah Flour Mill 1",25.3,55.4
+701501,111,7.0,1,Al Qusais Depot Entrance 1,25.3,55.4
+349001,111,10.0,3,"Ras Al Khor, Ducamz 3",25.2,55.4
+292602,111,7.5,2,Expo 2020 Metro Station 2,25.0,55.1
+895001,111,8.5,3,Novotel Hotel Stop,25.2,55.3
+659101,111,10.0,3,"Ras Al Khor, WTC Residency",25.2,55.4
+567502,110,5.5,1,Mall of the Emirates Bus Station 2,25.1,55.2
+444001,110,6.5,3,Lamcy Plaza 1,25.2,55.3
+441001,110,6.0,3,American Hospital 1,25.2,55.3
+100004,110,5.5,1,Gold Souq Bus Station 4,25.3,55.3
+906001,110,8.0,3,Emirates Tower 2,25.2,55.3
+903503,110,3.0,2,Ibn Battuta Bus Station 3,25.0,55.1
+573203,110,5.5,1,International City Bus Station 3,25.2,55.4
+467101,110,6.0,3,Sunrise City Supermarket 1,25.2,55.3
+268001,109,7.5,2,Umm Hani School 1,25.2,55.4
+262001,109,7.5,2,"Rashidiya, Park 1",25.2,55.4
+267001,109,7.0,2,Rashidiya 2,25.2,55.4
+269001,109,7.5,2,Rashidiya 3,25.2,55.4
+903508,109,5.0,1,Ibn Battuta Bus Station 8,25.0,55.1
+493501,108,5.0,1,Wasl Park Terminus,25.2,55.3
+214501,108,6.0,2,"The Greens, Terminus",25.1,55.2
+567505,108,4.5,1,Mall of the Emirates Bus Station 5,25.1,55.2
+701502,108,7.0,1,Al Qusais Depot Entrance 2,25.3,55.4
+318601,108,5.5,2,"International City, Trafalgar Tower 1",25.2,55.4
+318701,108,6.0,2,"International City, Rivera Dreams Apartments 1-1",25.2,55.4
+702502,108,7.0,1,"Al Qusais Ind Area 3, Atiq Abdullah Flour Mill 2",25.3,55.4
+703502,108,7.0,1,"Al Qusais Industrial Area 3, Masjid Mustaqeem 2",25.3,55.4
+385029,108,7.0,1,Al Ghubaiba Bus Station 29,25.3,55.3
+573201,108,7.0,1,International City Bus Station 1,25.2,55.4
+580001,107,7.5,2,"Al Quoz, Intersection",25.2,55.3
+575501,107,6.5,2,Al Fardan Exchange Metro Bus Stop Seaside,25.1,55.2
+319001,107,6.0,3,"International City, Dragon Mart Main Entrance",25.2,55.4
+260001,107,7.5,2,Rashidiya 1-1,25.2,55.4
+160001,107,7.0,2,Ittehad School 1,25.3,55.3
+946601,106,7.0,2,"Nadd Al Hamar, 9th Street",25.2,55.4
+804502,106,5.5,3,"Al Wasl, Street 35A-2",25.2,55.3
+611101,106,6.0,1,Business Bay 2 Bus Station 1,25.2,55.3
+505502,106,7.0,1,"The Green Community, Choithram Supermarket 2",25.0,55.2
+504502,106,7.0,1,"The Green Community, Main Gate Entrance 2",25.0,55.2
+644502,106,5.5,3,Downtown Mirdiff Gate 2-2,25.2,55.4
+990001,106,6.5,2,Algeria Road 6-1,25.3,55.4
+643502,106,5.5,3,Downtown Mirdiff Gate 1-2,25.2,55.4
+642602,106,5.0,3,"Mirdif, Sport Society 2",25.2,55.4
+903502,106,7.5,1,Ibn Battuta Bus Station 2,25.0,55.1
+642502,106,5.0,3,Mirdiff City Centre 2,25.2,55.4
+873502,106,5.5,3,"Al Wasl, Street 35, Dar Al Ber Society 2",25.2,55.2
+427901,106,6.0,2,"Mirdiff, 78th Street 3",25.2,55.4
+348002,106,5.5,3,Imam Abu Hanifa Masjid 2,25.2,55.4
+803502,106,5.5,3,"Al Wasl, Street 35, Al Ittihad Health Center 2",25.2,55.3
+413102,105,6.5,2,Bloom World Academy 2,25.1,55.2
+413101,105,5.5,2,Bloom World Academy 1,25.1,55.2
+604501,105,5.5,1,Al Garhoud Metro Bus Stop 1,25.2,55.3
+449101,105,7.5,2,Ahli House 1,25.3,55.4
+132103,105,6.5,1,Al Karama Bus Station 3,25.2,55.3
+195503,105,7.0,1,Abu Hail Bus Station 3,25.3,55.3
+448101,105,7.5,2,Al Hawai Twin Towers,25.3,55.4
+130501,104,6.5,2,"Al Quoz, Yusuf Motors 2",25.2,55.2
+385025,104,7.5,2,Al Ghubaiba Bus Station 25,25.3,55.3
+179110,104,6.5,2,"Al Quoz, Bus Station 10",25.1,55.2
+242001,104,6.5,4,Nadd Al Hamar Road 1,25.2,55.4
+139502,103,3.5,2,"Abu Dhabi, Samha 2",24.7,54.8
+179101,103,8.5,1,"Al Quoz, Bus Station 1",25.1,55.2
+363001,103,5.0,2,BurJuman Metro Bus Stop 4-1,25.3,55.3
+503002,103,7.5,1,"Satwa, Bus Station 2",25.2,55.3
+123010,102,6.0,1,Union Bus Station 10,25.3,55.3
+465501,102,8.0,2,8 Boulevard Walk Tower 1,25.2,55.3
+567507,102,7.0,1,Mall of the Emirates Bus Station 7,25.1,55.2
+342001,101,5.5,2,Al Qusais Industrial Area 4 - B,25.3,55.4
+123101,101,5.5,2,"Ras Al Khor, Samari Development",25.2,55.4
+496001,101,7.0,2,Jumeirah American School 1,25.2,55.3
+497001,101,7.0,2,Wasl Emarat Petrol Station 1,25.2,55.3
+355102,101,5.5,2,"Muhaisnah 1, Etihad Mall 2",25.2,55.4
+355101,101,5.5,2,"Muhaisnah 1, Etihad Mall 1",25.2,55.4
+495001,101,7.0,2,Noor Center 1,25.2,55.3
+341001,101,6.0,2,Al Qusais Industrial Area 4 - A,25.3,55.4
+489001,101,6.5,2,Suhail Bin Jumaa Masjid,25.2,55.2
+276901,101,5.5,1,Al Twar Dialysis Center 1,25.3,55.4
+100007,101,7.0,1,Gold Souq Bus Station 7,25.3,55.3
+855001,101,6.0,2,"Al Quoz, Al Shamsi Steel Manufacturing Co 1",25.1,55.2
+275002,100,4.5,3,"Al Twar 1, Intersection 2",25.3,55.4
+197001,100,5.5,2,Abu Hail Center 1,25.3,55.3
+555001,100,7.5,2,Mazaya Center 1,25.2,55.3
+302203,100,6.0,1,Onpassive Metro Bus Stop Landside 3,25.2,55.2
+137101,100,7.0,1,Financial Center Metro Bus Stop Seaside,25.2,55.3
+242501,100,8.0,2,"Sheikh Zayed Road, Safestway",25.2,55.3
+222502,100,5.5,2,Al Barsha D-2,25.1,55.2
+223502,100,5.0,2,Al Barsha E-2,25.1,55.2
+107001,100,5.5,2,"Sabkha, Turnoff",25.3,55.3
+217502,100,5.5,2,"Al Barsha, Dubai National School 2",25.1,55.2
+176102,99,6.5,2,Corro Tech Staff Accommodation 2,25.0,55.2
+177102,99,6.5,2,JRD International Staff Accommodation 2,25.0,55.2
+175102,99,6.0,2,Dubai Pearl Gypsum Industries 2,25.0,55.2
+852001,99,5.0,2,"Al Quoz, Cemex RMC Topmix 1",25.1,55.2
+851501,99,4.5,2,"Al Quoz, Azzani Ready Mix 1",25.1,55.2
+239501,98,5.0,2,"Arabian Ranches 2, Main Entrance",25.0,55.3
+856001,98,6.0,2,ETA SwitchGear Manufacturing 2,25.1,55.2
+528101,98,6.0,2,"The Green Community, AA Building 1",25.0,55.2
+174101,98,6.0,2,Fastner World International 1,25.0,55.2
+506501,98,6.0,2,"Dubai Lagoon, Nibras International School 1",25.0,55.2
+125201,98,5.0,2,"Abu Dhabi, Shahama Village",24.6,54.7
+152601,98,5.5,2,Al Badia Residences Building 10,25.2,55.4
+139501,98,5.0,2,"Abu Dhabi, Samha 1",24.7,54.8
+660002,98,6.0,2,ETA Profiles 2,25.1,55.2
+236501,98,5.0,2,"The Sustainable City, Main Entrance",25.0,55.3
+659002,98,6.0,2,Al Quoz Mall 2,25.1,55.2
+472001,98,5.5,2,Police Stadium,25.2,55.3
+174102,97,6.0,2,Fastner World International 2,25.0,55.2
+222501,97,6.0,2,Al Barsha D-1,25.1,55.2
+908101,97,5.5,4,"Nad Al Shiba, Avenue Mall",25.1,55.3
+172401,97,4.5,2,Dragon Mart 1 External,25.2,55.4
+385023,97,6.0,1,Al Ghubaiba Bus Station 23,25.3,55.3
+523101,97,5.5,3,"Jebel Ali Industrial Area, ISOFOAM 1",25.0,55.1
+524101,97,5.5,3,"Jebel Ali Industrial Area, Unimix 1",25.0,55.1
+135001,97,6.0,2,"Baraha, Eid Musallah 1",25.3,55.3
+131001,97,5.5,2,"Baraha, Street 1",25.3,55.3
+671002,97,5.5,2,"Al Quoz, Falaknaz 2",25.1,55.2
+223501,97,6.0,2,Al Barsha E-1,25.1,55.2
+217501,97,6.0,2,"Al Barsha, Dubai National School 1",25.1,55.2
+673002,97,5.0,2,"Al Quoz, Nabooda Cars 2",25.1,55.2
+672002,97,5.5,2,"Al Quoz, Technical Resources Est 2",25.1,55.2
+669002,97,5.5,2,"Al Quoz, Gargash 2",25.1,55.2
+400502,96,4.0,3,Algeria Street 5-2,25.3,55.4
+212102,96,5.5,2,"Ras Al Khor, Veg. Mkt. Delmonte Foods 2",25.2,55.4
+165501,96,4.5,3,"Muhaisnah 2, Abella Camp 1",25.3,55.4
+150002,96,5.0,3,The Center 2,25.3,55.3
+211102,96,5.5,2,"Ras Al Khor, Veg. Mkt. Customs Office 2",25.2,55.4
+482102,96,5.5,2,"International City, Persia O02-2",25.2,55.4
+961502,96,5.5,3,Rashidiya Bus Station Gate 2,25.2,55.4
+142001,96,5.0,3,Abu Baker Al Siddique Road 1,25.3,55.3
+116101,95,6.0,2,"Dubai Internet City, Dubai Jewel Tower",25.1,55.2
+837501,95,5.5,2,"Al Garhoud, Grammar School",25.2,55.4
+408501,95,5.0,3,"Mirdiff, ETISALAT Tower 1",25.2,55.4
+557003,95,6.0,2,"Safa, Terminus 3",25.2,55.3
+385045,95,5.5,1,Al Ghubaiba Bus Station 45,25.3,55.3
+652102,95,5.5,2,"Al Garhoud, Roads & Transport Authority HQ 2",25.2,55.4
+673001,95,5.0,2,"Al Quoz, Nabooda Cars 1",25.1,55.2
+872001,95,6.0,2,"Al Quoz, Pure Water Filling Company 2",25.1,55.2
+671001,95,5.0,2,"Al Quoz, Falaknaz 1",25.1,55.2
+672001,95,5.0,2,"Al Quoz, Technical Resources Est 1",25.1,55.2
+183001,94,7.0,2,Sadaa School 1,25.3,55.3
+180002,94,6.5,2,Hor Al Anz 2-2,25.3,55.3
+891001,94,6.5,2,Hor Al Anz 4,25.3,55.3
+890002,94,6.5,2,Hor Al Anz 3-2,25.3,55.3
+496002,94,5.5,2,Jumeirah American School 2,25.2,55.3
+184001,94,6.5,2,Sadaa School 2,25.3,55.3
+892001,94,6.5,2,Hor Al Anz 5,25.3,55.3
+497002,94,6.0,2,Wasl Emarat Petrol Station 2,25.2,55.3
+710001,94,5.0,2,Jebel Ali Gardens 4,25.0,55.1
+709001,94,5.0,2,Jebel Ali Gardens 3,25.0,55.1
+165001,94,6.5,2,"Hamriya, Park",25.3,55.3
+165502,94,3.5,3,"Muhaisnah 2, Abella Camp 2",25.3,55.4
+483101,94,4.5,2,"International City, Persia M03-1",25.2,55.4
+567508,94,6.0,1,Mall of the Emirates Bus Station 8,25.1,55.2
+482101,94,4.5,2,"International City, Persia O02-1",25.2,55.4
+768501,94,5.5,2,"Al Garhood, Cambridge Intl School",25.2,55.4
+494002,94,6.0,2,"Wasl, Road 1-2",25.2,55.3
+164001,94,6.5,2,"Abu Hail, EPPCO",25.3,55.3
+708001,94,5.0,2,Jebel Ali Gardens 2,25.0,55.1
+841502,94,5.5,2,"Al Garhoud, Sheikh Zayed Housing Program 2",25.2,55.4
+182002,94,7.0,2,Omer Bin Al Khattab School 2,25.3,55.3
+181002,94,6.5,2,Safiya Housing 2,25.3,55.3
+888805,94,5.0,1,Dubai Mall Bus Stop 5,25.2,55.3
+706001,94,5.0,2,Jebel Ali Gardens 1,25.0,55.1
+441501,93,7.0,2,Dubai Mall Metro Bus Stop Landside 1,25.2,55.3
+138501,93,4.5,2,"Al Badia, Entrance 1",25.2,55.4
+138502,93,5.0,2,"Al Badia, Entrance 2",25.2,55.4
+137501,93,5.0,2,"Al Badia, Deira International School 1",25.2,55.4
+737502,93,5.0,2,"Al Badia, Hillside Village A-2",25.2,55.4
+318101,93,5.5,1,Petron Emirates Accommodation,25.0,55.2
+152502,93,5.0,2,"Al Badia, Residences 2",25.2,55.4
+137502,93,5.0,2,"Al Badia, Deira International School 2",25.2,55.4
+319101,93,5.5,1,Emirates Code Contracting Labour Camp,25.0,55.2
+152501,93,5.0,2,"Al Badia, Residences 1",25.2,55.4
+864501,93,5.0,2,"Al Badia Residence 1&8, A2-1",25.2,55.4
+209208,92,7.0,1,Oud Metha Bus Station 8,25.2,55.3
+464501,92,5.5,2,"Sport City, European Building",25.0,55.2
+123002,92,5.5,1,Union Bus Station 2,25.3,55.3
+464001,92,5.5,2,"Sport City, Arena Tower",25.0,55.2
+466001,92,5.5,2,"Sport City, Royal Residence 1",25.0,55.2
+153001,92,5.5,2,Port Saeed 1,25.3,55.3
+154002,92,5.5,2,"Port Saeed, Masjid 2",25.3,55.3
+155002,92,5.5,2,Al Rigga Metro Bus Stop 2,25.3,55.3
+465001,92,5.5,2,"Sport City, Grand Horizon 2",25.0,55.2
+601002,92,5.5,2,Ghurair City 2,25.3,55.3
+549102,92,8.0,2,Mayfair Residency 2,25.2,55.3
+385009,92,3.5,1,Al Ghubaiba Bus Station 9,25.3,55.3
+179103,92,4.5,1,"Al Quoz, Bus Station 3",25.1,55.2
+550101,92,8.0,2,RBC Tower 2,25.2,55.3
+385043,92,5.0,1,Al Ghubaiba Bus Station 43,25.3,55.3
+224501,92,5.0,2,Jebel Ali Horse Racecourse 1,25.1,55.2
+546102,92,8.0,2,Fairview Residency 2,25.2,55.3
+467501,92,5.5,2,"Sport City, Shami Tower",25.0,55.2
+120501,92,5.5,2,"Sports City, ICC Office 1",25.0,55.2
+491002,91,5.0,2,Mahboubi Clinic 2,25.2,55.3
+601001,91,5.5,2,Ghurair City 1,25.3,55.3
+227001,91,5.0,2,"Mamzar, Beach Park Terminus",25.3,55.3
+451101,91,5.5,1,Desert Group Building 4,25.3,55.4
+450101,91,5.0,1,Al Shawi Tower,25.3,55.4
+116002,91,4.5,2,Maktoum Heritage Souq 2,25.3,55.3
+224502,91,5.0,2,Jebel Ali Horse Racecourse 2,25.1,55.2
+154001,91,5.5,2,"Port Saeed, Masjid 1",25.3,55.3
+155001,91,5.5,2,Al Rigga Metro Bus Stop 1,25.3,55.3
+719001,91,5.5,2,"Le Meridien Hotel, Accommodation 1",25.1,55.2
+720001,91,5.5,2,Ducast Factory 1,25.1,55.2
+209203,91,5.0,1,Oud Metha Bus Station 3,25.2,55.3
+924001,91,4.0,2,Maria Qibtiya School 1,25.3,55.4
+924002,91,4.0,2,Maria Qibtiya School 2,25.3,55.4
+635301,91,5.0,2,Bahar Plastic Factory 2,25.1,55.2
+251501,91,5.0,2,"University of Wollongong , Dubai Internet City 1",25.1,55.2
+634001,91,5.0,2,Danways Emarat 1,25.1,55.2
+180001,90,5.5,2,Hor Al Anz 2-1,25.3,55.3
+633101,90,5.0,1,Jumeirah Golf Estate Metro Bus Stop 1,25.0,55.2
+436501,90,5.0,2,Publishing Pavilion Building 1,25.0,55.2
+434502,90,5.0,2,"Dubai Production City, Entrance 2 2",25.0,55.2
+435501,90,5.0,2,Qasr Sabah 1,25.0,55.2
+434701,90,5.0,2,"Dubai Production City, Entrance 1 1",25.0,55.2
+890001,90,5.5,2,Hor Al Anz 3-1,25.3,55.3
+175001,90,6.0,2,Hor Al Anz Street,25.3,55.3
+176001,90,6.0,2,"Hor Al Anz, Civil Defence",25.3,55.3
+182001,90,5.5,2,Omer Bin Al Khattab School 1,25.3,55.3
+177001,90,5.5,2,Hor Al Anz Post Office,25.3,55.3
+385007,90,7.0,1,Al Ghubaiba Bus Station 7,25.3,55.3
+181001,90,5.5,2,Safiya Housing 1,25.3,55.3
+385021,90,6.0,1,Al Ghubaiba Bus Station 21,25.3,55.3
+178001,90,5.5,2,Hor Al Anz 1,25.3,55.3
+816501,89,9.5,3,Bin Juma 6 1,25.3,55.4
+942002,89,4.5,2,UAE Athletics Federation 2,25.3,55.3
+646001,89,5.5,2,Al Quoz Industrial Area 3,25.1,55.2
+526102,89,5.5,2,Rig Metal Inds 2,25.0,55.2
+527102,89,5.5,2,Sun Rise Metal Coting 2,25.0,55.2
+133502,89,5.0,2,"Al Quoz, Clinical Pathology Services 2",25.1,55.2
+295002,89,5.5,2,Fortune Plaza Hotel 2,25.3,55.4
+295001,89,5.5,2,Fortune Plaza Hotel 1,25.3,55.4
+292002,89,6.5,2,"Al Twar, Union Cooperative Society 2",25.3,55.4
+172201,89,5.0,1,"Gulf News, DIP",25.0,55.2
+942001,89,4.5,2,UAE Athletics Federation 1,25.3,55.3
+200102,89,5.5,2,Al Qusais Metro Bus Stop 2,25.3,55.4
+438501,88,5.5,1,Dubai Production City Accomodation 1,25.0,55.2
+437501,88,5.5,1,Dubai Production City A Street 1,25.0,55.2
+676001,88,4.5,2,"Rigid Construction, Camps 1",25.1,55.2
+668002,88,4.5,2,Electro Industrial Corporation 2,25.1,55.2
+339001,88,4.5,1,"Muhaisnah 4, Police Colony 1",25.3,55.4
+339002,88,4.5,1,"Muhaisnah 4, Police Colony 2",25.3,55.4
+131501,88,4.5,2,"Al Quoz, Dynamic Industries",25.1,55.2
+132501,88,4.5,2,"Al Quoz, APEX Concrete Factory",25.1,55.2
+132105,88,4.5,1,Al Karama Bus Station 5,25.2,55.3
+667002,88,4.5,2,"Al Quoz, Jumbo Electronics Stores 2",25.1,55.2
+439501,88,5.5,1,Dubai Production City Accomodation 2,25.0,55.2
+129702,88,5.5,2,Glamz Residence Tower 2 2,25.0,55.1
+346502,88,4.0,2,Emirates Engineering 2,25.3,55.4
+128101,88,5.0,1,Cargo Village Gate,25.3,55.3
+100008,87,5.0,1,Gold Souq Bus Station 8,25.3,55.3
+200301,87,5.0,1,Al Baraha Bus Station 1,25.3,55.3
+304501,87,4.5,2,Dubai Police Private Kindergarten,25.3,55.4
+903501,87,5.0,1,Ibn Battuta Bus Station 1,25.0,55.1
+881001,87,4.0,2,HH Sh.Rashid AlMaktoum Pakistan School 1,25.3,55.4
+134501,87,4.5,2,"Al Quoz, Galaxy Paper Industries",25.1,55.2
+378001,87,5.0,1,"Al Qusais, Bus Station 1",25.3,55.4
+100024,87,5.0,1,Gold Souq Bus Station 24,25.3,55.3
+100001,86,5.0,1,Gold Souq Bus Station 1,25.3,55.3
+132101,86,6.0,1,Al Karama Bus Station 1,25.2,55.3
+378004,86,4.5,1,"Al Qusais, Bus Station 4",25.3,55.4
+179106,86,4.5,1,"Al Quoz, Bus Station 6",25.1,55.2
+162002,86,5.0,2,Majid English School 2,25.3,55.3
+166002,86,5.0,2,Abu Hail 2,25.3,55.3
+573204,86,5.0,1,International City Bus Station 4,25.2,55.4
+119801,86,6.5,2,Qasar Zabeel Road 1,25.2,55.3
+171002,86,5.0,2,"Abu Hail, Masjid Ashram 2",25.3,55.3
+611103,86,4.5,1,Business Bay 2 Bus Station 3,25.2,55.3
+665001,85,5.5,2,National Cement Corporation Staff Accommodation 1,25.1,55.2
+666001,85,5.0,2,Atlas Marine Service 1,25.1,55.2
+973501,85,4.5,1,Equiti Metro Bus Stop Seaside,25.1,55.2
+649202,85,5.5,1,Emaar South Entrance 2,24.9,55.1
+664001,85,5.0,2,7 Up Staff Accommodation 1,25.1,55.2
+497101,85,5.0,1,"Dubai World Central, Cargo Terminal A",24.9,55.1
+667001,85,5.0,2,"Al Quoz, Jumbo Electronics Stores 1",25.1,55.2
+668001,85,5.0,2,Electro Industrial Corporation 1,25.1,55.2
+649001,85,5.5,1,Emaar South Entrance 1,24.9,55.1
+351502,84,4.5,2,"Hamriya Port,Sheikh Almar Masjid 2",25.3,55.3
+350502,84,4.0,2,"Hamriya Port,Sheikh Almar Masjid Roundabout 2",25.3,55.3
+348502,84,4.0,2,"Hamriya Port, Control Tower 2",25.3,55.3
+350501,84,4.0,2,"Hamriya Port,Sheikh Almar Masjid Roundabout 1",25.3,55.3
+349501,84,4.5,2,"Hamriya Port,Container Services 1",25.3,55.3
+169102,84,4.5,2,Can Pack Middle East 2,25.0,55.2
+463501,84,3.5,2,Al Warqaa J-1,25.2,55.4
+100011,84,4.0,1,Gold Souq Bus Station 11,25.3,55.3
+972502,84,4.5,2,"Al Barsha Heights, Saleh Bin Lahej Building 2",25.1,55.2
+971502,84,4.5,2,"Al Barsha Heights, Ramee Guestline Hotel 2",25.1,55.2
+168102,84,4.5,2,"DIP, Prakash Tradings 2",25.0,55.2
+958002,84,5.5,2,"Ras Al Khor, Mubarak Trans. 2",25.2,55.3
+959002,84,5.5,2,Aden Street 2-2,25.2,55.3
+119802,84,5.5,2,Qasar Zabeel Road 2,25.2,55.3
+166001,83,5.0,2,Abu Hail 1,25.3,55.3
+142501,83,7.0,2,Axis 4 Residence,25.1,55.4
+171001,83,5.0,2,"Abu Hail, Masjid Ashram 1",25.3,55.3
+626002,83,5.5,2,"Qumaish Cont, Labour Camp 2",25.1,55.2
+162001,83,5.0,2,Majid English School 1,25.3,55.3
+314501,83,4.5,2,"Musalla Road, Eyal Nasir Masjid",25.3,55.3
+625001,83,5.5,2,"Ahmadya Cont., Labour Camp 1",25.1,55.2
+168001,83,4.5,2,"Abu Hail, Masjid Al Salam 1",25.3,55.3
+143501,83,7.0,2,Silicon Oasis Masjid 1,25.1,55.4
+300201,82,4.5,2,"Dubai World Central, Headquarter 1",24.9,55.1
+541102,82,5.0,2,"Jumeirah University 2, Latifa Bint Hamdan Street",25.1,55.3
+530101,82,4.0,2,Union Residence 1,25.0,55.2
+378007,82,5.0,1,"Al Qusais, Bus Station 7",25.3,55.4
+779501,82,3.5,3,"Al Rashidiya, Street 33A, Al Jahiz Boys School",25.2,55.4
+652101,82,4.5,2,"Al Garhoud, Roads & Transport Authority HQ 1",25.2,55.4
+541101,82,4.5,2,"Jumeirah University 1, Latifa Bint Hamdan Street",25.1,55.3
+238501,82,5.5,2,Naif Park 1,25.3,55.3
+256103,82,4.5,2,Al Jafiliya Bus Station 3,25.2,55.3
+602101,81,5.0,2,"Sports City, Dubai Cricket Stadium 1",25.0,55.2
+207002,81,5.0,2,"Hamriya, Clinic 2",25.3,55.3
+762002,81,4.0,2,"Jebel Ali Free Zone, Nafco 2",25.0,55.1
+605101,81,4.5,2,"Sports City, Victory Heights West Gate 1",25.0,55.2
+604101,81,4.5,2,"Sports City, Golf Tower 1",25.0,55.2
+603101,81,5.0,2,"Sports City, Dubai Sports City Offices 1",25.0,55.2
+610101,81,3.5,1,Danube Metro Bus Stop Seaside,25.0,55.1
+764002,81,4.5,2,Cleveland Bridge Engineering 2-2,25.0,55.1
+653101,81,4.0,2,"Dubai Production City, Centrium Tower 1",25.0,55.2
+601101,81,4.5,2,"Sports City, Victory Heights East Gate 1",25.0,55.2
+759002,81,3.5,2,Aiwa Gulf Free Zone 2,25.0,55.1
+746002,81,4.0,2,"Jebel Ali Free Zone, Lease Office 5-2",25.0,55.1
+757002,81,3.5,2,"Jebel Ali Free Zone, Sony 2",25.0,55.1
+167001,81,4.5,2,"Abu Hail, Post Office 1",25.3,55.3
+761002,81,4.0,2,Container Glass Factory 2,25.0,55.1
+766002,81,4.5,2,"Jebel Ali Free Zone, Roundabout 8-2",25.0,55.1
+113101,81,4.0,2,"Dubai Production City, City Centre Meaisem 1",25.0,55.2
+222102,81,4.0,2,Dubai Hospital 2,25.3,55.3
+765002,81,4.0,2,Zaher Group 2,25.0,55.1
+232102,81,4.0,2,"Dubai World Central, Headquarter 2",24.9,55.1
+763002,81,4.0,2,Cleveland Bridge Engineering 1-2,25.0,55.1
+904501,81,4.5,2,"Dubai Production City, The Crescent, Tower 1",25.0,55.2
+440002,80,4.5,2,Rashid Hospital Roundabout 2,25.2,55.3
+439002,80,4.5,2,Nasr Sports Club 2,25.2,55.3
+256106,80,4.5,2,Al Jafiliya Bus Station 6,25.2,55.3
+503005,80,5.5,1,"Satwa, Bus Station 5",25.2,55.3
+334501,80,5.0,2,Dubai Academic City 3,25.1,55.4
+763001,79,4.0,2,Cleveland Bridge Engineering 1-1,25.0,55.1
+765001,79,4.0,2,Zaher Group 1,25.0,55.1
+766001,79,4.5,2,"Jebel Ali Free Zone, Roundabout 8-1",25.0,55.1
+195502,79,6.0,1,Abu Hail Bus Station 2,25.3,55.3
+252101,79,5.5,1,"Muhaisnah 2, Ministry of Health",25.3,55.4
+888807,79,4.5,1,Dubai Mall Bus Stop 7,25.2,55.3
+355201,79,5.5,1,The Philippine School Muhaisnah 1,25.3,55.4
+146001,79,6.0,1,Burj Nahar Mall 1,25.3,55.3
+385019,79,5.0,1,Al Ghubaiba Bus Station 19,25.3,55.3
+355202,79,5.5,1,The Philippine School Muhaisnah 2,25.3,55.4
+773004,79,5.0,1,"Jebel Ali, Bus Station 4",25.0,55.0
+764001,79,4.5,2,Cleveland Bridge Engineering 2-1,25.0,55.1
+209501,79,6.0,1,"Mizhar 1, Masjid Shaikha Latifa Bint Manea",25.2,55.5
+746001,79,4.5,2,"Jebel Ali Free Zone, Lease Office 5-1",25.0,55.1
+100012,79,4.5,1,Gold Souq Bus Station 12,25.3,55.3
+434002,79,5.5,3,Saeediya School 2,25.2,55.3
+761001,79,4.5,2,Container Glass Factory 1,25.0,55.1
+470001,79,6.0,5,"Wasl, Wasl Club 1",25.2,55.3
+123003,79,5.5,1,Union Bus Station 3,25.3,55.3
+758001,79,4.5,2,"Jebel Ali Free Zone, Roundabout 5-1",25.0,55.1
+340502,79,5.0,2,Silicon Oasis Lake 2,25.1,55.4
+126201,79,5.5,1,Ministry of Human Resources & Emiratisation HQ,25.3,55.4
+126101,79,5.5,1,"Muhaisnah 2, Etisalat Academy",25.3,55.4
+215123,79,5.0,1,Etisalat Bus Station 23,25.3,55.4
+760001,79,4.5,2,"Jebel Ali Free Zone, Roundabout 6-1",25.0,55.1
+927501,78,6.0,1,DMCC Metro Bus Stop Landside 1,25.1,55.1
+552501,78,3.5,2,Depa Contracting Labour Camp 1,25.0,55.2
+890501,78,4.0,2,"Emarat, Headquarters 2, Street 35",25.2,55.3
+441002,78,4.5,2,American Hospital 2,25.2,55.3
+733002,78,5.0,2,"Jebel Ali Free Zone, Roundabout 12-B",25.0,55.1
+577501,78,5.0,2,DCFC Logistic 1,25.0,55.1
+961505,78,5.5,1,Rashidiya Bus Station Gate 5,25.2,55.4
+602501,78,5.0,2,"Jebel Ali Free Zone, N300 Street 1",25.0,55.1
+467102,78,4.5,2,Sunrise City Supermarket 2,25.2,55.3
+167002,78,4.5,2,"Abu Hail, Post Office 2",25.3,55.3
+731002,78,4.5,2,"Jebel Ali Free Zone, Kanoo Group 2",25.0,55.1
+614501,78,5.0,2,Naboodah Cargo Centre 1,25.0,55.1
+803501,78,4.0,2,"Al Wasl, Street 35, Al Ittihad Health Center 1",25.2,55.3
+615501,78,5.0,2,N300 Roundabout 13-1,25.0,55.1
+590501,78,5.0,2,EDGEN MURRAY Steel 1,25.0,55.1
+130001,78,3.5,2,Kuwait Hospital 1,25.3,55.3
+245101,78,6.0,1,Sobha Realty Metro Bus Stop Landside,25.1,55.1
+873501,78,4.0,2,"Al Wasl, Street 35, Dar Al Ber Society 1",25.2,55.2
+804501,78,4.0,2,"Al Wasl, Street 35A-1",25.2,55.3
+444201,78,4.5,2,Oud Metha 17A Street 1,25.2,55.3
+551501,78,4.0,2,Sobha Contracting Labour Camp 1,25.0,55.2
+702102,77,7.0,2,Dubai Fountain Street 2,25.2,55.3
+249001,77,6.0,1,"Rashidiya, Shopping Center",25.2,55.4
+590502,77,5.0,2,EDGEN MURRAY Steel 2,25.0,55.1
+999101,77,4.0,2,Sheikh Zayed Road 1 (Non Stop),25.1,55.2
+251001,77,6.0,1,"Nad Rashid, Souq 1",25.2,55.4
+256001,77,6.0,1,"Rashidiya, Qutami Masjid",25.2,55.4
+527001,77,5.5,2,Ghaya Residence,25.2,55.3
+282001,77,4.5,1,"Al Quoz, Al Futtaim Private Staff Accommodation",25.2,55.2
+280501,77,4.5,1,"Al Quoz, Taj Al Madina Supermarket",25.2,55.3
+154101,77,4.5,1,"Al Quoz, Al Waaha Street, Asco Labour Camp 1",25.2,55.3
+970501,77,4.5,2,"Al Barsha Heights, Minc Apartments 1",25.1,55.2
+100009,77,4.0,1,Gold Souq Bus Station 9,25.3,55.3
+100005,77,4.5,1,Gold Souq Bus Station 5,25.3,55.3
+731001,77,5.0,2,"Jebel Ali Free Zone, Kanoo Group 1",25.0,55.1
+215122,77,5.0,2,Etisalat Bus Station 22,25.3,55.4
+614502,77,5.0,2,Naboodah Cargo Centre 2,25.0,55.1
+283001,77,4.5,1,"Al Quoz, Credence High School",25.2,55.2
+282501,77,4.5,1,"Al Quoz, FARNEK Staff Accommodation",25.2,55.2
+767002,77,5.5,2,"Dubai Ports Authority, Staff Quarters 2",25.0,55.1
+258001,77,5.5,1,Jassmi Masjid 1,25.2,55.4
+257001,77,5.5,1,Fatima English School 1,25.2,55.4
+421001,77,4.5,3,"Karama, Commercial Center 1",25.2,55.3
+577502,77,5.0,2,DCFC Logistic 2,25.0,55.1
+155101,77,4.5,1,"Al Quoz, Al Waaha Street 1",25.2,55.2
+602502,77,5.0,2,"Jebel Ali Free Zone, N300 Street 2",25.0,55.1
+615502,77,5.0,2,N300 Roundabout 13-2,25.0,55.1
+991002,76,5.0,2,Muhaisnah 1A-2,25.2,55.4
+992002,76,5.0,2,Muhaisnah 1B-2,25.2,55.4
+965501,76,6.0,1,"Rashidiya, Street 2A, Mariam Masjid",25.2,55.4
+235003,76,4.0,1,Emirates Metro Bus Stop 3,25.2,55.4
+584001,76,5.5,1,"Dubai Outsource City, DIAC Homes 1",25.1,55.4
+958501,76,6.0,1,Rashidiya 2A Street,25.2,55.4
+457002,76,2.5,2,Jumeirah Rotana Hotel 2,25.2,55.3
+960501,76,6.0,1,"Rashidiya Ibraheem Khaleel Masjid, Street 11",25.2,55.4
+967501,76,6.5,1,"Rashidya, Street 11",25.2,55.4
+277001,76,4.0,2,"Al Twar 1, Street 16C-1",25.3,55.4
+278001,76,4.0,2,"Al Twar 1, DM Accomadation 1",25.3,55.4
+264001,76,6.0,1,"Rashidiya, Clinic",25.2,55.4
+258002,76,6.0,1,Jassmi Masjid 2,25.2,55.4
+276001,76,4.0,2,"Al Twar 1, Street 16A-1",25.3,55.4
+266001,76,6.0,1,Rashidiya 5,25.2,55.4
+767001,76,5.0,2,"Dubai Ports Authority, Staff Quarters 1",25.0,55.1
+902201,76,4.0,1,"Nadd Al Hamar, Al Awal Building",25.2,55.4
+253501,76,4.0,2,"The Greens, Al Sidir",25.1,55.2
+902301,76,4.0,1,"Nadd Al Hamar, Al Zarooni Building",25.2,55.4
+262002,76,6.0,1,"Rashidiya, Park 2",25.2,55.4
+902401,76,4.0,1,"Nadd Al Hamar, Al Zarooni Masjid",25.2,55.4
+964501,76,6.0,1,"Rashidiya, Street 11, Saud Al Mulla Masjid",25.2,55.4
+902101,76,4.0,1,"Nadd Al Hamar, Al Telal 17",25.2,55.4
+265001,76,6.0,1,Rashidiya 4,25.2,55.4
+898001,75,4.5,2,Zaabeel,25.2,55.3
+660101,75,4.0,2,"Ajman, Crown Palace Hotel 1",25.4,55.5
+999102,75,4.0,2,Sheikh Zayed Road 2 (Non Stop),25.1,55.2
+101002,75,4.0,1,Stadium Bus Station 2,25.3,55.4
+137401,75,4.5,2,"Financial Centre, Al Attar Tower",25.2,55.3
+742501,75,4.5,2,"DIFC, Gate Village",25.2,55.3
+642501,75,5.0,2,Mirdiff City Centre,25.2,55.4
+644501,75,5.0,2,Downtown Mirdiff Gate 2,25.2,55.4
+642601,75,5.0,2,"Mirdif, Sport Society 1",25.2,55.4
+225102,75,4.5,2,Crowne Plaza Hotel Deira 2,25.3,55.3
+895501,75,4.5,2,Emirates Tower Metro Bus Stop Landside,25.2,55.3
+663101,75,4.0,2,"Ajman, Thumbay Hospital 1",25.4,55.5
+317502,75,3.5,2,"International City, China 3-2",25.2,55.4
+316502,75,3.5,2,"International City, Morocco 2",25.2,55.4
+204001,75,4.5,2,Hamriya 1,25.3,55.3
+318502,75,3.5,2,"International City, China 2-2",25.2,55.4
+277002,75,3.5,2,"Al Twar 1, Street 16C-2",25.3,55.4
+206001,75,4.5,2,"Wuhaida, School 1",25.3,55.3
+319502,75,3.5,2,"International City, Dragon Mart 1-2",25.2,55.4
+900001,75,5.0,2,"Wasl, Etisalat",25.2,55.3
+361002,75,7.0,2,"Al Nahda 1, Fatma Mohammad Masjid 2",25.3,55.4
+643501,75,5.0,2,Downtown Mirdiff Gate 1,25.2,55.4
+351002,75,5.0,2,"Mirdiff, 83rd Street 2",25.2,55.4
+350002,75,5.0,2,"Mirdiff, Bilal Bin Rabah Masjid 2",25.2,55.4
+278002,75,3.5,2,"Al Twar 1, DM Accomadation 2",25.3,55.4
+276002,75,3.5,2,"Al Twar 1, Street 16A-2",25.3,55.4
+209001,75,4.0,2,Dubai Folklore Theatre 1,25.3,55.3
+927502,75,5.0,2,DMCC Metro Bus Stop Landside 2,25.1,55.1
+122502,75,3.0,2,"Awir, Sewage Treatment Plant 2",25.2,55.4
+661001,74,4.0,2,Flydubai HQ,25.1,55.5
+554002,74,5.5,2,"Safa, Safest Way 2",25.2,55.3
+250002,74,3.5,2,"Rashidiya, Police Station 2",25.2,55.4
+655001,74,4.0,2,Al Warsan 3 Dubai Nursery 1,25.2,55.5
+655002,74,3.5,2,Al Warsan 3 Dubai Nursery 2,25.1,55.5
+196101,74,4.5,2,Abu Hail Metro Bus Stop B,25.3,55.3
+643101,74,3.5,1,"Al Qusais Industrial Area 5, Al Wasl 1",25.3,55.4
+215118,74,4.0,1,Etisalat Bus Station 18,25.3,55.4
+209207,74,3.5,1,Oud Metha Bus Station 7,25.2,55.3
+773001,74,5.5,1,"Jebel Ali, Bus Station 1",25.0,55.0
+270102,74,4.0,2,"Al Warsan 3, RTA Staff Accommodation 2",25.2,55.5
+462501,74,3.5,2,Al Warqaa I-1,25.2,55.4
+460501,74,3.5,2,Al Warqaa G-1,25.2,55.4
+469002,74,3.5,2,Dubai Birds and Pets Market 2,25.1,55.5
+469001,74,4.0,2,Dubai Birds and Pets Market 1,25.1,55.5
+455101,73,3.5,1,Energy Metro Bus Stop Landside,25.0,55.1
+211201,73,4.0,2,Muhaisnah Health Center 1,25.2,55.4
+215110,73,4.0,1,Etisalat Bus Station 10,25.3,55.4
+215119,73,4.0,1,Etisalat Bus Station 19,25.3,55.4
+219501,73,3.5,2,"Al Barsha, Veterinary Clinic 1",25.1,55.2
+665101,73,3.5,1,"Sharjah, Al Muwailah Bus Terminal",25.3,55.4
+934502,73,4.0,2,"Mall of the Emirates, Saleh Bin Lahej Building 2",25.1,55.2
+218501,73,3.5,2,"Al Barsha, Roots Saloon",25.1,55.2
+168501,73,4.0,1,Oud Al Mateena Roundabout 1 Terminus,25.3,55.4
+355103,73,4.0,2,"Muhaisnah 1, Etihad Mall 3",25.2,55.4
+545502,73,3.5,2,Al Baraha Masjid 2,25.3,55.3
+385046,73,4.0,1,Al Ghubaiba Bus Station 46,25.3,55.3
+619201,73,3.5,1,"Muntaza, Festival Plaza 3",25.0,55.1
+279102,73,3.5,1,"Jebel Ali Industrial Area, Etisalat Tower 2",25.0,55.1
+663102,72,4.0,2,"Ajman, Thumbay Hospital 2",25.4,55.5
+660102,72,4.0,2,"Ajman, Crown Palace Hotel 2",25.4,55.5
+232501,72,5.0,2,Abdulla Omran Taryam Street 1,25.1,55.2
+191102,72,4.0,1,Specialist Services 2,25.0,55.1
+220502,72,3.5,1,"Jebel Ali Industrial Area, Scientechnic LLC 2",25.0,55.1
+759501,72,4.0,2,Al Barsha B-1,25.1,55.2
+218502,72,4.0,2,"Al Barsha, Roots Saloon 2",25.1,55.2
+402502,72,4.0,2,"Muhaisnah, Dubai Modern School 2",25.2,55.4
+302202,72,4.5,1,Onpassive Metro Bus Stop Landside 2,25.2,55.2
+187502,72,5.0,2,Dubai Knowledge Village Block 3-2,25.1,55.2
+192102,72,3.5,1,"Jebel Ali Industrial Area, National Polystyrene 2",25.0,55.1
+246102,72,3.0,2,"Abu Hail, Bin Eid Al Shabi Restaurant 2",25.3,55.3
+764501,72,4.0,2,"Al Barsha, Habtoor House 1",25.1,55.2
+641102,72,4.0,1,Wade Adams Redimix 2,25.0,55.1
+193102,72,3.5,1,"Jebel Ali Industrial Area,Cleenol Middle East 2",25.0,55.1
+190102,72,4.0,1,"Jebel Ali Industrial Area, Star Super Cement 2",25.0,55.1
+779002,72,4.0,1,Grand HyperMarket B-2,25.0,55.1
+299002,72,4.5,2,Dubai Knowledge Village Conference Centre 2,25.1,55.2
+111101,72,3.5,1,"Jebel Ali Indl Area, Four Season Staff Housing",25.0,55.1
+894001,72,5.0,4,"Oud Metha Road, Emarat, Petrol Station",25.2,55.3
+524102,72,3.5,1,"Jebel Ali Industrial Area, Unimix 2",25.0,55.1
+112101,72,4.0,1,"Jebel Ali Industrial Area, Dubai Driving Center",25.0,55.1
+853701,72,5.0,1,Al Quoz Creative,25.1,55.2
+539201,72,3.5,1,"Jebel Ali Industrial Area, Quality Mix 2",25.0,55.1
+523102,72,3.5,1,"Jebel Ali Industrial Area, ISOFOAM 2",25.0,55.1
+401502,72,4.0,2,Algeria Street 7-2,25.2,55.4
+403502,72,4.0,2,Algeria Street 9-2,25.2,55.4
+240502,71,4.0,2,"Schlumberger, Dubai Internet City 2",25.1,55.2
+907001,71,3.0,3,"Nad Al Shiba, Emirates NBD",25.2,55.3
+791501,71,4.0,1,"Sharjah, Al Jubail Bus Station 1",25.4,55.4
+303002,71,3.5,1,"Al Twar 4, Emirates Cooperative Society 2",25.3,55.4
+385014,71,3.5,1,Al Ghubaiba Bus Station 14,25.3,55.3
+385001,71,3.5,1,Al Ghubaiba Bus Station 1,25.3,55.3
+357001,71,4.0,1,"Al Twar 4, Masjid Bin Tahnoon",25.3,55.4
+356001,71,4.0,1,"Al Twar 4, 22nd Street 1",25.3,55.4
+888803,71,3.5,1,Dubai Mall Bus Stop 3,25.2,55.3
+306502,70,3.5,2,Algeria Street 1-2,25.3,55.4
+161501,70,4.0,1,Deira City Center Bus Station 1,25.3,55.3
+307502,70,3.5,2,Algeria Street 2-2,25.3,55.4
+681502,70,4.5,2,"Sharjah, Mamzar 9-2",25.3,55.4
+218101,70,4.0,1,"Hor Al Anz East, Qiyadah Metro Bus Stop",25.3,55.4
+682502,70,4.5,2,"Sharjah, Al Qasba 2",25.3,55.4
+401501,70,4.5,2,Algeria Street 7-1,25.2,55.4
+402501,70,4.5,2,"Muhaisnah, Dubai Modern School 1",25.2,55.4
+503013,70,5.0,1,"Satwa, Bus Station 13",25.2,55.3
+128001,70,4.0,2,"Abu Hail, Bin Eid Al Shabi Restaurant 1",25.3,55.3
+431801,69,4.0,2,"Mirdiff, 78th Street 2",25.2,55.4
+424701,69,4.0,2,"Mirdiff, Uptown Mirdiff Park 1",25.2,55.4
+427701,69,4.0,2,"Mirdiff, 47th Street 1",25.2,55.4
+431701,69,4.0,2,"Mirdiff, 78th Street 1",25.2,55.4
+179001,69,4.5,2,"Dubai Internet City, Building 9",25.1,55.2
+177501,69,4.5,2,"Dubai Internet City, Building 5",25.1,55.2
+178501,69,4.5,2,"Dubai Internet City, Building 8",25.1,55.2
+427801,69,4.0,2,"Mirdiff, Mirdiff Mall 1",25.2,55.4
+320501,69,5.0,1,"Burj Khalifa, The Palace Hotel",25.2,55.3
+568501,69,4.5,2,International Advertising Association,25.1,55.2
+358501,69,4.5,2,"Dubai Media City, Building 14",25.1,55.2
+457501,68,3.0,2,Al Warqaa D-1,25.2,55.4
+453501,68,3.5,2,Al Warqaa Masjid 1,25.2,55.4
+454501,68,3.5,2,Al Warqaa A-1,25.2,55.4
+133101,68,3.5,2,"Al Warqaa, La Lune Building 1",25.2,55.4
+519501,68,3.5,2,"Al Warqaa, Emirates Post 1",25.2,55.4
+518102,68,4.0,1,Discovery Garden Metro Bus Stop 2,25.0,55.1
+520501,68,3.5,2,"Al Warqaa, Grand Masjid 1",25.2,55.4
+693002,68,4.0,2,Dubai Media City 2,25.1,55.2
+682501,68,2.5,2,"Sharjah, Al Qasba 1",25.3,55.4
+725001,68,3.5,1,Dubai Festival City,25.2,55.4
+458501,68,3.5,2,Al Warqaa E-1,25.2,55.4
+681501,68,3.0,2,"Sharjah, Mamzar 9-1",25.3,55.4
+456501,68,3.0,2,Al Warqaa C-1,25.2,55.4
+455501,68,3.0,2,Al Warqaa B-1,25.2,55.4
+230002,68,3.5,1,Dubai Civil Aviation College 2,25.2,55.3
+727001,68,3.5,1,Rebat Street 2-1,25.2,55.4
+726001,68,3.5,1,Rebat Street 1,25.2,55.4
+124101,68,4.0,2,"Al Warqaa, ASCANA 3 Building 1",25.2,55.4
+124501,68,4.0,2,"Al Warqaa, Charity Tower 1",25.2,55.4
+233501,68,4.0,2,"Infotech, Dubai Internet City 1",25.1,55.2
+240501,68,3.5,2,"Schlumberger, Dubai Internet City 1",25.1,55.2
+231002,68,3.5,1,Bustan Rotana Hotel 2,25.2,55.3
+517501,68,4.0,2,Al Warqaa Our Own High School 1,25.2,55.4
+521501,68,3.0,2,"Al Warqaa, ETISALAT Tower 1",25.2,55.4
+246001,67,3.5,1,International Diesel Services,25.2,55.4
+962101,67,4.0,1,Creek Metro Bus Stop,25.2,55.3
+104002,67,4.0,2,Emirates NBD 2,25.3,55.3
+105002,67,4.0,2,"Deira, Old Souq 2",25.3,55.3
+611104,67,6.5,1,Business Bay 2 Bus Station 4,25.2,55.3
+243002,67,3.5,1,"Rashidiya, Civil Defence 2",25.2,55.4
+245001,67,3.5,1,Bin Daher Motors Corporation,25.2,55.4
+247001,67,3.5,1,Inter Care Limited,25.2,55.4
+248001,67,3.5,1,"Ramoul, Habtoor Motors",25.2,55.4
+186102,67,4.0,2,Al Ras Metro Bus Stop 2,25.3,55.3
+209206,67,7.0,1,Oud Metha Bus Station 6,25.2,55.3
+244001,67,3.5,1,Max Garage,25.2,55.4
+230001,67,4.0,1,Dubai Civil Aviation College 1,25.2,55.3
+195506,67,4.5,1,Abu Hail Bus Station 6,25.3,55.3
+100025,67,3.5,1,Gold Souq Bus Station 25,25.3,55.3
+820501,66,4.0,2,GEMS Our Own English High School,25.2,55.4
+179105,66,3.0,1,"Al Quoz, Bus Station 5",25.1,55.2
+192502,66,5.0,1,"Al Barsha, Rashid Centre For Disabled 2",25.1,55.2
+378003,66,3.0,1,"Al Qusais, Bus Station 3",25.3,55.4
+895201,66,4.0,2,Nouakchott St 1,25.2,55.4
+328001,66,4.0,1,Tipping Area Turnoff 1,25.3,55.4
+385004,66,3.0,1,Al Ghubaiba Bus Station 4,25.3,55.3
+100013,66,3.5,1,Gold Souq Bus Station 13,25.3,55.3
+602901,65,3.0,1,Emirates Auction Yard,25.2,55.5
+179108,65,3.5,1,"Al Quoz, Bus Station 8",25.1,55.2
+604001,65,3.0,1,"DEWA Office, Al Awir",25.2,55.5
+231601,65,3.0,1,First Avenue Mall,25.2,55.2
+604201,65,3.0,1,"Dubai Courts, Al Awir",25.2,55.5
+603001,65,3.0,1,Al Awir Immigration Office,25.2,55.5
+187002,64,3.0,2,Ministry of Environment 2,25.3,55.3
+102501,64,2.5,2,Amaan Street 3-1,25.3,55.5
+200302,64,3.5,1,Al Baraha Bus Station 2,25.3,55.3
+226001,64,4.0,1,"Mamzar, Health Center",25.3,55.3
+167501,64,2.5,2,Amaan Street 2-1,25.3,55.4
+328002,63,4.0,1,Tipping Area Turnoff 2,25.3,55.4
+690001,62,2.5,2,Knowledge Village,25.1,55.2
+688002,62,2.5,2,Royal Mirage Hotel 1-2,25.1,55.2
+574101,62,2.5,2,Palm Jumeirah Monorail Station,25.1,55.2
+109101,62,3.5,2,"Dubai World Central, Headquarter Entrance",24.9,55.1
+209202,62,3.5,1,Oud Metha Bus Station 2,25.2,55.3
+689002,62,2.5,2,Royal Mirage Hotel 2-2,25.1,55.2
+385005,61,2.5,1,Al Ghubaiba Bus Station 5,25.3,55.3
+478001,61,2.5,2,"Al Maktoum International Airport, Departure 1",24.9,55.2
+256102,61,6.5,1,Al Jafiliya Bus Station 2,25.2,55.3
+414001,61,4.0,2,"Mankhool, Center Point 1",25.2,55.3
+102502,60,2.0,2,Amaan Street 3-2,25.3,55.5
+973002,60,3.0,3,Amssar Wood Manufacturing 2,25.0,55.1
+781002,60,3.0,3,Landmark Group 2,25.0,55.1
+722501,59,3.5,1,Discovery Garden 5,25.0,55.1
+727501,59,3.5,1,Discovery Garden 10,25.0,55.2
+718501,59,3.5,1,Discovery Garden 1,25.0,55.1
+720501,59,3.5,1,Discovery Garden 3,25.0,55.1
+721501,59,3.5,1,Discovery Garden 4,25.0,55.1
+719501,59,3.5,1,Discovery Garden 2,25.0,55.1
+726501,59,3.5,1,Discovery Garden 9,25.0,55.2
+724501,59,3.5,1,Discovery Garden 7,25.0,55.2
+725501,59,4.0,1,Discovery Garden 8,25.0,55.2
+518101,59,3.5,1,Discovery Garden Metro Bus Stop 1,25.0,55.1
+159101,59,3.5,1,Discovery Garden 12-1,25.0,55.2
+385002,59,3.0,1,Al Ghubaiba Bus Station 2,25.3,55.3
+333002,59,5.0,2,"Dubai Taxi Corparation, Depot 2",25.3,55.4
+323101,59,2.5,1,"Ajman, Giant Supermarket 1",25.4,55.4
+329002,59,5.0,2,Dubai Abattoir 2,25.3,55.4
+337002,59,5.5,2,UIP School 2,25.3,55.4
+330002,59,5.0,2,LiveStock Market 2,25.3,55.4
+483501,59,3.0,1,"Ajman, Safeer Mall 1",25.4,55.5
+484501,59,3.0,1,"Ajman, Grand Mart 1",25.4,55.4
+254501,59,5.0,2,Philadelphia Private School,25.3,55.4
+364101,59,2.5,1,"Ajman, Al Manama Mall 1",25.4,55.4
+158101,59,3.5,1,Al Furjan Metro Bus Stop 1,25.0,55.2
+151101,59,3.5,1,Discovery Garden 6,25.0,55.2
+322101,59,3.0,1,"Ajman, Union National Bank 1",25.4,55.4
+199004,57,3.5,1,City Centre Metro Bus Stop 1-4,25.3,55.3
+230501,57,3.0,1,Al Seef Marine Bus Stop 1,25.3,55.3
+666101,57,2.5,1,Al Seef Street,25.3,55.3
+203002,57,2.5,1,Abu Hail Road 2,25.3,55.3
+308501,57,2.0,2,Algeria Street 3-1,25.3,55.4
+230502,57,2.5,1,Al Seef Marine Bus Stop 2,25.3,55.3
+634501,57,2.5,1,"ENOC, Dhiyafa",25.2,55.3
+309501,57,2.0,2,Algeria Street 4-1,25.3,55.4
+307501,57,2.0,2,Algeria Street 2-1,25.3,55.4
+404001,57,3.5,2,Grand Hyatt Hotel,25.2,55.3
+159501,57,4.5,1,"Jumeirah 1, Street 5B",25.2,55.3
+503007,57,4.5,1,"Satwa, Bus Station 7",25.2,55.3
+159002,57,2.5,1,Hamriya Shopping Center 2,25.3,55.3
+333001,57,4.0,2,"Dubai Taxi Corparation, Depot 1",25.3,55.4
+337001,57,4.5,2,UIP School 1,25.3,55.4
+405001,57,3.5,2,DEWA Main Office,25.2,55.3
+329001,57,5.0,2,Dubai Abattoir 1,25.3,55.4
+468501,56,0.0,1,Dubai Frame,25.2,55.3
+322102,56,3.0,1,"Ajman, Union National Bank 2",25.4,55.4
+802501,56,4.0,1,Dubai Safari Park,25.2,55.4
+817501,56,9.5,2,"Al Nahda 1, Medical Fitness Centre 1",25.3,55.4
+235102,56,3.0,1,Mudon Al Salam Town Centre 2,25.0,55.3
+235401,56,2.5,1,Mudon Exit 1,25.0,55.3
+235302,56,3.0,1,"Mudon, 2nd Roundabout 2",25.0,55.3
+235201,56,2.5,1,"Mudon, 3rd Roundabout 1",25.0,55.3
+364102,56,3.0,1,"Ajman, Al Manama Mall 2",25.4,55.4
+483502,56,3.0,1,"Ajman, Safeer Mall 2",25.4,55.5
+484502,56,3.0,1,"Ajman, Grand Mart 2",25.4,55.4
+491101,56,4.0,1,Al Madar Scala Tower 2,25.2,55.3
+522102,56,4.0,1,Volante Dubai Tower 2,25.2,55.3
+494102,56,4.0,1,Clayton Residency 2,25.2,55.3
+323102,56,3.0,1,"Ajman, Giant Supermarket 2",25.4,55.4
+503011,55,6.0,1,"Satwa, Bus Station 11",25.2,55.3
+471501,55,3.5,1,Kibsons,25.2,55.4
+179102,55,3.5,1,"Al Quoz, Bus Station 2",25.1,55.2
+684002,55,3.5,1,Dubai American Academy 2,25.1,55.2
+574001,55,4.5,1,"Al Quoz, Clinic 1",25.2,55.3
+199003,55,3.0,1,City Centre Metro Bus Stop 1-3,25.3,55.3
+123004,55,6.0,1,Union Bus Station 4,25.3,55.3
+286502,55,4.0,1,"Ras Al Khor Industrial Area 1, Manama Street 1",25.2,55.3
+211101,55,3.0,1,"Ras Al Khor, Veg. Mkt. Customs Office 1",25.2,55.4
+228501,55,4.0,1,Emirates General Petroleum Corporation,25.2,55.3
+873001,55,2.5,1,Middle East Broadcasting Center,25.1,55.2
+495501,55,3.5,1,"Ras Al Khor Industrial Area 1, Manama Street 2",25.2,55.4
+765502,55,3.0,1,"Al Barsha, Street 23, Noor Center for Training 2",25.1,55.2
+284502,55,3.0,1,"Al Barsha, Mawakeb School 2",25.1,55.2
+135102,55,3.0,1,"Al Barsha Heights, Mazoon Hotel & Apartments 2",25.1,55.2
+189501,55,3.0,1,Mall of the Emirates 2-1,25.1,55.2
+836502,55,3.0,1,"Al Barsha, Street 23, Dunes Hotel 2",25.1,55.2
+775501,55,4.5,1,"Al Quoz, J Mart Supermarket 1",25.2,55.2
+251502,55,3.0,1,"University of Wollongong , Dubai Internet City 2",25.1,55.2
+553001,55,4.0,1,Gulf News 1,25.2,55.3
+185501,55,4.0,1,Dubai Modern School,25.2,55.3
+344502,55,3.5,1,Used Car Exhibition 2,25.2,55.4
+927001,54,2.5,1,Quds Street 1,25.3,55.4
+928001,54,2.5,1,Quds Street 2,25.3,55.4
+618201,54,3.0,1,"JVC, Oxford Boulevard 1",25.1,55.2
+235501,54,3.0,2,Knowledge Village Main Gate 1,25.1,55.2
+241602,54,3.0,1,"Al Barsha, GEMS Founders School 2",25.1,55.2
+241601,54,2.5,1,"Al Barsha, GEMS Founders School 1",25.1,55.2
+625101,54,3.0,1,"JVC, Qamash Blvd A-1",25.1,55.2
+626101,54,3.0,1,"JVC, Sandoval Lane Apartments 1",25.1,55.2
+107501,54,3.0,1,"JVC, Mirabella Villas 2",25.1,55.2
+618301,54,3.0,1,"JVC, Sky Hills Residence 2-1",25.1,55.2
+161504,54,2.5,1,Deira City Center Bus Station 4,25.3,55.3
+619101,54,3.0,1,"JVC, Le Grand Chateau Block A-1",25.1,55.2
+187501,54,3.5,2,Dubai Knowledge Village Block 3-1,25.1,55.2
+667101,54,3.0,1,"Dubai Science Park, Foremarke School 1",25.1,55.2
+229201,54,3.0,1,"Abu Hail, Union Coop",25.3,55.3
+224102,54,3.5,1,"Baraha, Eid Musallah 2",25.3,55.3
+613201,54,3.0,1,"JVC, Alfa Villas 1",25.0,55.2
+615101,54,3.0,1,"JVC, Atlantis S 1",25.1,55.2
+618101,54,3.0,1,"JVC, La Riveira Estates 1",25.1,55.2
+616101,54,3.0,1,"JVC, Emirates Garden Rose 2 Apartments 1",25.1,55.2
+616201,54,3.0,1,"JVC, Community Park 1",25.1,55.2
+299001,54,3.5,2,Dubai Knowledge Village Conference Centre 1,25.1,55.2
+321001,54,2.5,1,"JVC, Samer Park",25.1,55.2
+131002,54,3.5,1,"Baraha, Street 2",25.3,55.3
+104501,54,3.0,1,"JVC, Diamond Views 3",25.1,55.2
+106501,54,3.0,1,"JVC, Mirabella Villas 6",25.1,55.2
+623101,54,3.0,1,"JVC, Nakheel Villas T12-1",25.1,55.2
+615102,54,3.0,1,"JVC, Atlantis S 4",25.1,55.2
+667102,54,2.5,1,"Dubai Science Park, Foremarke School 2",25.1,55.2
+615201,54,3.0,1,"JVC, Binghatti Tulip 1",25.1,55.2
+617101,54,3.0,1,"JVC, Judi Palace Apartments 1",25.1,55.2
+352101,53,3.0,1,"Al Barsha, Al Waseer Compound Villas",25.1,55.2
+976002,53,3.0,2,Solico 2,25.0,55.1
+548501,53,3.5,1,"The Green Community, Terrace Apartments 1",25.0,55.2
+547501,53,3.5,1,Dubai Investment Park Offices 1,25.0,55.2
+836501,53,3.0,1,"Al Barsha, Street 23, Dunes Hotel 1",25.1,55.2
+765501,53,3.0,1,"Al Barsha, Street 23, Noor Center for Training 1",25.1,55.2
+284501,53,3.5,1,"Al Barsha, Mawakeb School 1",25.1,55.2
+912002,53,2.5,3,International Center For Biosaline Agriculture 2,25.1,55.4
+126901,53,3.0,1,Azizi Star Building,25.0,55.1
+770101,53,3.5,1,Jebel Ali Bus Depot External,25.0,55.1
+129701,53,3.0,1,Glamz Residence Tower 2 1,25.0,55.1
+129601,53,3.5,1,Shasta Azizi Tower,25.0,55.1
+604502,53,2.0,1,Al Garhoud Metro Bus Stop 2,25.2,55.3
+730502,53,3.5,1,The Gardens Metro Bus Stop 2,25.0,55.1
+606101,53,2.5,1,"Indian High School, Al Garhoud",25.2,55.3
+344501,53,3.5,1,Used Car Exhibition 1,25.2,55.4
+538101,53,3.0,2,Port Saeed Transport Company,25.0,55.1
+237502,53,3.0,2,"Nad Al Shiba 2, Main Masjid 2",25.2,55.3
+160102,53,3.5,1,Discovery Garden 16-2,25.0,55.1
+345501,53,3.5,1,Vegetable Market 1,25.2,55.4
+188502,53,3.0,1,Mall of the Emirates 1-2,25.1,55.2
+975002,53,3.0,2,Falcon Chemicals 2,25.0,55.1
+127501,52,3.0,1,"Al Quoz, Cemetery",25.2,55.2
+723501,52,3.5,1,National Paints Metro Bus Stop Landside,25.1,55.1
+415002,52,3.0,1,"Dubai Science Park, City Center 2",25.1,55.2
+581001,52,3.0,1,Pepsi Cola Factory,25.2,55.2
+578001,52,3.0,1,"Al Quoz, Housing 2",25.2,55.3
+128501,52,3.5,1,"Al Quoz, Unimex 1",25.2,55.2
+571001,52,3.0,1,"Al Quoz, BMW Showroom 1",25.2,55.2
+153301,52,3.5,1,Al Quoz 4th Street,25.2,55.2
+418001,52,3.0,1,"Arjan, Sheraton Building 1",25.1,55.2
+606001,52,3.5,1,Bosch Center 1,25.2,55.2
+485501,52,3.5,1,"Arjan, Damac Westside Buildings 1",25.1,55.2
+605001,52,3.5,1,Marine Center 1,25.2,55.2
+490501,52,3.0,1,Dubai Science Park Complex 1,25.1,55.2
+487502,52,3.0,1,"Arjan, Domus Hotels Staff Buildings 2",25.1,55.2
+486502,52,3.5,1,"Arjan, Geepas Tower 2",25.1,55.2
+486501,52,3.5,1,"Arjan, Geepas Tower 1",25.1,55.2
+485502,52,3.5,1,"Arjan, Damac Westside Buildings 2",25.1,55.2
+577001,52,3.0,1,"Al Quoz, Housing 1",25.2,55.3
+431002,52,3.5,1,"Arjan, Damac Northside Buildings 2",25.1,55.2
+431001,52,3.0,1,"Arjan, Damac Northside Buildings 1",25.1,55.2
+573002,52,3.5,1,Oasis Center 2,25.2,55.2
+318001,51,3.5,1,"Al Barsha South 1, Mohammed Bin Rashid Housing C-1",25.1,55.2
+318002,51,3.5,1,"Al Barsha South 1, Mohammed Bin Rashid Housing C-2",25.1,55.2
+976001,51,2.0,2,Solico 1,25.0,55.1
+980001,51,3.0,1,"Al Quoz, Al Habtoor Engineering 1",25.1,55.2
+200305,51,4.5,1,Al Baraha Bus station 5,25.3,55.3
+503008,51,3.5,1,"Satwa, Bus Station 8",25.2,55.3
+393602,51,0.5,1,"Al Khawaneej 2, Industrial Area 4 - 2",25.2,55.6
+181101,51,3.0,1,"Al Quoz, Al Qeaim Public Kitchen 1",25.1,55.2
+307001,51,3.0,1,"Al Barsha South 1, Mohammed Bin Rashid Housing A-1",25.1,55.2
+307002,51,3.5,1,"Al Barsha South 1, Mohammed Bin Rashid Housing A-2",25.1,55.2
+173502,51,3.0,1,"Al Quoz, T. Choithram Stores 2",25.1,55.2
+415001,51,3.0,1,"Dubai Science Park, City Center 1",25.1,55.2
+310001,51,3.0,1,"Al Barsha South, Street 16-1",25.1,55.2
+310002,51,3.5,1,"Al Barsha South, Street 16-2",25.1,55.2
+310501,51,3.5,1,"Al Barsha South 1, Aswaaq Mall 1",25.1,55.2
+310502,51,3.5,1,"Al Barsha South 1, Aswaaq Mall 2",25.1,55.2
+656001,51,3.0,1,ETA SwitchGear Manufacturing,25.1,55.2
+615001,51,3.5,1,"Honda, Training Center1",25.1,55.2
+809001,51,2.0,2,Sultan Khalifa Masjid,25.2,55.5
+660001,51,3.5,1,ETA Profiles 1,25.1,55.2
+852002,51,3.0,1,"Al Quoz, Cemex RMC Topmix 2",25.1,55.2
+618001,51,3.0,1,Speedwell Decor 1,25.1,55.2
+345002,51,2.0,2,"Mushrif, Eppco 2",25.2,55.4
+810001,51,2.0,2,Al Khawaneej Road 3,25.2,55.5
+378005,51,0.5,1,"Al Qusais, Bus Station 5",25.3,55.4
+859002,51,3.0,1,"Al Quoz, Dubai Center Driving School 2",25.1,55.2
+659001,51,3.5,1,Al Quoz Mall 1,25.1,55.2
+668101,51,3.0,1,"Dubai Science Park, Pharmex Pharmaceuticals FZ",25.1,55.2
+812002,51,2.0,2,Mizhar 2 Turnoff 2,25.2,55.5
+814001,51,2.0,2,Al Khawaneej Road 1,25.2,55.5
+808001,51,2.0,2,Al Khawaneej Road 4 1,25.2,55.5
+491501,51,3.0,1,Dubai Science Park Laboratory Complex 1,25.1,55.2
+817002,51,3.0,2,Al Khawaneej Boys School 2,25.2,55.5
+821002,51,3.0,2,"Amardi, Road 1-2",25.2,55.5
+820002,51,3.0,2,"Imam Al Shafi Masjid, Amardi 2",25.2,55.5
+816002,51,3.0,2,Bin Bisher Farm 2,25.2,55.5
+413202,51,3.0,1,"Dubai Science Park, Villa Lantana 2",25.1,55.2
+413001,51,3.0,1,"Dubai Science Park, Villa Lantana 1",25.1,55.2
+908001,51,2.5,2,"Nad Al Shiba, Intersection 1-1",25.2,55.3
+237501,51,2.5,2,"Nad Al Shiba 2, Main Masjid 1",25.2,55.3
+851502,51,3.0,1,"Al Quoz, Azzani Ready Mix 2",25.1,55.2
+819002,51,3.0,2,Orient Irrigation Services 2,25.2,55.5
+826002,51,3.0,2,"Awir, CMC Rounabout 2",25.2,55.5
+824002,51,3.0,2,"Amardi, Road 4-2",25.2,55.5
+627001,51,3.0,1,Masaood Bergum Construction,25.2,55.2
+628001,51,3.0,1,Berger Paints,25.1,55.2
+825002,51,3.0,2,"Awir, Etisalat 2",25.2,55.5
+358002,51,2.0,2,"Mushrif, Park 2",25.2,55.5
+308001,51,3.0,1,"Al Barsha South 1, Mohammed Bin Rashid Housing B-1",25.1,55.2
+308002,51,3.5,1,"Al Barsha South 1, Mohammed Bin Rashid Housing B-2",25.1,55.2
+975001,51,2.0,2,Falcon Chemicals 1,25.0,55.1
+215120,51,0.5,1,Etisalat Bus Station 20,25.3,55.4
+704101,50,4.0,1,"Masfoot, Residential Building Terminus",24.8,56.1
+858003,50,4.0,1,"Hatta, Bus Station 3",24.8,56.1
+525001,50,3.5,1,"Wasl, Terminus",25.2,55.3
+872002,50,1.5,1,"Al Quoz, Pure Water Filling Company 1",25.1,55.2
+440501,50,2.5,1,Ministry of Education Workshop,25.3,55.4
+979002,50,2.0,1,"Al Quoz, Al Shirawi Equipment Co 2",25.1,55.2
+146501,50,2.0,2,"International City, ibis Styles Hotel",25.2,55.4
+818001,49,2.5,2,"Rawabi Diary, Crossing 1",25.2,55.5
+630301,49,2.5,1,"Al Quoz, Bus Station External",25.1,55.2
+127201,49,2.5,1,Aswaq Jima Hyper Market 1,25.2,55.3
+127202,49,2.5,1,Aswaq Jima Hyper Market 2,25.2,55.3
+980002,49,2.5,1,"Al Quoz, Al Habtoor Engineering 2",25.1,55.2
+820001,49,2.0,2,"Imam Al Shafi Masjid, Amardi 1",25.2,55.5
+814101,49,3.0,2,Lootah Equestrian Club,25.2,55.5
+817001,49,2.5,2,Al Khawaneej Boys School 1,25.2,55.5
+346001,49,3.0,2,"Mushrif, Masjid 1",25.2,55.4
+181102,49,2.5,1,"Al Quoz, Al Qeaim Public Kitchen 2",25.1,55.2
+283502,49,3.0,1,"Al Quoz, Emirates Post Office 2",25.1,55.2
+669001,49,3.0,1,"Al Quoz, Gargash 1",25.1,55.2
+855002,49,3.0,1,"Al Quoz, Al Shamsi Steel Manufacturing Co 2",25.1,55.2
+824001,49,2.0,2,"Amardi, Road 4-1",25.2,55.5
+183502,49,3.0,1,Hadiqa Street 2,25.2,55.2
+826001,49,2.0,2,"Awir, CMC Rounabout 1",25.2,55.5
+537001,49,3.0,1,"Wasl Road, Box Park 2-1",25.2,55.2
+120102,49,2.5,1,Al Khail Heights Apartment 2,25.2,55.3
+345001,49,3.0,2,"Mushrif, Eppco 1",25.2,55.4
+120101,49,2.5,1,Al Khail Heights Apartment 1,25.2,55.3
+816001,49,2.5,2,Bin Bisher Farm 1,25.2,55.5
+825001,49,2.0,2,"Awir, Etisalat 1",25.2,55.5
+821001,49,2.0,2,"Amardi, Road 1-1",25.2,55.5
+812001,49,3.0,2,Mizhar 2 Turnoff 1,25.2,55.5
+808002,49,3.0,2,Al Khawaneej Road 4 2,25.2,55.5
+809101,49,3.0,2,Al Khawaneej Road 2,25.2,55.5
+126601,49,2.5,1,Scholar Academy 1,25.2,55.3
+126602,49,3.0,1,Scholar Academy 2,25.2,55.3
+358001,49,3.0,2,"Mushrif, Park 1",25.2,55.5
+903510,48,1.5,1,Ibn Battuta Bus Station 10,25.0,55.1
+256101,48,1.5,1,Al Jafiliya Bus Station 1,25.2,55.3
+576002,48,3.5,1,"Al Quoz, Dubai Municipality Center 2",25.2,55.3
+574002,48,4.0,1,"Al Quoz, Clinic 2",25.2,55.3
+513901,48,2.0,1,Zayed International Airport - Terminal A,24.5,54.6
+775502,48,4.0,1,"Al Quoz, J Mart Supermarket 2",25.2,55.2
+507102,47,3.0,1,"Motor City, Dubai Autodrome & Business Park 2",25.0,55.2
+507101,47,3.5,1,"Motor City, Dubai Autodrome & Business Park 1",25.0,55.2
+521101,47,3.0,1,Hidayath Stainless Steel 1,25.0,55.2
+517101,47,3.0,1,"DIP, ULMA-1",25.0,55.2
+169101,47,2.5,1,Can Pack Middle East 1,25.0,55.2
+541002,47,3.5,1,"Al Wasl, 13th Steet",25.2,55.3
+543002,47,3.5,1,DEWA Al Wasl Customer Happiness Center 2,25.2,55.3
+170101,47,2.5,1,Green Field Community School 1,25.0,55.2
+305701,47,3.0,1,Al Nahda Center,25.3,55.4
+880002,47,2.5,1,Dubai Womens College 2,25.3,55.4
+168101,47,2.5,1,"DIP, Prakash Tradings 1",25.0,55.2
+508102,47,3.0,1,"Motor City, Autodrome Stadium 2",25.0,55.2
+506102,47,3.0,1,"Motor City, Spinneys Market 2",25.0,55.2
+700502,47,2.5,1,Dubai Police Academy 2,25.1,55.2
+508101,47,3.5,1,"Motor City, Autodrome Stadium 1",25.0,55.2
+705501,47,3.0,1,Insurance Market Metro Bus Stop Landside 1,25.1,55.2
+700501,47,2.0,1,Dubai Police Academy 1,25.1,55.2
+505102,47,3.0,1,"Motor City, Uptown Appartments 2",25.0,55.2
+505101,47,3.5,1,"Motor City, Uptown Appartments 1",25.0,55.2
+305601,47,3.0,1,Salman Farsi Iranian Boys School,25.3,55.4
+506101,47,3.5,1,"Motor City, Spinneys Market 1",25.0,55.2
+544001,46,2.0,1,Al Fahidi Historical Neighbourhood,25.3,55.3
+456101,46,3.0,2,"Al Warsan 3, Civil Defence Training Centre",25.2,55.5
+547001,46,2.0,1,Bur Dubai Al Nahda Street 2,25.3,55.3
+545001,46,2.0,1,Bur Dubai Abra Station,25.3,55.3
+303201,46,2.5,1,"Al Quoz, Kanoo Machinery Company 1",25.1,55.2
+517102,46,2.5,1,"DIP, ULMA-2",25.0,55.2
+171501,46,2.0,1,Dubai Museum,25.3,55.3
+541501,46,2.5,1,Bassma Building,25.3,55.3
+494001,46,2.5,1,"Wasl, Road 1-1",25.2,55.3
+647501,46,3.0,1,"Al Nahda, 19A Street 2",25.3,55.4
+492001,46,2.5,1,Iranian Hospital 1,25.2,55.3
+170102,46,3.0,1,Green Field Community School 2,25.0,55.2
+542501,46,2.0,1,9th Street,25.3,55.3
+353101,46,3.5,1,"Al Nahda, Al Ameen Private School",25.3,55.4
+397001,46,2.0,1,"Fahidi, Roundabout 1",25.3,55.3
+304201,46,2.5,1,"Al Quoz, Bin Ghaleith Masjid 1",25.1,55.2
+304202,46,2.0,1,"Al Quoz, Bin Ghaleith Masjid 2",25.1,55.2
+314001,46,2.5,1,"Maktoum Hospital Road, Cemetry",25.3,55.3
+521102,46,2.5,1,Hidayath Stainless Steel 2,25.0,55.2
+182101,46,3.0,1,Dubai Womens College 3 1,25.3,55.4
+546001,46,2.0,1,Bur Dubai Al Nahda Street 1,25.3,55.3
+303202,46,2.0,1,"Al Quoz, Kanoo Machinery Company 2",25.1,55.2
+540501,46,2.5,1,Umm Hurair Residences 3,25.3,55.3
+183102,46,3.0,1,Dubai Womens College Main Entrance 2,25.3,55.4
+798002,45,3.0,1,Ras Al Khor 6-2,25.2,55.3
+554001,45,3.5,1,"Safa, Safest Way 1",25.2,55.3
+123401,45,0.0,1,Mohammed bin Rashid Library,25.2,55.3
+502501,45,2.5,1,"The Green Community, West Gate Entrance 1",25.0,55.2
+433502,45,2.5,1,Dubai Production City F Street 2,25.0,55.2
+797002,45,3.5,1,Ras Al Khor 5-2,25.2,55.3
+794002,45,3.5,1,"Ras Al Khor, Customs 2",25.2,55.3
+503501,45,2.5,1,"The Green Community, East Gate Entrance 1",25.0,55.2
+229502,45,2.0,1,Tilal Al Ghaf 2,25.0,55.2
+504501,45,2.5,1,"The Green Community, Main Gate Entrance 1",25.0,55.2
+206002,45,2.5,1,"Wuhaida, School 2",25.3,55.3
+505501,45,2.5,1,"The Green Community, Choithram Supermarket 1",25.0,55.2
+799002,45,3.0,1,Ras Al Khor 7-2,25.2,55.4
+229501,45,2.0,1,Tilal Al Ghaf 1,25.0,55.2
+204002,45,2.5,1,Hamriya 2,25.3,55.3
+434601,45,2.5,1,"Dubai Production City, Midtown 1",25.0,55.2
+792002,45,3.5,1,Ras Al Khor 1-2,25.2,55.3
+125501,45,3.0,1,Kuwait Road 1,25.3,55.3
+385003,44,2.5,1,Al Ghubaiba Bus Station 3,25.3,55.3
+608101,44,2.0,1,"DIP 2, Al Salam Masjid",25.0,55.2
+474101,44,2.5,1,Royal Engineering Fabrication Company 1,25.0,55.1
+320001,44,3.0,1,"Al Badaa, Street 6B",25.2,55.3
+521801,44,3.0,1,"Al Warsan Fourth, Bus Stop 3 - 1",25.2,55.4
+548502,44,2.5,1,"The Green Community, Terrace Apartments 2",25.0,55.2
+547502,44,2.5,1,Dubai Investment Park Offices 2,25.0,55.2
+609501,44,2.5,1,"DIP 2, Civil Defence",25.0,55.2
+213501,44,2.5,1,"The Greens, Al Dhafra 1",25.1,55.2
+200601,44,2.5,1,"Dubai Studio City, Glitz 2",25.0,55.2
+200701,44,2.5,1,"Dubai Studio City, Glitz 3",25.0,55.2
+212501,44,2.5,1,"The Greens, Al Arta 1",25.1,55.2
+354101,44,2.5,1,"Muhaisnah 4, Madina Mall 2-1",25.3,55.4
+539101,44,2.5,1,"Jebel Ali Industrial Area, Quality Mix 1",25.0,55.1
+536602,44,3.0,1,"Silicon Oasis, Cedre Villas 2",25.1,55.4
+653501,44,2.5,1,"DIP 2, 74th Street",25.0,55.2
+521601,44,3.0,1,"Al Warsan Fourth, Bus Stop 1 - 1",25.1,55.4
+654501,44,2.5,1,"DIP 2, Yalayis Centre",25.0,55.2
+471101,44,2.5,1,All Metal Industries Foundry L.L.C-1,25.0,55.1
+521701,44,3.0,1,"Al Warsan Fourth, Bus Stop 2 - 1",25.1,55.4
+468201,44,3.0,1,Al Garhoud Park 5th Street,25.2,55.3
+258501,44,2.5,1,Media City Tram Bus Station 1,25.1,55.1
+253001,44,2.5,1,"Rashidiya, Veterinary Clinic",25.2,55.4
+525502,44,2.5,1,Regent International School 2,25.1,55.2
+149501,44,2.5,2,"Nad Al Shiba, ENBD HQ 1",25.2,55.3
+651501,44,2.5,1,"DIP 2, 63rd Street",25.0,55.2
+538502,44,3.0,1,"Al Badaa, Waleed Villas, Street 6B-2",25.2,55.3
+472101,44,2.5,1,Bustan Macaroni & Noodles Co 1,25.0,55.1
+290602,44,3.0,1,"Silicon Oasis, RTI Dubai 2",25.1,55.4
+331002,44,2.5,1,Oxford School 2,25.3,55.4
+275201,43,2.5,1,Al Sabkha Road,25.3,55.3
+187001,43,2.5,1,Ministry of Environment 1,25.3,55.3
+126701,43,2.5,1,Aldar Properties,25.1,55.2
+126801,43,2.5,1,Gulf Insurance Company,25.1,55.2
+208201,43,2.5,1,Al Manara Street 2-1,25.2,55.2
+207001,43,2.5,1,"Hamriya, Clinic 1",25.3,55.3
+436502,43,2.5,1,Publishing Pavilion Building 2,25.0,55.2
+543101,43,3.0,1,"Dubai World Central, Offices Park 1",24.9,55.1
+544101,43,2.5,1,"Dubai World Central, CBG Group 1",24.9,55.1
+111001,43,2.5,1,Khansa School 1,25.3,55.3
+190101,43,2.5,1,"Jebel Ali Industrial Area, Star Super Cement 1",25.0,55.1
+191101,43,2.5,1,Specialist Services 1,25.0,55.1
+192101,43,2.5,1,"Jebel Ali Industrial Area, National Polystyrene 1",25.0,55.1
+193101,43,2.0,1,"Jebel Ali Industrial Area,Cleenol Middle East 1",25.0,55.1
+163502,43,2.0,1,Lulu Village 2,25.3,55.4
+474102,43,2.5,1,Royal Engineering Fabrication Company 2,25.0,55.1
+649301,43,3.0,1,Aerospace Supply Chain Zone,24.9,55.2
+279101,43,2.5,1,"Jebel Ali Industrial Area, Etisalat Tower 1",25.0,55.1
+641101,43,2.5,1,Wade Adams Redimix 1,25.0,55.1
+608301,43,2.5,1,Umm Suqeim 3 26th Street,25.1,55.2
+472102,43,2.5,1,Bustan Macaroni & Noodles Co 2,25.0,55.1
+220501,43,2.5,1,"Jebel Ali Industrial Area, Scientechnic LLC-1",25.0,55.1
+471102,43,2.5,1,All Metal Industries Foundry L.L.C 2,25.0,55.1
+498101,43,2.5,1,"Dubai World Central, Freight House 1",24.9,55.1
+499101,43,2.5,1,"Dubai World Central, Gate 6-1",24.9,55.1
+433501,43,2.0,1,Dubai Production City F Street 1,25.0,55.2
+434702,43,2.5,1,"Dubai Production City, Entrance 1 2",25.0,55.2
+434501,43,2.0,1,"Dubai Production City, Entrance 2 1",25.0,55.2
+435502,43,2.5,1,Qasr Sabah 2,25.0,55.2
+393002,42,2.0,1,Silicon Oasis High Bay 2,25.1,55.4
+608201,42,2.5,1,"Umm Suqeim, 19A St",25.1,55.2
+498102,42,2.5,1,"Dubai World Central, Freight House 2",24.9,55.1
+463001,42,2.0,1,Mira Oasis,25.0,55.3
+499102,42,2.5,1,"Dubai World Central, Gate 6-2",24.9,55.1
+448501,42,2.0,1,Mira 5 Community,25.0,55.3
+445501,42,2.0,1,Mira Towncentre,25.0,55.3
+536601,42,2.0,1,"Silicon Oasis, Cedre Villas 1",25.1,55.4
+544102,42,2.5,1,"Dubai World Central, CBG Group 2",24.9,55.1
+444501,42,2.5,1,Town Square 1,25.0,55.3
+197502,42,2.0,1,"Al Nahda, Zuleikha Hospital 2",25.3,55.4
+196502,42,2.0,1,"Al Nahda, The Sheffeild Private School 2",25.3,55.4
+521702,42,2.0,1,"Al Warsan Fourth, Bus Stop 2 - 2",25.1,55.4
+521602,42,2.0,1,"Al Warsan Fourth, Bus Stop 1 - 2",25.1,55.4
+543102,42,2.5,1,"Dubai World Central, Offices Park 2",24.9,55.1
+521802,42,2.0,1,"Al Warsan Fourth, Bus Stop 3 - 2",25.1,55.4
+816602,42,7.0,2,Al Nahda Taweej 2,25.3,55.4
+494501,42,2.5,1,Town Square 2,25.0,55.3
+271101,42,2.5,1,Al Huraiz Establishment,25.3,55.4
+290601,42,2.0,1,"Silicon Oasis, RTI Dubai 1",25.1,55.4
+301001,42,2.0,1,"Joyalukkas warehouse, Doha Road",25.3,55.4
+302001,42,2.0,1,"Arabian Factory, Doha Road",25.3,55.4
+790101,41,1.5,1,Al Munawalah Street 1,24.9,55.1
+607501,41,1.5,1,John Crane Middle East,25.0,55.1
+745101,41,2.0,1,JAFZA Industries Street 1,24.9,55.1
+616501,41,2.0,1,Nuplas Industry Limited,25.0,55.1
+748001,41,1.5,1,Customs Checking Area 1,25.0,55.1
+626501,41,1.5,1,Transworld Group Of Companies,25.0,55.1
+747001,41,1.5,1,BMA Limited,25.0,55.1
+497501,41,2.0,1,Bridgeway Industries,25.0,55.1
+352001,41,1.5,1,"Jebel Ali Free Zone, ENOC Petrol Station",25.0,55.1
+745201,41,2.0,1,JAFZA Industries Street 2,24.9,55.1
+353001,41,2.0,1,Naffco Clock Roundabout 1,25.0,55.1
+745301,41,2.0,1,JAFZA Industries Street 3,24.9,55.1
+621501,41,2.0,1,Perfect Steel Free Zone Company,25.0,55.1
+843002,41,2.0,2,"Awir, Terminus 2",25.2,55.5
+353002,41,2.0,1,Naffco Clock Roundabout 2,25.0,55.1
+790301,41,2.0,1,Al Munawalah Street 3,24.9,55.1
+492501,41,2.0,1,Al Ras Steel Trading,25.0,55.1
+610501,41,2.0,1,IML,25.0,55.1
+790201,41,2.0,1,Al Munawalah Street 2,24.9,55.1
+605501,41,2.0,1,JEL Corporation,25.0,55.1
+221502,41,3.0,1,"Dubai Outsource City, Amity University Dubai 2",25.1,55.4
+163101,41,1.5,1,Jebel Ali Free Zone South Accommodation,24.9,55.1
+162101,41,1.5,1,Emmerson,25.0,55.1
+221501,41,3.0,1,"Dubai Outsource City, Amity University Dubai 1",25.1,55.4
+164101,41,2.0,1,Summit Steel,25.0,55.1
+613501,41,2.0,1,Mideast Metals,25.0,55.1
+156101,41,3.0,1,Axis 3 Residence,25.1,55.4
+161101,41,1.5,1,Freight Work,25.0,55.1
+149502,41,2.5,2,"Nad Al Shiba, ENBD HQ 2",25.2,55.3
+499501,41,1.5,1,CWT Logistics,25.0,55.1
+204501,40,3.0,1,"Mizhar 1, D-1",25.2,55.5
+201501,40,3.0,1,"Mizhar 1, A-1",25.2,55.4
+145002,40,2.5,1,Muteena Road 2,25.3,55.3
+205501,40,3.0,1,Al Mizhar Mall 1,25.2,55.5
+206501,40,3.0,1,"Mizhar 1, F-1",25.2,55.5
+234501,40,3.0,1,"Al Mizhir 1, Arabian Center 1",25.2,55.4
+476501,40,2.0,1,Al Ain Central Bus Station,24.2,55.8
+757001,40,1.5,1,"Jebel Ali Free Zone, Sony 1",25.0,55.1
+749002,40,1.5,1,"Jebel Ali Free Zone, Training Center 2",25.0,55.1
+750001,40,1.5,1,Donya Cinema,25.0,55.1
+146002,40,2.5,1,Burj Nahar Mall 2,25.3,55.3
+147002,40,2.5,1,Muteena Entrance 2,25.3,55.3
+139001,40,3.0,1,Muteena,25.3,55.3
+203501,40,3.0,1,"Mizhar 1, C-1",25.2,55.4
+762001,40,1.5,1,"Jebel Ali Free Zone, Nafco 1",25.0,55.1
+756002,40,2.0,1,"Dubai Ports Authority, Free Zone Office 2",25.0,55.1
+385012,40,1.5,1,Al Ghubaiba Bus Station 12,25.3,55.3
+561001,40,3.0,2,"Damac Hills, Golf Promenade 5A",25.0,55.2
+895601,40,2.5,1,Museum of the Future,25.2,55.3
+207501,40,3.0,1,"Mizhar 1, Zayed Educational Complex",25.2,55.5
+560001,40,3.0,2,"Damac Hills, Carrefour",25.0,55.3
+560101,40,3.0,2,"Damac Hills, Golf Vista A",25.0,55.3
+748002,40,1.5,1,Customs Checking Area 2,25.0,55.1
+935501,39,3.0,1,Sobha Realty Metro Bus Stop Seaside,25.1,55.1
+234502,39,2.5,1,"Al Mizhir 1, Arabian Center 2",25.2,55.4
+208501,39,3.0,1,"Mizhar 1, H",25.2,55.5
+895202,39,2.5,1,Nouakchott St 2,25.2,55.4
+247501,39,3.0,1,"JLT, Silver Tower",25.1,55.1
+295101,39,3.0,1,"JLT, Dubai Arch Tower",25.1,55.1
+405501,39,2.5,1,"International City, Manama Street 5 2",25.2,55.4
+174001,39,2.5,1,Manama Road 6-1,25.1,55.4
+292101,39,3.0,1,"JLT, Damas",25.1,55.2
+291101,39,3.0,1,"JLT, Red Diamond",25.1,55.2
+313102,39,2.5,1,"Mizhar 1, Khartoum Street 2",25.3,55.5
+293101,39,3.0,1,"JLT, Tiffany Tower",25.1,55.1
+287101,39,3.0,1,"JLT, Saba 1 Tower",25.1,55.1
+317102,39,1.5,1,"Muhaisnah 2, Al Ghurair Labour Camp 2",25.3,55.4
+297101,39,3.0,1,"JLT, Dubai Star Tower",25.1,55.1
+205502,39,2.5,1,Al Mizhar Mall 2,25.2,55.5
+313101,39,2.5,1,"Mizhar 1, Khartoum Street 1",25.3,55.5
+296001,39,2.5,1,"Mizhar 1, Street 26A",25.2,55.4
+147001,39,3.0,1,Muteena Entrance 1,25.3,55.3
+991001,39,2.5,1,Muhaisnah 1A-1,25.2,55.4
+206502,39,2.5,1,"Mizhar 1, F-2",25.2,55.5
+992001,39,2.5,1,Muhaisnah 1B-1,25.2,55.4
+246501,39,3.0,1,"JLT, Jumeirah Bay X1 Tower",25.1,55.2
+119501,39,3.0,1,"Al Warqaa, Street 25-1",25.2,55.4
+127101,39,2.5,1,"Mizhar 1, Aswaaq Centre 1",25.2,55.5
+127102,39,2.5,1,"Mizhar 1, Aswaaq Centre 2",25.2,55.5
+755001,39,2.5,1,Aster Cedars Hospital 1,25.0,55.1
+756001,39,3.0,1,"Dubai Ports Authority, Free Zone Office 1",25.0,55.1
+519101,39,2.0,1,"Dubai Industrial City, Labour Village 3",24.8,55.1
+119701,39,3.0,1,"Al Warqaa, Street 25-2",25.2,55.4
+119901,39,3.0,1,"Al Warqaa, Street 25-3",25.2,55.4
+151501,39,1.5,1,"Muhaisnah 2, Bus Station External 1",25.3,55.4
+570501,39,3.0,1,DMCC Metro Bus Stop Seaside,25.1,55.1
+145001,39,3.0,1,Muteena Road 1,25.3,55.3
+306001,39,3.0,1,"JLT, Business Center",25.1,55.1
+138001,39,3.0,1,Muteena Park 1,25.3,55.3
+204502,39,2.5,1,"Mizhar 1, D-2",25.2,55.4
+298101,39,3.0,1,"JLT, The Dome Tower",25.1,55.1
+327501,39,2.0,1,Dubai Outsource City 1-1,25.1,55.4
+301501,39,3.0,1,"Mizhar 1, J",25.2,55.5
+118501,39,2.5,1,School of Research Science 1,25.2,55.4
+294101,39,3.0,1,"JLT, Al Ghurair Giga Gold Refinery",25.1,55.1
+456502,38,1.5,1,Al Warqaa C-2,25.2,55.4
+141002,38,2.0,1,"Al Warqaa, Mansoor Sharaf Tower 2",25.2,55.4
+105601,38,2.0,1,"Umm Ramool, Street 25",25.2,55.4
+460502,38,2.0,1,Al Warqaa G-2,25.2,55.4
+903101,38,2.0,1,Al Futtaim Auto Center 1,25.2,55.4
+461502,38,1.5,1,Al Warqaa H-2,25.2,55.4
+903002,38,2.0,1,Nadd Al Hamar Park 2,25.2,55.4
+902902,38,2.0,1,"Nadd Al Hamar, Health Center 2",25.2,55.4
+611002,38,1.5,1,DIP1 Tamcom 2,25.0,55.2
+174002,38,2.0,1,Manama Road 6-2,25.1,55.4
+902901,38,2.0,1,"Nadd Al Hamar, Health Center 1",25.2,55.4
+903301,38,2.0,1,Dubai Commer City Main Entrance,25.2,55.4
+903202,38,2.0,1,Dubai Commer City 2,25.2,55.4
+903201,38,2.0,1,Dubai Commer City 1,25.2,55.4
+903102,38,2.0,1,Al Futtaim Auto Center 2,25.2,55.4
+328502,38,2.0,1,Dubai Outsource City 2-2,25.1,55.4
+327502,38,2.0,1,Dubai Outsource City 1-2,25.1,55.4
+457502,38,1.5,1,Al Warqaa D-2,25.2,55.4
+458502,38,2.0,1,Al Warqaa E-21,25.2,55.4
+126502,38,2.0,1,"Al Warqaa, Ibrahim Tower 2",25.2,55.4
+903401,38,2.0,1,"Nadd Al Hamar Road, Service Road",25.2,55.4
+521502,38,2.0,1,"Al Warqaa, ETISALAT Tower 2",25.2,55.4
+632001,38,2.0,1,Majid Industries 1,25.1,55.2
+359001,38,2.0,1,Dubai Properties,25.1,55.2
+520502,38,2.0,1,"Al Warqaa, Grand Masjid 2",25.2,55.4
+118502,38,2.0,1,School of Research Science 2,25.2,55.4
+841501,38,2.0,1,"Al Garhoud, Sheikh Zayed Housing Program 1",25.2,55.4
+616002,38,2.0,1,International School of Choueifat 2,25.0,55.2
+462502,38,1.5,1,Al Warqaa I-2,25.2,55.4
+612502,38,2.0,1,"DIP1, Schon Business Park 2",25.0,55.2
+517502,38,2.0,1,Al Warqaa Our Own High School 2,25.2,55.4
+195501,38,2.0,1,Abu Hail Bus Station 1,25.3,55.3
+516502,38,2.0,1,"Al Warqaa, Sharjah American Intl School 2",25.2,55.4
+274001,38,2.0,1,"Dubai Police, Planning & Development Department",25.3,55.4
+519502,38,2.0,1,"Al Warqaa, Emirates Post 2",25.2,55.4
+902801,38,2.0,1,"Nadd Al Hamar, Aswaq Mall 1",25.2,55.4
+902702,38,2.0,1,"Nadd Al Hamar, One Square Mall 2",25.2,55.4
+902701,38,2.0,1,"Nadd Al Hamar, One Square Mall 1",25.2,55.4
+902602,38,2.0,1,"Nadd Al Hamar, Avenues 2",25.2,55.4
+902601,38,2.0,1,"Nadd Al Hamar, Avenues 1",25.2,55.4
+125102,38,2.0,1,"Al Warqaa, Desert Group Building 5-2",25.2,55.4
+124502,38,2.0,1,"Al Warqaa, Charity Tower 2",25.2,55.4
+124102,38,2.0,1,"Al Warqaa, ASCANA 3 Building 2",25.2,55.4
+527101,38,1.5,1,Sun Rise Metal Coting 1,25.0,55.2
+762801,38,1.5,1,Aujan Industries,25.0,55.2
+762701,38,1.5,1,"DIP, 86 Street 1",25.0,55.2
+762601,38,1.5,1,Jebel Ali Shopping Center,25.0,55.2
+526101,38,1.5,1,Rig Metal Inds 1,25.0,55.2
+651101,38,2.0,1,"Al Garhoud, American College of Dubai",25.2,55.4
+114601,38,2.0,1,"International City, Manama Street 5 1",25.2,55.4
+650101,38,2.0,1,"Al Garhoud, Al Khaleej National School",25.2,55.4
+902501,38,2.0,1,"Nadd Al Hamar, The City School Intl.",25.2,55.4
+129502,38,2.0,1,"Al Warqaa, International Academic School 2",25.2,55.4
+644001,38,2.0,1,Emirates Printing Press 1,25.1,55.2
+638001,38,2.0,1,"Khaleej, Metal Coating 1",25.1,55.2
+640001,38,2.0,1,Bartawi Camps 1,25.1,55.2
+639001,38,2.0,1,Rostamani Steel Mills 1,25.1,55.2
+637001,38,2.0,1,Emirates Industries 1,25.1,55.2
+643001,38,2.0,1,ETA Steel Works 1,25.1,55.2
+902802,38,2.0,1,"Nadd Al Hamar, Aswaq Mall 2",25.2,55.4
+105801,38,2.0,1,"Umm Ramool, Areen East West",25.2,55.4
+453502,38,2.0,1,Al Warqaa Masjid 2,25.2,55.4
+454502,38,1.5,1,Al Warqaa A-2,25.2,55.4
+455502,38,1.5,1,Al Warqaa B-2,25.2,55.4
+133102,38,2.0,1,"Al Warqaa, La Lune Building 2",25.2,55.4
+999001,38,2.0,1,Joton Paints 1,25.1,55.2
+105701,38,2.0,1,"Umm Ramool, Street 25, Khansaheb",25.2,55.4
+444301,37,2.0,1,"Oud Al Muteena, 32 Street",25.3,55.4
+713001,37,2.0,1,Jebel Ali Gardens 7,25.0,55.1
+993001,37,2.0,1,Muhaisnah 1C-1,25.2,55.4
+642101,37,1.5,1,Emirates Group Logistics Center 1,25.3,55.4
+648502,37,1.5,1,"Muhaisnah 4, Lootah Building 2",25.3,55.4
+635001,37,2.0,1,National Taxi 1,25.1,55.2
+456201,37,2.0,1,"Al Warsan, DEWA Staff Accommodation",25.1,55.4
+456301,37,2.0,1,"Al Warsan, DEWA Logistics",25.2,55.4
+705001,37,1.5,1,"Jebel Ali Gardens, Turnoff 1",25.0,55.1
+712001,37,1.5,1,Jebel Ali Gardens 6,25.0,55.1
+259101,37,2.0,1,"Al Nahda 1, Sama Residence",25.3,55.4
+634002,37,2.0,1,Danways Emarat 2,25.1,55.2
+421501,37,2.0,1,"Oud Al Muteena 2, H-1",25.3,55.4
+122201,37,2.0,1,"Muhaisnah 2, Medical Fitness Centre 1",25.3,55.4
+531101,37,3.0,1,Lease Offices,25.0,55.1
+481501,37,2.0,1,"Sharjah, Hala Building 1",25.3,55.4
+642102,37,2.0,1,Emirates Group Logistics Center 2,25.3,55.4
+675002,37,2.0,1,Habtoor Equipment Corporation 2,25.1,55.2
+676002,37,2.0,1,"Rigid Construction, Camps 2",25.1,55.2
+293501,37,2.0,1,"Mirdiff, Mediclinic",25.2,55.4
+211202,37,2.0,1,Muhaisnah Health Center 2,25.2,55.4
+469501,37,2.0,1,Dubai Municipaclity Nursery 1,25.2,55.5
+469502,37,2.0,1,Dubai Municipaclity Nursery 2,25.2,55.5
+409501,37,2.0,1,"Oud Al Muteena 2, F-1",25.3,55.5
+619002,37,2.0,1,"Muntaza, Festival Plaza 2",25.0,55.1
+355104,37,2.0,1,"Muhaisnah 1, Etihad Mall 4",25.2,55.4
+768002,37,3.0,1,Gulf Denims Limited 2,25.0,55.0
+768001,37,2.5,1,Gulf Denims Limited 1,25.0,55.0
+258101,37,2.0,1,"Al Nahda 1, Mattar Plaza",25.3,55.4
+619301,37,1.5,1,Muntaza Complex 1,25.0,55.1
+618901,37,2.0,1,Gardenia Townhomes Gate 3,25.0,55.1
+270101,37,2.0,1,"Al Warsan 3, RTA Staff Accommodation 1",25.2,55.5
+385006,37,0.0,1,Al Ghubaiba Bus Station 6,25.3,55.3
+674002,37,2.0,1,Al Quoz Depot 2,25.1,55.2
+349201,37,1.5,1,Emirates Auction,25.2,55.4
+427601,37,2.0,1,"Mirdiff, 47th Street 3",25.2,55.4
+261101,37,2.0,1,"Al Qusais 1, LuLu Hypermarket",25.3,55.4
+236102,37,2.0,1,"Oud Al Muteena 2, Grand Masjid 2",25.3,55.5
+380001,37,2.0,1,Emirates Transport Driving Institute 1,25.2,55.5
+413501,37,2.0,1,"Oud Al Muteena 2, G-1",25.3,55.4
+762502,37,3.0,1,"Jebel Ali, JAFZA One 2",25.0,55.1
+380002,37,2.0,1,Emirates Transport Driving Institute 2,25.2,55.5
+316102,37,2.0,1,"Muhaisnah 2, Al Kamali Masjid 2",25.3,55.4
+316101,37,2.0,1,"Muhaisnah 2, Al Kamali Masjid 1",25.3,55.4
+715001,37,2.0,1,Jebel Ali Gardens 9,25.0,55.1
+711001,37,1.5,1,Jebel Ali Gardens 5,25.0,55.1
+720002,37,2.0,1,Ducast Factory 2,25.1,55.2
+714001,37,2.0,1,Jebel Ali Gardens 8,25.0,55.1
+482501,37,2.0,1,"Sharjah, Madina Shopping Centre 1",25.3,55.4
+718001,37,2.0,1,Jebel Ali Gardens 12,25.0,55.1
+717001,37,2.0,1,Jebel Ali Gardens 11,25.0,55.1
+716001,37,2.0,1,Jebel Ali Gardens 10,25.0,55.1
+101006,37,2.0,1,Stadium Bus Station 6,25.3,55.4
+317101,37,2.0,1,"Muhaisnah 2, Al Ghurair Labour Camp 1",25.3,55.4
+700001,37,1.5,1,"Jebel Ali Hotel, Accommodation 1",25.0,55.1
+719002,37,2.0,1,"Le Meridien Hotel, Accommodation 2",25.1,55.2
+135501,37,2.0,1,"Al Quoz, Gargash Construction Accommodation",25.1,55.3
+164501,37,2.5,2,"Al Warsan 1, Eppco",25.2,55.4
+151502,37,2.5,1,"Muhaisnah 2, Bus Station External 2",25.3,55.4
+286102,37,1.5,1,"Muhaisnah 4, Jamal Building 2",25.3,55.4
+743002,37,3.0,1,Barwill Corporation 2,25.0,55.1
+323501,37,1.5,1,"Muntaza, Lifeline Hospital 1",25.0,55.1
+284002,37,2.0,1,"Mirdiff, Mirdiff Mall 2",25.2,55.4
+617502,37,2.0,1,"DIP1, Emicool Plant 2",25.0,55.2
+619302,36,1.5,1,Muntaza Complex 2,25.0,55.1
+366501,36,2.0,1,Liwan Mazaya 6,25.1,55.4
+707001,36,2.0,1,Jebel Ali Gardens 13,25.0,55.1
+368501,36,2.0,1,"Dubai Sky Courts, Ajmal Sarah Tower",25.1,55.4
+481502,36,2.0,1,"Sharjah, Hala Building 2",25.3,55.4
+125101,36,2.0,1,"Al Warqaa, Desert Group Building 5-1",25.2,55.4
+375001,36,2.0,1,The Aquila School,25.1,55.4
+367001,36,2.0,1,Liwan Mazaya 10A,25.1,55.4
+368001,36,2.0,1,"Dubai Sky Courts, Windsor Residence",25.1,55.4
+384001,36,2.0,1,"Oud Al Muteena 2, E-1",25.3,55.5
+459501,36,2.0,1,"Oud Al Muteena 2, J-1",25.3,55.4
+315101,36,2.0,1,"Muhaisnah 2, Medical Fitness Centre 2",25.3,55.4
+482502,36,2.0,1,"Sharjah, Madina Shopping Centre 2",25.3,55.4
+442601,36,2.0,1,"Oud Al Muteena, 33 Street",25.3,55.4
+691101,36,1.5,1,"Sharjah, Maliha Road, Madina Supermarket",25.3,55.4
+700002,36,1.5,1,"Jebel Ali Hotel, Accommodation 2",25.0,55.1
+421502,36,2.0,1,"Oud Al Muteena 2, H-2",25.3,55.4
+126501,36,2.0,1,"Al Warqaa, Ibrahim Tower 1",25.2,55.4
+129501,36,2.0,1,"Al Warqaa, International Academic School 1",25.2,55.4
+612101,36,2.5,1,Dubai Design District 1,25.2,55.3
+141001,36,2.0,1,"Al Warqaa, Mansoor Sharaf Tower 1",25.2,55.4
+416501,36,2.0,1,"Oud Al Muteena 2, Grand Masjid 1",25.3,55.5
+323502,36,1.5,1,"Muntaza, Lifeline Hospital 2",25.0,55.1
+683102,36,2.0,1,"Sharjah, Maliha Road, Manama Supermarket 2",25.3,55.4
+381001,36,2.0,1,"Oud Al Muteena 2, C-1",25.3,55.4
+357501,36,2.0,1,Liwan Entrance,25.1,55.4
+379001,36,1.5,1,Dubai Sky Courts,25.1,55.4
+516501,36,2.0,1,"Al Warqaa, Sharjah American Intl School 1",25.2,55.4
+364501,36,1.5,1,Liwan Mazaya 24 1,25.1,55.4
+365501,36,1.5,1,Liwan Mazaya R20,25.1,55.4
+376001,36,1.5,1,"Dubai Sky Courts, Al Sondos Sage",25.1,55.4
+364502,36,1.5,1,Liwan Mazaya 24 2,25.1,55.4
+365001,36,1.5,1,Liwan Mazaya 11,25.1,55.4
+374501,36,2.0,1,"Dubai Sky Courts, GEMS First Point School",25.1,55.4
+361701,36,1.5,1,Liwan Geepas 1,25.1,55.4
+361501,36,2.0,1,Liwan Mazaya 18,25.1,55.4
+372001,36,2.0,1,"Dubai Sky Courts, Nilona Residence",25.1,55.4
+361601,36,1.5,1,Liwan Mazaya 20,25.1,55.4
+361801,36,2.0,1,Liwan Mazaya 4,25.1,55.4
+373001,36,2.0,1,"Dubai Sky Courts, Al Sondos Orchid",25.1,55.4
+451002,35,2.5,1,Executive Court 2,25.2,55.3
+388501,35,2.0,1,"Arabian Ranches, Terranova Gate",25.0,55.3
+193001,35,2.5,1,Kangaroo Plastics 1,25.3,55.3
+193002,35,2.0,1,Kangaroo Plastics 2,25.3,55.3
+847101,35,2.0,1,"Al Khawaneej, Al Athbaa Primary School",25.2,55.5
+367501,35,2.0,1,Dubai Municipality Headquarter,25.3,55.3
+125001,35,2.0,1,Dubai Intercontinental Hotel,25.3,55.3
+897002,35,4.0,1,Damac Park Tower 2,25.2,55.3
+194001,35,2.5,1,Dubai Oxygen 1,25.3,55.3
+636501,35,2.0,1,"Hor Al Anz East, Abu Hail Park",25.3,55.3
+637501,35,2.0,1,"Hor Al Anz East, Hor Al Anz Health Centre",25.3,55.3
+449001,35,2.0,1,"Caltex, Reservoir 1",25.3,55.3
+451001,35,2.0,1,Executive Court 1,25.2,55.3
+450002,35,2.0,1,Dubai Dry Docks 2,25.2,55.3
+449002,35,2.0,1,"Caltex, Reservoir 2",25.3,55.3
+450001,35,2.0,1,Dubai Dry Docks 1,25.2,55.3
+389501,35,2.0,1,"Arabian Ranches, Al Mahra Gate",25.0,55.3
+628501,35,2.5,1,Al Furjan KP Mart 1,25.0,55.2
+844001,35,2.0,1,Al Khawaneej Police Station 1,25.2,55.5
+844002,35,1.5,1,Al Khawaneej Police Station 2,25.2,55.5
+845001,35,2.0,1,Al Khawaneej Palace Masjid 1,25.2,55.5
+845002,35,2.0,1,Al Khawaneej Palace Masjid 2,25.2,55.5
+846002,35,2.0,1,Faisal Stud 2,25.2,55.5
+846001,35,2.0,1,Faisal Stud 1,25.2,55.5
+192002,35,2.5,1,Gargash Automobiles 2,25.3,55.3
+379501,35,2.0,1,"Arabian Ranches, Saheel Gate 1",25.0,55.3
+380501,35,2.0,1,"Arabian Ranches, Saheel Gate 2",25.1,55.3
+233102,35,2.0,1,"Arabian Ranches, Al Reem 2",25.1,55.3
+630101,35,2.5,1,Al Furjan Green Bridge 1,25.0,55.2
+630201,35,2.5,1,"Al Furjan, The Manor Hotel",25.0,55.1
+190001,35,2.5,1,Renault Service Center 1,25.3,55.3
+627501,35,2.5,1,Al Furjan Apartment 2-1,25.0,55.2
+190002,35,2.0,1,Renault Service Center 2,25.3,55.3
+192001,35,2.5,1,Gargash Automobiles 1,25.3,55.3
+623002,35,2.5,1,Al Furjan Spinneys 2,25.0,55.2
+196001,35,2.0,1,Khabeesie 20th Street,25.3,55.3
+514101,35,1.5,1,"Awir, CMC-1",25.2,55.6
+384501,35,2.0,1,"Arabian Ranches, Savannah Gate 1",25.1,55.3
+194002,35,2.0,1,Dubai Oxygen 2,25.3,55.3
+631101,35,2.5,1,Advanced Care Oncology Center,25.0,55.1
+624701,35,2.5,1,Al Furjan Topaz Avenue,25.0,55.1
+624602,35,2.5,1,"Al Furjan, Rakayez DB2",25.0,55.1
+624801,35,2.5,1,Al Furjan Zone A,25.0,55.1
+624901,35,2.5,1,Al Furjan Zone I,25.0,55.1
+625201,35,2.5,1,Al Furjan Zone W,25.0,55.2
+905001,35,1.5,1,Emirates Tower 1,25.2,55.3
+383501,35,2.0,1,"Arabian Ranches, JESS School",25.1,55.3
+811001,35,2.0,1,"Amardi, Boys School 1",25.2,55.5
+625301,35,2.5,1,Al Furjan Masakin,25.0,55.1
+811002,35,1.5,1,"Amardi, Boys School 2",25.2,55.5
+215001,35,2.0,1,"Hor Al Anz, Library",25.3,55.4
+200201,35,2.0,1,Dubai Studio City Entrance 1-1,25.0,55.2
+214001,35,2.0,1,"Hor Al Anz East, Terminus",25.3,55.4
+200202,35,2.0,1,Dubai Studio City Entrance 1-2,25.0,55.2
+625401,35,2.5,1,Al Furjan Murooj,25.0,55.1
+217101,35,2.0,1,"Hor Al Anz East, Dar Al Aman Building",25.3,55.4
+382501,35,2.0,1,"Arabian Ranches, Retail Centre",25.1,55.3
+381501,35,2.0,1,"Arabian Ranches, Saheel Gate 3",25.1,55.3
+126001,35,2.0,1,Al Sabkha Marine Bus Stop 1,25.3,55.3
+392501,35,1.5,1,"Arabian Ranches, Mirador La Coleccion 1",25.0,55.3
+385501,35,2.0,1,"Arabian Ranches, Mirador Gate 1",25.1,55.3
+392502,35,1.5,1,"Arabian Ranches, Mirador La Coleccion 2",25.0,55.3
+387501,35,2.0,1,"Arabian Ranches, Mirador Gate 2",25.1,55.3
+386501,35,2.0,1,"Arabian Ranches, Al Reem 3",25.1,55.3
+391501,35,2.0,1,"Arabian Ranches, Hattan",25.0,55.3
+390501,35,2.0,1,"Arabian Ranches, Ambulance Station",25.0,55.3
+204401,34,2.0,1,"Al Jaddaf, Wharf Tower 4 1",25.2,55.3
+204301,34,2.0,1,"Al Jaddaf, Culture Village 1",25.2,55.3
+204201,34,2.0,1,"Al Jaddaf, Palazzo 1",25.2,55.3
+475001,34,2.0,1,Cricket Stadium 1,25.2,55.3
+477001,34,2.0,1,"Garhoud, Dubai Municipality Nursery 1",25.2,55.3
+561701,34,3.5,1,DAMAC Maison Prive,25.2,55.3
+476001,34,2.0,1,"Jaddaf, DM Officers Recreation Club 1",25.2,55.3
+465502,34,3.5,1,8 Boulevard Walk Tower 2,25.2,55.3
+838002,33,2.0,1,"Awir, Girls School 2",25.2,55.5
+204202,33,2.0,1,"Al Jaddaf, Palazzo 2",25.2,55.3
+204302,33,2.0,1,"Al Jaddaf, Culture Village 2",25.2,55.3
+204102,33,2.5,1,Al Jaddaf Metro Bus Stop 2,25.2,55.3
+839002,33,2.0,1,Awir 1-2,25.2,55.5
+837002,33,2.0,1,"Awir, Dubai Municipality Center 2",25.2,55.5
+703101,33,2.0,1,Al Jaddaf Marine Bus Stop 1,25.2,55.3
+931201,33,3.5,1,Marquise Square Tower,25.2,55.3
+827002,33,2.0,1,"Awir, Masjid 2",25.2,55.5
+535501,33,2.0,1,"The Meadows, Dubai British School",25.1,55.2
+159102,33,2.0,1,Discovery Garden 12-2,25.0,55.1
+204402,33,2.0,1,"Al Jaddaf, Wharf Tower 4 2",25.2,55.3
+207201,33,2.0,1,"Al Jaddaf, Wharf Tower 1",25.2,55.3
+408502,33,1.5,1,"Mirdiff, ETISALAT Tower 2",25.2,55.4
+836002,33,2.0,1,"Awir, Boys School 2",25.2,55.5
+306501,33,2.0,1,Algeria Street 1-1,25.3,55.4
+309502,33,1.5,1,Algeria Street 4-2,25.3,55.4
+308502,33,1.5,1,Algeria Street 3-2,25.3,55.4
+476002,33,2.5,1,"Jaddaf, DM Officers Recreation Club 2",25.2,55.3
+606501,33,2.0,1,Al Furjan Metro Bus Stop 2,25.0,55.2
+477002,33,2.5,1,"Garhoud, Dubai Municipality Nursery 2",25.2,55.3
+951001,33,2.5,1,"Ras Al Khor, Veg. Mkt. Main Cars Park",25.2,55.4
+841001,33,2.0,1,Awir 2,25.2,55.5
+619501,33,2.0,1,Al Furjan Entrance,25.0,55.2
+624501,33,2.0,1,Al Furjan Apartment 1-1,25.0,55.2
+623001,33,2.0,1,Al Furjan Spinneys 1,25.0,55.2
+990002,33,1.5,1,Algeria Road 6-2,25.3,55.4
+475002,33,2.5,1,Cricket Stadium 2,25.2,55.3
+534501,32,2.0,1,"The Meadows, Town Centre 1",25.1,55.2
+839001,32,1.5,1,Awir 1-1,25.2,55.5
+372501,32,2.0,1,"Al Wuheida, Ali Bin Abi Talib Masjid 1",25.3,55.3
+845101,32,2.0,1,"Amardi Road, Masjid Khawaneej 1",25.2,55.5
+217001,32,2.0,1,Mamzar,25.3,55.3
+837001,32,1.5,1,"Awir, Dubai Municipality Center 1",25.2,55.5
+529502,32,1.5,1,"The Springs, Entrance gate 5-2",25.1,55.2
+215108,32,1.5,1,Etisalat Bus Station 8,25.3,55.4
+213502,32,2.0,1,"The Greens, Al Dhafra 2",25.1,55.2
+360502,32,2.0,1,"Wuheida, Street 22-2",25.3,55.3
+838001,32,1.5,1,"Awir, Girls School 1",25.2,55.5
+212601,32,2.0,1,The Green Souq,25.1,55.2
+531502,32,1.5,1,"The Springs, Entrance gate 4-2",25.1,55.2
+697002,32,2.0,1,Emirates Hills Turnoff 2,25.1,55.2
+530502,32,1.5,1,"The Meadows, Entrance gate 8-2",25.1,55.2
+532502,32,1.5,1,"The Meadows, Entrance gate 7-2",25.1,55.2
+526502,32,2.0,1,The Lakes Turnoff 2,25.1,55.2
+127001,32,2.0,1,"Deira, Post Office",25.3,55.3
+119601,32,1.5,1,"Al Warqaa, 28A St 1",25.2,55.4
+293002,32,1.5,1,"Mirdiff, 71st Street 2",25.2,55.4
+423501,32,1.5,1,"Mirdiff Masjid, Street 15",25.2,55.4
+424501,32,1.5,1,"Mirdiff, 15th Street",25.2,55.4
+944001,32,2.0,1,"Hamriya, Masjid 1",25.3,55.3
+218001,32,2.0,1,"Mamzar, Beach 1-1",25.3,55.4
+168002,32,2.0,1,"Abu Hail, Masjid Al Salam 2",25.3,55.3
+944002,32,1.5,1,"Hamriya, Masjid 2",25.3,55.3
+224001,32,1.5,1,"Mamzar, Beach 7-1",25.3,55.3
+223002,32,2.0,1,"Mamzar, Beach 6-2",25.3,55.3
+224002,32,2.0,1,"Mamzar, Beach 7-2",25.3,55.3
+351001,32,2.0,1,"Mirdiff, 83rd Street 1",25.2,55.4
+219001,32,2.0,1,"Mamzar, Beach 2-1",25.3,55.3
+945001,32,2.0,1,"Hamriya, Street 1",25.3,55.3
+220001,32,2.0,1,"Mamzar, Beach 3-1",25.3,55.3
+840001,32,1.5,1,"Awir, Emirates NBD",25.2,55.5
+372502,32,2.0,1,"Al Wuheida, Ali Bin Abi Talib Masjid 2",25.3,55.3
+533502,32,1.5,1,"The Springs, Entrance gate 3-2",25.1,55.2
+212502,32,2.0,1,"The Greens, Al Arta 2",25.1,55.2
+360501,32,1.5,1,"Wuheida, Street 22-1",25.3,55.3
+350001,32,2.0,1,"Mirdiff, Bilal Bin Rabah Masjid 1",25.2,55.4
+223001,32,2.0,1,"Mamzar, Beach 6-1",25.3,55.3
+219002,32,2.0,1,"Mamzar, Beach 2-2",25.3,55.4
+222001,32,2.0,1,"Mamzar, Beach 5-1",25.3,55.3
+836001,32,1.5,1,"Awir, Boys School 1",25.2,55.5
+827001,32,1.5,1,"Awir, Masjid 1",25.2,55.5
+938501,32,1.5,1,"Mirdiff, 15th Street, Elyazia Beauty Center",25.2,55.4
+218002,32,2.0,1,"Mamzar, Beach 1-2",25.3,55.4
+225001,32,2.0,1,"Mamzar, Beach 8",25.3,55.3
+221002,32,2.0,1,"Mamzar, Beach 4-2",25.3,55.3
+220002,32,2.0,1,"Mamzar, Beach 3-2",25.3,55.3
+221001,32,2.0,1,"Mamzar, Beach 4-1",25.3,55.3
+954503,32,2.0,1,Equiti Metro Bus Stop Landside 3,25.1,55.2
+430501,32,2.0,1,"Mirdiff, 65A Street",25.2,55.4
+119301,32,1.5,1,"Al Warqaa, 7th St 1",25.2,55.4
+431501,32,2.0,1,"Mirdiff, 69B Street",25.2,55.4
+429501,32,2.0,1,"Mirdiff, 12th Street 3",25.2,55.4
+428601,32,1.5,1,"Mirdiff, 12th Street 1",25.2,55.4
+427501,32,1.5,1,"Mirdiff, 29B Street",25.2,55.4
+428501,32,1.5,1,"Mirdiff, 12th Street 2",25.2,55.4
+119401,32,1.5,1,"Al Warqaa, 7th St 2",25.2,55.4
+119201,32,1.5,1,"Al Warqaa, 4th St 1",25.2,55.4
+945002,32,1.5,1,"Hamriya, Street 2",25.3,55.3
+527501,31,2.0,1,Dubai International Academy 1,25.1,55.2
+532501,31,2.0,1,"The Meadows, Entrance gate 7-1",25.1,55.2
+533501,31,2.0,1,"The Springs, Entrance gate 3-1",25.1,55.2
+693001,31,2.5,1,Dubai Media City 1,25.1,55.2
+385017,31,3.0,1,Al Ghubaiba Bus Station 17,25.3,55.3
+525501,31,2.0,1,Regent International School 1,25.1,55.2
+526501,31,2.0,1,The Lakes Turnoff 1,25.1,55.2
+534502,31,2.0,1,"The Meadows, Town Centre 2",25.1,55.2
+853501,31,2.0,1,"Al Safa 1, Street 19, Jumeirah College 1",25.2,55.2
+531501,31,2.0,1,"The Springs, Entrance gate 4-1",25.1,55.2
+530501,31,2.0,1,"The Meadows, Entrance gate 8-1",25.1,55.2
+402001,31,3.5,1,Consulate Area,25.3,55.3
+697001,31,2.0,1,Emirates Hills Turnoff 1,25.1,55.2
+529501,31,2.0,1,"The Springs, Entrance gate 5-1",25.1,55.2
+801501,31,2.0,1,"Al Safa, Street 8B, Private School 1",25.2,55.2
+302301,31,2.0,1,Onpassive Metro Bus Stop Seaside,25.2,55.2
+646301,31,2.5,1,"Jebel Ali Waterfront, DUCAB HQ",25.0,55.0
+250201,31,2.5,1,"Jebel Ali Waterfront, Veneto",25.0,55.0
+792501,31,2.0,1,"Al Safa, Street 13, Al Razi Boys School 1",25.2,55.2
+781501,31,2.0,1,"Al Safa, Street 13A-1",25.2,55.2
+970502,31,1.5,1,"Al Barsha Heights, Minc Apartments 2",25.1,55.2
+926001,30,2.0,1,Sheikh Rashid Colony 2,25.3,55.4
+514501,29,1.5,1,"Umm Ramool, Enoc 2",25.2,55.4
+648102,29,1.5,1,Rebat Street 2-2,25.2,55.4
+115801,28,1.5,1,"Al Barsha Mall, Street 23 1",25.1,55.2
+115601,28,1.0,1,"Al Barsha 3, Al Asayel St 1 1",25.1,55.2
+115301,28,1.0,1,"Al Barsha 3, Street 62 3",25.1,55.2
+115201,28,1.0,1,"Al Barsha 3, Street 62 2",25.1,55.2
+115501,28,1.0,1,"Al Barsha 3, Union Coop",25.1,55.2
+115401,28,1.0,1,"Al Barsha 3, Street 62 4",25.1,55.2
+115901,28,1.5,1,"Al Barsha 3, Street 32B 1",25.1,55.2
+115802,28,1.0,1,"Al Barsha Mall, Street 23 2",25.1,55.2
+463602,28,1.5,1,Al Warqaa J-2,25.2,55.4
+116301,28,1.5,1,"Al Barsha 3, Al Salam School",25.1,55.2
+291501,28,1.5,1,Wafi Residences,25.2,55.3
+296501,28,1.0,1,"Al Barsha 3, Street 42B",25.1,55.2
+115101,28,1.0,1,"Al Barsha 3, Street 62 1",25.1,55.2
+115001,28,1.5,1,"Al Barsha 3, Street 39 1",25.1,55.2
+241501,28,1.5,1,"Al Barsha 2, Street 43-1",25.1,55.2
+116201,28,1.5,1,"Al Barsha 3, Street 39 2",25.1,55.2
+295501,28,1.0,1,"Al Barsha 3, Street 62",25.1,55.2
+281101,28,5.0,1,"Al Nahda 1, Dubai Scholars Pvt School 1",25.3,55.4
+557501,28,1.5,1,"Al Barsha 3, Bin Lahej Masjid 1, Street 32B",25.1,55.2
+558501,28,1.5,1,"Al Barsha 3, Al Hawa Street A",25.1,55.2
+763501,28,1.0,1,"Al Barsha 2, Street 43, Park 3",25.1,55.2
+231102,28,1.5,1,New Modern Pharmacy 2,25.2,55.3
+816701,28,4.5,2,API Building 1,25.3,55.4
+816502,28,5.0,2,Bin Juma 6 2,25.3,55.4
+816702,28,5.0,2,API Building 2,25.3,55.4
+320102,28,1.0,1,"Al Barsha Mall, Street 24-2",25.1,55.2
+566501,28,1.5,1,"Al Barsha 3, Street 329 B-1",25.1,55.2
+565501,28,1.5,1,"Al Barsha 3, Street 329 A-1",25.1,55.2
+326502,28,5.0,1,"Al Nahda, Motawa Building 2",25.3,55.4
+566502,28,1.0,1,"Al Barsha 3, Street 329 B-2",25.1,55.2
+559501,28,1.5,1,"Al Barsha 3, Al Hawa Street B",25.1,55.2
+560501,28,1.5,1,"Al Barsha 3, Al Hawa Street C",25.1,55.2
+817201,28,5.0,1,Al Salam Pvt School 1,25.3,55.4
+817301,28,5.0,1,"Al Nahda 2, 6A St 1",25.3,55.4
+153501,28,2.0,1,Creek Park Main Gate,25.2,55.3
+532102,28,1.0,1,"Al Barsha 3, Street 329 A2",25.1,55.2
+182102,28,5.0,1,Dubai Womens College 3 2,25.3,55.4
+101010,28,5.0,1,Stadium Bus Station 10,25.3,55.4
+555002,27,2.0,1,Mazaya Center 2,25.2,55.3
+396501,27,0.5,1,Al Khawaneej Bus Depot 1,25.2,55.5
+844601,27,0.5,1,"Al Mizhar 3, Amman Street 1-1",25.3,55.5
+545501,27,1.5,1,Al Baraha Masjid 1,25.3,55.3
+635402,27,1.5,1,Al Khaleej Street 2,25.3,55.3
+635202,27,1.5,1,Al Mamzar Masjid 2,25.3,55.3
+635401,27,1.5,1,Al Khaleej Street 1,25.3,55.3
+635201,27,1.5,1,Al Mamzar Masjid 1,25.3,55.3
+394701,27,0.5,1,"Al Khawaneej 2, Industrial Area 1 - 1",25.2,55.6
+393401,27,0.5,1,"Al Khawaneej 2, Amman Street 1-1",25.3,55.5
+393901,27,0.5,1,"Al Khawaneej 2, Q11 Mall",25.2,55.5
+393801,27,0.5,1,"Al Khawaneej 2, Amman Street 2-1",25.2,55.5
+393701,27,0.5,1,"Al Khawaneej 2, Emirates Auction 1",25.2,55.5
+393601,27,0.5,1,"Al Khawaneej 2, Industrial Area 4 - 1",25.2,55.6
+394801,27,0.5,1,"Al Khawaneej 2, Industrial Area 2 - 1",25.2,55.6
+394901,27,0.5,1,"Al Khawaneej 2, Industrial Area 3 - 1",25.2,55.6
+844701,27,0.5,1,"Al Mizhar 3, Amman Street 2-1",25.3,55.5
+396701,27,0.5,1,"Al Khawaneej 1, Amman Street 2-1",25.3,55.5
+396801,27,0.5,1,"Al Khawaneej 1, Amman Street 3-1",25.3,55.5
+396901,27,0.5,1,"Al Khawaneej 1, Pond Park 1",25.3,55.5
+396601,27,0.5,1,"Al Khawaneej 1, Amman Street 1-1",25.3,55.5
+394601,27,0.5,1,Al Khawaneej 2 Market 1,25.2,55.5
+903505,26,1.5,1,Ibn Battuta Bus Station 5,25.0,55.1
+723201,26,2.0,1,Bluewaters Island 1,25.1,55.1
+244501,26,1.0,1,Dubai Parks & Resorts Bus Terminal,24.9,55.0
+244701,26,1.0,1,The Outlet Village,24.9,55.0
+629101,26,1.5,2,Al Lusaili Camel Market,25.0,55.5
+673101,25,2.0,1,"Hatta, Hatta Boys School A-1",24.8,56.1
+671102,25,2.0,1,"Hatta, Dubai Municipality Pest Control Section A-2",24.8,56.1
+669101,25,2.0,1,"Hatta, Al Dhahra, Basic & Sec Edu School A-1",24.8,56.1
+669102,25,2.0,1,"Hatta, Al Dhahra, Basic & Sec Edu School A-2",24.8,56.1
+671101,25,2.0,1,"Hatta, Dubai Municipality Pest Control Section A-1",24.8,56.1
+677102,25,2.0,1,"Hatta, Hill Park Shabia A-2",24.8,56.1
+673102,25,2.0,1,"Hatta, Hatta Boys School A-2",24.8,56.1
+672101,25,2.0,1,"Hatta, Fruits & Vegetable Market A-1",24.8,56.1
+698101,25,2.0,1,"Masfoot, Al Yaqoot Kindergarten A-1",24.8,56.1
+698102,25,2.0,1,"Masfoot, Al Yaqoot Kindergarten A-2",24.8,56.1
+699101,25,2.0,1,"Masfoot, Commercial Area A-1",24.8,56.1
+677101,25,2.0,1,"Hatta, Hill Park Shabia A-1",24.8,56.1
+676102,25,2.0,1,"Hatta, Hill Park A-2",24.8,56.1
+709101,25,2.0,1,"Masfoot, Emirates Post A-1",24.8,56.1
+705101,25,2.0,1,"Masfoot, Sheikh Khalifa Hospital A-1",24.8,56.1
+705102,25,2.0,1,"Masfoot, Sheikh Khalifa Hospital A-2",24.8,56.1
+709102,25,2.0,1,"Masfoot, Emirates Post A-2",24.8,56.1
+710102,25,2.0,1,"Masfoot, FEWA Office A-2",24.8,56.1
+711101,25,2.0,1,"Masfoot, National Bank Of Umm Al Quwain A-1",24.8,56.1
+711102,25,2.0,1,"Masfoot, National Bank Of Umm Al Quwain A-2",24.8,56.1
+710101,25,2.0,1,"Masfoot, FEWA Office A-1",24.8,56.1
+712101,25,2.0,1,"Masfoot, Police Station A-1",24.8,56.1
+706102,25,2.0,1,"Masfoot, Warqa Public Park A-2",24.8,56.1
+676101,25,2.0,1,"Hatta, Hill Park A-1",24.8,56.1
+674102,25,2.0,1,"Hatta, Hatta Club A-2",24.8,56.1
+699102,25,2.0,1,"Masfoot, Commercial Area A-2",24.8,56.1
+674101,25,2.0,1,"Hatta, Hatta Club A-1",24.8,56.1
+675102,25,2.0,1,"Hatta, Hatta Hospital A-2",24.8,56.1
+675101,25,2.0,1,"Hatta, Hatta Hospital A-1",24.8,56.1
+672102,25,2.0,1,"Hatta, Fruits & Vegetable Market A-2",24.8,56.1
+706101,25,2.0,1,"Masfoot, Warqa Public Park A-1",24.8,56.1
+712102,25,2.0,1,"Masfoot, Police Station A-2",24.8,56.1
+396602,24,0.0,1,"Al Khawaneej 1, Amman Street 1-2",25.3,55.5
+396702,24,0.0,1,"Al Khawaneej 1, Amman Street 2-2",25.3,55.5
+844702,24,0.0,1,"Al Mizhar 3, Amman Street 2-2",25.3,55.5
+393802,24,0.0,1,"Al Khawaneej 2, Amman Street 2-2",25.2,55.5
+393702,24,0.0,1,"Al Khawaneej 2, Emirates Auction 2",25.2,55.5
+393402,24,0.0,1,"Al Khawaneej 2, Amman Street 1-2",25.3,55.5
+394802,24,0.0,1,"Al Khawaneej 2, Industrial Area 2 - 2",25.2,55.6
+394702,24,0.0,1,"Al Khawaneej 2, Industrial Area 1 - 2",25.2,55.6
+394902,24,0.0,1,"Al Khawaneej 2, Industrial Area 3 - 2",25.2,55.6
+844602,24,0.0,1,"Al Mizhar 3, Amman Street 1-2",25.3,55.5
+167502,24,0.0,1,Amaan Street 2-2,25.3,55.4
+396502,24,0.0,1,Al Khawaneej Bus Depot 2,25.2,55.5
+396902,24,0.0,1,"Al Khawaneej 1, Pond Park 2",25.3,55.5
+394602,24,0.0,1,Al Khawaneej 2 Market 2,25.2,55.5
+396802,24,0.0,1,"Al Khawaneej 1, Amman Street 3-2",25.3,55.5
+559101,23,1.5,1,"Remraam, Al Ramth 65",25.0,55.3
+554101,23,1.5,1,"Remraam, Al Thamam 41",25.0,55.2
+550002,23,1.5,1,"Remraam, Entrance 2",25.0,55.3
+550501,23,1.5,1,"Remraam, Al Thamam 3",25.0,55.3
+550001,23,1.5,1,"Remraam, Entrance 1",25.0,55.3
+553501,23,1.5,1,"Remraam, Al Thamam 14",25.0,55.2
+558001,23,1.5,1,"Remraam, Al Ramth 37",25.0,55.3
+557101,23,1.5,1,"Remraam, Al Ramth 21",25.0,55.3
+556101,23,1.5,1,"Remraam, Al Ramth 5",25.0,55.3
+555101,23,1.5,1,"Remraam, Al Thamam 57",25.0,55.2
+558101,23,1.5,1,"Remraam, Al Ramth 53",25.0,55.3
+553101,23,1.5,1,"Remraam, Al Thamam 13",25.0,55.3
+635501,22,1.0,2,Endurance City Terminus,24.8,55.2
+920201,20,1.0,1,Al Ihassan Trading FZCO 1,24.8,55.1
+417502,20,1.0,1,Dubai Industrial City 1-2,24.9,55.0
+480502,20,1.0,1,Eid Praying Ground 2,24.2,55.8
+419502,20,1.0,1,Dubai Industrial City 3-2,24.9,55.1
+418502,20,1.0,1,Dubai Industrial City 2-2,24.9,55.0
+420502,20,1.0,1,Dubai Industrial City 4-2,24.9,55.1
+215112,20,1.0,1,Etisalat Bus Station 12,25.3,55.4
+479502,20,1.0,1,Al Slimi Park 2,24.2,55.8
+480501,20,1.0,1,Eid Praying Ground 1,24.2,55.8
+486102,20,1.0,1,"Dubai Industrial City, Labour Village 2-2",24.8,55.1
+920301,20,1.0,1,Labor City Phase 5 1,24.8,55.1
+920401,20,1.0,1,Bond Interiors DIC Facilities 1,24.8,55.1
+409101,20,0.5,1,Fujairah Bus Station,25.1,56.3
+477502,20,1.0,1,Al Qattara Oasis East 2,24.3,55.8
+485102,20,1.0,1,Sigma Factory 2,24.8,55.1
+477501,20,1.0,1,Al Qattara Oasis East 1,24.3,55.8
+479501,20,1.0,1,Al Slimi Park 1,24.2,55.8
+474502,20,1.0,1,Al Madina Petrol Station 2,24.2,55.8
+474501,20,1.0,1,Al Madina Petrol Station 1,24.2,55.8
+584502,20,1.0,1,Dubai Industrial City 2,24.9,55.1
+583502,20,1.0,1,Dubai Industrial City 5-2,24.9,55.1
+582502,20,1.0,1,Dubai Industrial City Entrance 1-2,24.9,55.0
+469201,20,1.0,1,Al Habtoor Motors 1,24.8,55.1
+478501,20,1.0,1,Al Ain Gift Markets 1,24.2,55.8
+478502,20,1.0,1,Al Ain Gift Markets 2,24.2,55.8
+485101,19,1.0,1,Sigma Factory 1,24.8,55.1
+920202,19,1.0,1,Al Ihassan Trading FZCO 2,24.8,55.1
+417501,19,1.0,1,Dubai Industrial City 1-1,24.9,55.0
+920402,19,1.0,1,Bond Interiors DIC Facilities 2,24.8,55.1
+584501,19,1.0,1,Dubai Industrial City 1,24.9,55.1
+583501,19,1.0,1,Dubai Industrial City 5-1,24.9,55.1
+582501,19,1.0,1,Dubai Industrial City Entrance 1-1,24.9,55.0
+469202,19,1.0,1,Al Habtoor Motors 2,24.8,55.1
+419501,19,1.0,1,Dubai Industrial City 3-1,24.9,55.1
+418501,19,1.0,1,Dubai Industrial City 2-1,24.9,55.0
+420501,19,1.0,1,Dubai Industrial City 4-1,24.9,55.1
+920302,19,1.0,1,Labor City Phase 5 2,24.8,55.1
+551601,18,1.0,1,"Sobha Hartland, Vistas Central",25.2,55.3
+551701,18,1.0,1,"Sobha Hartland, Park View",25.2,55.3
+385049,18,0.5,1,Al Ghubaiba Bus Station 49,25.3,55.3
+515102,18,1.0,1,"Awir, CMC Masab Bin Umair Masjid 2",25.2,55.6
+834002,18,1.0,1,"Awir, CMC Road 4-2",25.2,55.6
+833002,18,1.0,1,"Awir, CMC Road 3-2",25.2,55.6
+828002,18,1.0,1,"Awir, CMC Road 1-2",25.2,55.6
+551901,18,1.0,1,"Sobha Hartland, Crest Avenue",25.2,55.3
+551801,18,1.0,1,"Sobha Hartland, Hartland Greens",25.2,55.3
+831002,18,1.0,1,"Awir, Waha School 2",25.2,55.6
+829002,18,1.0,1,"Awir, Hissa Bint Hamdan Al Maktoums Stable 2",25.2,55.6
+830002,18,1.0,1,"Awir, Palace 2",25.2,55.6
+858001,18,0.5,1,"Hatta, Bus Station 1",24.8,56.1
+123013,18,1.0,1,Union Bus Station 13,25.3,55.3
+833001,17,0.5,1,"Awir, CMC Road 3-1",25.2,55.6
+831001,17,0.5,1,"Awir, Waha School 1",25.2,55.6
+235101,17,1.0,1,Mudon Al Salam Town Centre 1,25.0,55.3
+834001,17,0.5,1,"Awir, CMC Road 4-1",25.2,55.6
+561501,17,1.0,1,"Damac Hills, Rochester",25.0,55.3
+515501,17,1.0,1,"Damac Hills, The Field",25.0,55.3
+919002,17,1.0,2,Al Fathan Masjid 2,25.0,55.5
+914002,17,0.5,2,Menhad 2,25.1,55.4
+913002,17,0.5,2,Dubai Outlet Mall 2,25.1,55.4
+919001,17,1.0,2,Al Fathan Masjid 1,25.0,55.5
+910001,17,1.0,2,"Eppco, Muntazah Petrol Station 1",25.1,55.4
+913001,17,0.5,2,Dubai Outlet Mall 1,25.1,55.4
+515101,17,0.5,1,"Awir, CMC Masab Bin Umair Masjid 1",25.2,55.6
+828001,17,0.5,1,"Awir, CMC Road 1-1",25.2,55.6
+562001,17,1.0,1,"Damac Hills, Trinity",25.0,55.3
+563101,17,1.0,1,"Damac Hills, Whitefield",25.0,55.2
+561101,17,1.0,1,"Damac Hills, Richmond Villas",25.0,55.3
+562101,17,1.0,1,"Damac Hills, Jebel Ali School",25.0,55.3
+562501,17,1.0,1,"Damac Hills, Brookfield",25.0,55.2
+829001,17,0.5,1,"Awir, Hissa Bint Hamdan Al Maktoums Stable 1",25.2,55.6
+830001,17,0.5,1,"Awir, Palace 1",25.2,55.6
+285102,16,1.0,1,"Mankhool, Street 12A-2-2",25.3,55.3
+172001,16,1.5,1,Al Thuraya Tower,25.1,55.2
+284102,16,1.0,1,"Mankhool, Street 12A-1-2",25.3,55.3
+282101,16,1.5,1,"Dubai Internet City, Building 1",25.1,55.2
+283102,16,1.0,1,"Mankhool, Street 7-1-2",25.3,55.3
+232502,16,1.5,1,Abdulla Omran Taryam Street 2,25.1,55.2
+943201,16,1.0,1,"Dubai Hills, Acacia 1",25.1,55.2
+646101,16,1.0,1,"Jebel Ali Waterfront, DUCAB-1",25.0,55.0
+933001,16,1.5,1,"Faqa, Terminus 1",24.7,55.6
+662102,16,1.0,1,"Ajman, Rashidiya 2",25.4,55.5
+662101,16,1.0,1,"Ajman, Rashidiya 1",25.4,55.4
+661102,16,1.0,1,"Ajman, LuLu Hypermarket A-2",25.4,55.4
+215902,16,1.0,1,Marina Homes 2,24.9,55.1
+215802,16,1.0,1,Baker Hughes 2,24.9,55.1
+215702,16,1.0,1,Gulf Perlite 2,24.9,55.1
+943101,16,1.0,1,"Dubai Hills, Business Park 1",25.1,55.2
+943002,16,1.0,1,Dubai Hills Mall 2,25.1,55.2
+943501,16,1.0,1,"Dubai Hills, Mulberry 1 1",25.1,55.2
+943401,16,1.0,1,"Dubai Hills, Kings College Hospital 1",25.1,55.3
+943701,16,1.0,1,Dubai Hills Mall Storm Coaster,25.1,55.2
+943601,16,1.0,1,"Dubai Hills, Mulberry 2 1",25.1,55.2
+943301,16,1.0,1,"Dubai Hills, Park Heights 1",25.1,55.2
+573202,16,0.0,1,International City Bus Station 2,25.2,55.4
+943001,16,1.0,1,Dubai Hills Mall 1,25.1,55.2
+661101,16,1.0,1,"Ajman, LuLu Hypermarket A-1",25.4,55.4
+385048,16,0.5,1,Al Ghubaiba Bus Station 48,25.3,55.3
+901001,16,1.5,1,Life Pharmacy Metro Bus Stop Seaside 1,25.0,55.1
+450501,16,1.5,1,Shatha Tower,25.1,55.2
+215602,16,1.0,1,Ceva Logistics 2,24.9,55.1
+762501,16,1.0,1,"Jebel Ali, JAFZA One 1",25.0,55.1
+235502,15,1.0,1,Knowledge Village Main Gate 2,25.1,55.2
+285101,15,1.5,1,"Mankhool, Street 12A-2-1",25.3,55.3
+284101,15,1.5,1,"Mankhool, Street 12A-1-1",25.3,55.3
+646202,15,1.5,1,"Jebel Ali Waterfront, Veneto 2",25.0,55.0
+646102,15,1.5,1,"Jebel Ali Waterfront, DUCAB 2",25.0,55.0
+283101,15,1.5,1,"Mankhool, Street 7-1-1",25.3,55.3
+215801,15,1.5,1,Baker Hughes 1,24.9,55.1
+215701,15,1.5,1,Gulf Perlite 1,24.9,55.1
+215601,15,1.5,1,Ceva Logistics 1,24.9,55.1
+215901,15,1.5,1,Marina Homes 1,24.9,55.1
+900901,15,1.5,1,Life Pharmacy Metro Bus Stop Landside,25.0,55.1
+881002,14,2.5,1,HH Sh.Rashid AlMaktoum Pakistan School 2,25.3,55.4
+149102,14,2.5,1,"Muhaisnah 4, Awqaf Housings 2",25.3,55.4
+499201,14,0.0,1,"Dubai World Central, Staff Village",24.9,55.1
+150102,14,2.5,1,Oxford School Gate 4 2,25.3,55.4
+816601,14,2.5,1,Al Nahda Taweej 1,25.3,55.4
+816901,14,2.5,1,American International School 1,25.3,55.4
+816902,14,2.5,1,American International School 2,25.3,55.4
+675601,14,2.5,1,Amity School 1,25.3,55.4
+817101,14,2.5,1,Dubai National School 1,25.3,55.4
+817102,14,2.5,1,Dubai National School 2,25.3,55.4
+817401,14,2.5,1,Al Khalifa Saif Building 1,25.3,55.4
+410502,13,0.5,2,Seh as Salam Farm 2,24.9,55.4
+922002,13,0.5,2,"Lusaili, Masjid 2",24.9,55.5
+923002,13,0.5,2,Al Lusaili Commercial Center 2,24.9,55.5
+923001,13,1.0,2,Al Lusaili Commercial Center 1,24.9,55.5
+355801,13,0.5,1,Staff Stop 1,24.9,55.0
+562301,13,0.5,1,"Dubai South, MAG5 1",25.0,55.2
+562401,13,0.5,1,"Dubai South, The Pulse Terminus",24.9,55.2
+562601,13,0.5,1,"Dubai South, Grand Express 1",24.9,55.2
+355301,13,0.5,1,Staff Stop 2,24.9,55.0
+180502,13,0.5,2,Nakheel Stables 2,24.9,55.4
+182501,13,0.5,2,Seh As Shuyeb 1,24.9,55.4
+998002,13,0.5,2,Tawai Mura Camp 2,24.9,55.4
+182502,13,0.5,2,Seh As Shuyeb 2,24.9,55.4
+173001,13,1.0,2,Al Lusaili Civil Defence 1,24.9,55.5
+173002,13,0.5,2,Al Lusaili Civil Defence 2,24.9,55.5
+180501,13,0.5,2,Nakheel Stables 1,24.9,55.4
+562701,13,0.5,1,"Dubai South, Majistic Royal 1",24.9,55.2
+355001,13,0.5,1,"Dubai Parks & Resorts, VIP Parking P1",24.9,55.0
+411502,13,0.5,2,Endurance City Gate 2,24.8,55.3
+921001,13,1.0,2,Al Lusaili Intersection 1,25.0,55.5
+411501,13,0.5,2,Endurance City Gate 1,24.8,55.3
+412502,13,0.5,2,Endurance City 2,24.8,55.3
+410501,13,0.5,2,Seh as Salam Farm 1,24.9,55.4
+921002,13,0.5,2,Al Lusaili Intersection 2,25.0,55.5
+922001,13,1.0,2,"Lusaili, Masjid 1",24.9,55.5
+412501,13,0.5,2,Endurance City 1,24.8,55.3
+510102,10,1.0,1,"Masafi, Friday Market 2",25.3,56.1
+503102,10,0.5,1,"Dhaid, Post Office 2",25.3,55.9
+510101,10,0.5,1,"Masafi, Friday Market 1",25.3,56.1
+502102,10,0.5,1,"Dhaid, Central Region Department 2",25.3,55.9
+502101,10,0.5,1,"Dhaid, Central Region Department 1",25.3,55.9
+501101,10,0.5,1,"Masafi, Hospital 1",25.3,56.2
+501102,10,1.0,1,"Masafi, Hospital 2",25.3,56.2
+537102,10,0.5,1,Thoban ENOC Petrol Station 2,25.3,56.0
+537101,10,0.5,1,Thoban ENOC Petrol Station 1,25.3,56.0
+324102,10,0.5,1,Sharjah Cement Factory 2,25.3,55.6
+324101,10,0.5,1,Sharjah Cement Factory 1,25.3,55.6
+503101,10,0.5,1,"Dhaid, Post Office 1",25.3,55.9
+305102,9,0.5,1,"Nazwa, Al Jabal Emirates Petrol Station 2",25.0,55.7
+406101,9,0.0,1,"Hatta, Emirates NBD-1",24.8,56.1
+305101,9,0.5,1,"Nazwa, Al Jabal Emirates Petrol Station 1",25.0,55.7
+304101,9,0.5,1,"Habab, Reem Emarat Petrol Station 1",25.0,55.6
+301101,9,0.5,1,"Awir, New Shabia 1",25.2,55.5
+307101,9,0.5,1,Hatta Road Al Rifadah 1,24.9,55.7
+307102,9,0.5,1,Hatta Road Al Rifadah 2,24.9,55.7
+405101,9,0.0,1,"Hatta, Hatta Fort Hotel 1",24.8,56.1
+974701,9,0.5,1,"Damac Hills 2, Viridis",25.0,55.4
+974901,9,0.5,1,"Damac Hills 2, Victoria",25.0,55.4
+860002,9,0.5,1,Hatta Souq 2,24.8,56.1
+974401,9,0.5,1,"Damac Hills 2, Zinnia",25.0,55.4
+974301,9,0.5,1,"Damac Hills 2, Community Centre",25.0,55.4
+974501,9,0.5,1,"Damac Hills 2, Odora",25.0,55.4
+974601,9,0.5,1,"Damac Hills 2, Mulberry",25.0,55.4
+974801,9,0.5,1,"Damac Hills 2, Amargo",25.0,55.4
+974201,9,0.5,1,"Damac Hills 2, Trixis",25.0,55.4
+974101,9,0.5,1,"Damac Hills 2, Amazonia",25.0,55.4
+860001,9,0.0,1,Hatta Souq 1,24.8,56.1
+405102,9,0.5,1,"Hatta, Hatta Fort Hotel 2",24.8,56.1
+406102,9,0.5,1,"Hatta, Emirates NBD 2",24.8,56.1
+407102,9,0.5,1,"Hatta, Sheikh Khalifa Masjid 2",24.8,56.1
+407101,9,0.0,1,"Hatta, Sheikh Khalifa Masjid 1",24.8,56.1
+854101,9,0.5,1,Maleha Municipality 1,25.1,55.9
+843001,9,0.5,1,"Awir, Terminus 1",25.2,55.5
+854002,9,0.5,1,"Al Madam, Roundabout 2",24.9,55.8
+854001,9,0.5,1,"Al Madam, Roundabout 1",24.9,55.8
+261502,9,0.5,1,"Awir, Wadi Al Shabak Camp 2",25.2,55.5
+259601,9,0.5,1,"Dubai Studio City, Operation Office A",25.0,55.3
+261501,9,0.5,1,"Awir, Wadi Al Shabak Camp 1",25.2,55.5
+174502,9,0.5,1,Ramool Adventure Park 2,25.0,55.7
+157001,9,0.5,1,"Al Madam, Health Care Center 1",25.0,55.8
+157002,9,0.5,1,"Al Madam, Health Care Center 2",25.0,55.8
+304102,9,0.5,1,"Habab, Reem Emarat Petrol Station 2",25.0,55.6
+174501,9,0.5,1,Ramool Adventure Park 1,25.0,55.7
+191001,9,0.5,1,"Awir, New Shabia 2",25.2,55.5
+306102,9,0.5,1,"Nazwa, Al Wista Supermarket 2",25.0,55.7
+306101,9,0.5,1,"Nazwa, Al Wista Supermarket 1",25.0,55.7
+854102,9,0.5,1,Maleha Municipality 2,25.1,55.9
+303102,9,0.5,1,"Habab, Roundabout 2",25.1,55.6
+303101,9,0.5,1,"Habab, Roundabout 1",25.0,55.6
+145501,8,0.0,1,"International City, Entrance EA",25.2,55.4
+463102,8,0.5,1,Umm Eseley 2,24.8,55.6
+932001,8,0.5,1,"Murquab, Intersection 1",24.8,55.6
+252001,8,0.0,1,"Rashidiya, Grand Masjid",25.2,55.4
+144502,8,0.0,1,"International City, COSCO Logistics 2",25.2,55.4
+144501,8,0.0,1,"International City, COSCO Logistics 1",25.2,55.4
+930001,8,0.5,1,Air Force Training School 1,24.9,55.5
+922501,8,0.5,1,Lehbab First Park Terminus,25.1,55.6
+930002,8,0.5,1,Air Force Training School 2,24.9,55.5
+932002,8,0.5,1,"Murquab, Intersection 2",24.8,55.6
+404501,7,0.0,1,"Dubai World Central, Gate 5",24.9,55.1
+922101,4,0.5,1,Lehbab First,25.1,55.6
+931101,4,0.5,1,Margam Farm,24.9,55.6
+922601,4,0.5,1,Al Lisaily Labour Camp,25.0,55.5
+922201,4,0.5,1,Lehbab Emirates Cooperative,25.1,55.6
+922401,4,0.5,1,Shabiah Margam,24.9,55.6
+922301,4,0.5,1,Capture Desert Tourism,25.0,55.7
+922701,4,0.5,1,"Masjid Dubai, Alain Rd",24.9,55.6

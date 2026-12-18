@@ -1,0 +1,8 @@
+check,result
+Service dates covered by the calendar,20250829 to 20251231
+Holiday or special-day exceptions (calendar_dates.txt rows),0
+Two or more stops share exact coordinates,14
+Bus trip faster than is plausible (shape and timetable disagree),6
+Calendar entry not used by any trip,5
+Recommended feed_info field missing,4
+Same rail station under different spellings,1

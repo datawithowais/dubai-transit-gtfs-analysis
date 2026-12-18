@@ -1,0 +1,31 @@
+check,id,detail
+Two or more stops share exact coordinates,15001,"InsuranceMarket Metro station1 (25.1145326642068, 55.1905163822241)"
+Two or more stops share exact coordinates,15002,"InsuranceMarket Metro station 2 (25.1145326642068, 55.1905163822241)"
+Two or more stops share exact coordinates,16001,"e& Metro Station 1 (25.2548424090265, 55.4009920597765)"
+Two or more stops share exact coordinates,16002,"e& Metro Station 2 (25.2548424090265, 55.4009920597765)"
+Two or more stops share exact coordinates,16801,"Salah Al Din Metro Station 1 (25.2703931400379, 55.3210527409034)"
+Two or more stops share exact coordinates,16802,"Salah Al Din Metro Station 2 (25.2703931400379, 55.3210527409034)"
+Two or more stops share exact coordinates,17601,"Oud Metha Metro Station 1 (25.244051341186, 55.3158246086555)"
+Two or more stops share exact coordinates,17602,"Oud Metha Metro Station 2 (25.244051341186, 55.3158246086555)"
+Two or more stops share exact coordinates,967501,"Rashidya, Street 11 (25.22596, 55.358382)"
+Two or more stops share exact coordinates,726001,"Rebat Street 1 (25.22596, 55.358382)"
+Two or more stops share exact coordinates,241501,"Al Barsha 2, Street 43-1 (25.09683, 55.208125)"
+Two or more stops share exact coordinates,296501,"Al Barsha 3, Street 42B (25.09683, 55.208125)"
+Two or more stops share exact coordinates,888805,"Dubai Mall Bus Stop 5 (25.199304, 55.282269)"
+Two or more stops share exact coordinates,888806,"Dubai Mall Bus Stop 6 (25.199304, 55.282269)"
+Bus trip faster than is plausible (shape and timetable disagree),6033:2:16380:172:1,"route F06, 19.4 km in 15 min"
+Bus trip faster than is plausible (shape and timetable disagree),6033:2:16380:172:3,"route F06, 19.4 km in 15 min"
+Bus trip faster than is plausible (shape and timetable disagree),6033:2:16470:137:5,"route F06, 19.4 km in 14 min"
+Bus trip faster than is plausible (shape and timetable disagree),6033:2:16530:119:4,"route F06, 19.4 km in 12 min"
+Bus trip faster than is plausible (shape and timetable disagree),6033:2:26070:63:6,"route F06, 19.4 km in 14 min"
+Bus trip faster than is plausible (shape and timetable disagree),6048:6:89160:9075:4,"route F37, 34.9 km in 26 min"
+Calendar entry not used by any trip,TA,
+Calendar entry not used by any trip,UH,
+Calendar entry not used by any trip,UL,
+Calendar entry not used by any trip,UR,
+Calendar entry not used by any trip,US,
+Recommended feed_info field missing,feed_start_date,feed_info.txt
+Recommended feed_info field missing,feed_end_date,feed_info.txt
+Recommended feed_info field missing,feed_version,feed_info.txt
+Recommended feed_info field missing,feed_contact_email,feed_info.txt
+Same rail station under different spellings,Union Metro Station,Union  Metro Station | Union  (Green Line ) Metro Station

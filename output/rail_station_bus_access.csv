@@ -1,0 +1,64 @@
+station,mode,bus_stops_400m,bus_routes_400m,feeder_routes_400m,am_bus_departures_per_hour_400m,nearest_bus_stop_m,lat,lon
+Marina Towers,Tram,1,1,0,1.5,381,25.086761,55.149946
+Dubai Healthcare City Metro Station,Metro,2,1,0,3.0,170,25.230895,55.322764
+Dubai Marina Mall,Tram,1,1,0,3.0,360,25.076329,55.142032
+Energy Metro Station,Metro,1,1,1,3.5,86,25.026132,55.101155
+National Paints Metro Station,Metro,1,1,1,3.5,40,25.057602,55.127103
+Jumeirah Golf Estates Metro Station,Metro,1,1,1,5.0,78,25.017789,55.16325
+Al Qiyadah Metro Station,Metro,2,1,0,6.0,171,25.277885,55.352927
+Creek Metro Station,Metro,2,1,0,6.0,38,25.218961,55.338915
+Al Fardan Exchange Metro Station,Metro,1,2,1,6.5,136,25.088833,55.157952
+InsuranceMarket Metro station,Metro,2,3,2,7.0,24,25.114533,55.190516
+Discovery Gardens Metro Station,Metro,2,2,2,7.5,25,25.035209,55.14536
+EXPO Metro Station,Metro,1,2,1,7.5,25,24.963531,55.146054
+Sobha Realty Metro Station,Metro,2,2,0,9.0,62,25.08029,55.148047
+Dubai Marina,Tram,2,2,0,9.0,171,25.081142,55.147312
+Mina Seyahi,Tram,3,4,0,9.5,215,25.091083,55.148556
+Al Garhoud Metro station,Metro,3,1,1,10.0,32,25.249473,55.339944
+Al Jadaf Metro Station,Metro,5,1,0,11.0,232,25.22514,55.333428
+World Trade Centre Metro Station,Metro,1,4,2,11.5,196,25.225489,55.285489
+Airport Terminal 3 Metro Station,Metro,1,4,0,13.0,91,25.24516,55.359393
+DMCC Metro Station,Metro,3,3,0,14.0,56,25.071278,55.139096
+Jumeirah Lakes Towers,Tram,3,3,0,14.0,44,25.071895,55.138089
+Al Sufouh,Tram,3,5,1,15.0,42,25.107988,55.164915
+Al Furjan Metro Station,Metro,6,2,2,15.5,14,25.030414,55.152194
+Life Pharmacy Metro Station,Metro,3,3,1,16.0,90,24.977228,55.090897
+Palm Jumeirah,Tram,5,4,1,16.5,199,25.098318,55.155713
+Financial Centre Metro Station,Metro,3,4,1,17.0,112,25.210956,55.275493
+Airport Terminal 1 Metro Station,Metro,2,8,0,20.5,151,25.248285,55.352644
+Al Rigga Metro Station,Metro,4,2,0,22.0,27,25.263194,55.324156
+Jumeirah Beach Residence,Tram,4,3,0,23.5,277,25.076717,55.135236
+Danube Metro Station,Metro,2,7,5,25.0,79,25.000919,55.095596
+The Gardens Metro Station,Metro,6,3,3,25.5,52,25.043523,55.135176
+Knowledge Village,Tram,8,6,1,26.5,134,25.104238,55.161485
+Al Ras Metro Station,Metro,5,3,1,27.5,42,25.268723,55.293836
+Dubai Investment Park Metro Station,Metro,2,5,5,28.0,50,25.005553,55.155698
+Media City,Tram,8,5,1,28.0,103,25.094635,55.151966
+Equiti Metro Station,Metro,4,5,3,30.0,45,25.126469,55.207479
+Ibn Battuta Metro Station,Metro,7,8,3,31.0,53,25.046572,55.117329
+Burj Khalifa/ Dubai Mall Metro Station,Metro,4,7,1,34.0,28,25.201471,55.269574
+Dubai Internet City Metro Station,Metro,4,6,4,35.5,245,25.101828,55.173662
+Abu Baker Al Siddique Metro Station,Metro,5,8,0,36.0,22,25.270886,55.332847
+Al Qusais Metro Station,Metro,4,6,0,36.0,127,25.262566,55.387674
+e& Metro Station,Metro,10,11,5,42.0,143,25.254842,55.400992
+Emirates Towers Metro Station,Metro,5,6,2,46.0,137,25.217178,55.279792
+Emirates Metro Station,Metro,4,8,2,51.5,134,25.241124,55.365665
+Mall of the Emirates Metro Station,Metro,7,9,6,51.5,46,25.120499,55.199369
+Dubai Airport Free Zone Metro Station,Metro,5,7,1,54.0,42,25.269878,55.375218
+Abu Hail Metro Station,Metro,10,8,0,54.5,36,25.275317,55.346379
+Baniyas Square Metro Station,Metro,9,8,2,56.0,89,25.268924,55.307452
+Salah Al Din Metro Station,Metro,8,7,0,60.0,105,25.270393,55.321053
+ONPASSIVE Metro Station,Metro,6,9,6,61.0,73,25.155246,55.228303
+Al Nahda Metro Station,Metro,4,11,2,67.5,36,25.273273,55.369471
+City Centre Deira Metro Station,Metro,8,11,0,73.5,90,25.254258,55.330291
+Business Bay Metro Station,Metro,7,12,5,79.5,64,25.191356,55.260437
+ADCB Metro Station,Metro,5,15,1,82.0,10,25.244761,55.298281
+max Metro Station,Metro,8,18,3,84.5,51,25.232984,55.291774
+BurJuman Metro Station,Metro,6,16,1,98.5,113,25.254986,55.304256
+Al Ghubaiba Metro Station,Metro,25,26,1,105.5,125,25.26535,55.289172
+Oud Metha Metro Station,Metro,13,18,2,112.0,61,25.244051,55.315825
+Gold Souq Metro Station,Metro,16,25,3,114.0,25,25.275978,55.301553
+Stadium Metro Station,Metro,12,17,5,130.5,30,25.277716,55.361783
+Sharaf DG Metro Station,Metro,7,18,1,135.5,117,25.258406,55.297433
+Union Metro Station,Metro,15,18,3,135.5,117,25.266211,55.313764
+centrepoint Metro Station,Metro,7,17,6,156.0,51,25.230116,55.39154

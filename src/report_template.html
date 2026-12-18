@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai public transport: what the open timetable shows</title>
+<meta name="description" content="{description}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dubai metro, tram, bus and marine services: what the open GTFS timetable shows">
+<meta property="og:description" content="{description}">
+<meta property="og:image" content="https://datawithowais.github.io/{repo}/output/charts/vehicles_in_service.png">
+<meta property="og:url" content="https://datawithowais.github.io/{repo}/output/report.html">
+<meta name="author" content="Muhammad Owais">
+<style>
+  :root {{ --ink:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#c2410c; --bg:#ffffff; }}
+  body {{ margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 Georgia, "Times New Roman", serif; }}
+  main {{ max-width:860px; margin:0 auto; padding:40px 16px 64px; }}
+  h1 {{ font-size:28px; line-height:1.25; margin:0 0 6px; }}
+  h2 {{ font:600 13px/1.4 Arial, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:40px 0 10px; }}
+  .meta {{ color:var(--muted); font:13px/1.5 Arial, sans-serif; }}
+  p {{ margin:0 0 12px; }}
+  ul {{ margin:0 0 12px; padding-left:20px; }}
+  img {{ width:100%; height:auto; margin:8px 0 4px; }}
+  .note {{ color:var(--muted); font:12px/1.5 Arial, sans-serif; margin-bottom:8px; }}
+  .scroll {{ overflow-x:auto; }}
+  table.t {{ border-collapse:collapse; width:100%; font:13px/1.4 Arial, sans-serif; }}
+  table.t th, table.t td {{ padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }}
+  table.t th:first-child, table.t td:first-child {{ text-align:left; }}
+  table.t thead th {{ color:var(--muted); font-weight:600; }}
+  footer {{ margin-top:48px; color:var(--muted); font:12px/1.6 Arial, sans-serif; border-top:1px solid var(--line); padding-top:12px; }}
+</style>
+</head>
+<body>
+<main>
+<h1>Dubai public transport: what the open timetable shows about service and access</h1>
+<p class="meta">Muhammad Owais &middot; analysis of the RTA static GTFS feed &middot; feed valid {feed_start} to {feed_end} &middot; study week {week_start} to {week_end}</p>
+
+<p>Dubai's Roads and Transport Authority (RTA) publishes its full public transport timetable as GTFS, the standard file format that journey planners read. The feed used here covers {routes_total} routes: {routes_metro} metro route patterns on the Red and Green Lines, the tram, {routes_bus} bus routes and {routes_marine} marine services, with {trips_total:,} scheduled trips and {stops_total:,} stops. This report reads that timetable for one ordinary week in September 2025 and asks practical questions: when is the fleet busiest, how frequent is the service, how does the weekend differ, where do buses crowd onto the same streets, and how well do buses connect to metro stations.</p>
+
+<!--FINDINGS-->
+
+<h2>The network in one week</h2>
+<div class="scroll">{network}</div>
+<p class="note">Monday to Thursday timetables are identical in this feed, so Monday stands for all four. Vehicle-hours and vehicle-km count scheduled running time and distance only, not layovers or trips to and from the depot. Metro counts are train trips, not cars.</p>
+
+<h2>Vehicles running through the day</h2>
+<img src="charts/vehicles_in_service.png" alt="Scheduled buses and metro trains running at each moment on Monday, Friday and Sunday">
+<p class="note">The number of trips running at the same moment is the minimum fleet needed on the road, before spares and layover time.</p>
+
+<h2>Metro and tram frequency</h2>
+<img src="charts/metro_trains_per_hour.png" alt="Trains per hour on the Red and Green Lines by hour of day, weekday, Saturday and Sunday">
+<div class="scroll">{rail_span}</div>
+<p class="note">Trains an hour are counted in one direction at a station on each line's central section ({red_station} for the Red Line, {green_station} for the Green Line, {tram_station} for the tram). Times after 24:00 belong to the night after the service day.</p>
+
+<h2>Bus frequency in the morning peak</h2>
+<img src="charts/bus_peak_frequency.png" alt="Number of bus routes by morning peak headway band">
+<div class="scroll">{groups}</div>
+<p class="note">Headway is the time between buses: here, the median gap between departures from the first stop, 07:00 to 09:00, in the direction with more trips. Route groups follow the route number prefix (F for metro feeder, X for express, E for intercity, N for night). The full route table is in <a href="bus_routes_monday.csv">bus_routes_monday.csv</a>.</p>
+
+<h2>Streets where buses crowd together</h2>
+<img src="charts/bus_corridors_map.png" alt="Map of Dubai bus links coloured by buses per hour in the busiest hour, with metro and tram stations">
+<div class="scroll">{links}</div>
+<p class="note">A link is the stretch between two consecutive stops in one direction. All routes using it are added together, and the busiest hour of the day is shown. Movements inside bus stations are left out. All {links_total:,} links are in <a href="bus_links_monday.csv">bus_links_monday.csv</a>.</p>
+
+<h2>Bus connections at metro stations</h2>
+<img src="charts/station_bus_access.png" alt="Metro stations with the fewest bus departures within 400 metres">
+<div class="scroll">{access}</div>
+<p class="note">Distances are straight lines from the station platforms to bus stops, so real walking distances are longer. All {metro_stations} metro and {tram_stations} tram stations are in <a href="rail_station_bus_access.csv">rail_station_bus_access.csv</a>.</p>
+
+<h2>Data quality checks on the feed</h2>
+<div class="scroll">{quality}</div>
+<p class="note">Each item is listed with its ID in <a href="feed_issues_to_fix.csv">feed_issues_to_fix.csv</a>.</p>
+
+<h2>What this data cannot show</h2>
+<ul>
+<li>The feed is a timetable. It says nothing about how many people ride, how full vehicles are, or whether services ran on time. Ridership data (smart card taps) would be needed to judge whether frequencies match demand.</li>
+<li>It is a single snapshot valid from {feed_start} to {feed_end}. Seasonal changes, such as summer or Ramadan timetables, are outside its window, and later timetable changes are not included.</li>
+<li>Walking distances are straight lines and ignore road crossings, footbridges and shade, which matter a great deal in Dubai's climate.</li>
+<li>Route groups are inferred from route numbers, and Monday to Thursday are treated as one day type because the feed gives them the same timetable.</li>
+</ul>
+
+<footer>
+Source: Roads and Transport Authority (RTA), Dubai, static GTFS feed published on Dubai's open data platform (Dubai Pulse) under the Dubai Open Data Licence; copy archived by the Mobility Database (feed mdb-3359), downloaded {downloaded}. This is an independent analysis of the published timetable and does not describe actual operations or ridership. Code: Python and pandas, MIT licence. Generated {generated}.
+</footer>
+</main>
+</body>
+</html>

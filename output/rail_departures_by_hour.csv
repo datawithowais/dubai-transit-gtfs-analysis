@@ -1,0 +1,792 @@
+date,day,line,direction_id,station,hour,departures,headway_min
+2025-09-08,Monday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,6,9,6.7
+2025-09-08,Monday,Green Line,0,Union Metro Station,7,15,4.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,8,15,4.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,9,15,4.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,10,10,6.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,11,7,8.6
+2025-09-08,Monday,Green Line,0,Union Metro Station,12,8,7.5
+2025-09-08,Monday,Green Line,0,Union Metro Station,13,7,8.6
+2025-09-08,Monday,Green Line,0,Union Metro Station,14,8,7.5
+2025-09-08,Monday,Green Line,0,Union Metro Station,15,9,6.7
+2025-09-08,Monday,Green Line,0,Union Metro Station,16,13,4.6
+2025-09-08,Monday,Green Line,0,Union Metro Station,17,17,3.5
+2025-09-08,Monday,Green Line,0,Union Metro Station,18,17,3.5
+2025-09-08,Monday,Green Line,0,Union Metro Station,19,17,3.5
+2025-09-08,Monday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,21,9,6.7
+2025-09-08,Monday,Green Line,0,Union Metro Station,22,6,10.0
+2025-09-08,Monday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,7,11,5.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,8,15,4.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,9,15,4.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,10,15,4.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,11,7,8.6
+2025-09-08,Monday,Green Line,1,Union Metro Station,12,8,7.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,13,7,8.6
+2025-09-08,Monday,Green Line,1,Union Metro Station,14,8,7.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,15,8,7.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,16,10,6.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,17,15,4.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,18,17,3.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,19,17,3.5
+2025-09-08,Monday,Green Line,1,Union Metro Station,20,14,4.3
+2025-09-08,Monday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-08,Monday,Green Line,1,Union Metro Station,22,9,6.7
+2025-09-08,Monday,Green Line,1,Union Metro Station,23,5,12.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,7,20,3.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,8,26,2.3
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,9,22,2.7
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,10,16,3.8
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,16,20,3.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,17,28,2.1
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,18,25,2.4
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,19,17,3.5
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-08,Monday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,8,22,2.7
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,9,25,2.4
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,10,22,2.7
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,17,21,2.9
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,18,29,2.1
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,19,24,2.5
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,20,16,3.8
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-08,Monday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-08,Monday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-08,Monday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-08,Monday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-08,Monday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-08,Monday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-08,Monday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-08,Monday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,6,9,6.7
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,7,15,4.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,8,15,4.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,9,15,4.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,10,10,6.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,11,7,8.6
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,12,8,7.5
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,13,7,8.6
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,14,8,7.5
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,15,9,6.7
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,16,13,4.6
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,17,17,3.5
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,18,17,3.5
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,19,17,3.5
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,21,9,6.7
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,22,6,10.0
+2025-09-09,Tuesday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,7,11,5.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,8,15,4.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,9,15,4.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,10,15,4.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,11,7,8.6
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,12,8,7.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,13,7,8.6
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,14,8,7.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,15,8,7.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,16,10,6.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,17,15,4.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,18,17,3.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,19,17,3.5
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,20,14,4.3
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,22,9,6.7
+2025-09-09,Tuesday,Green Line,1,Union Metro Station,23,5,12.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,7,20,3.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,8,26,2.3
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,9,22,2.7
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,10,16,3.8
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,16,20,3.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,17,28,2.1
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,18,25,2.4
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,19,17,3.5
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-09,Tuesday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,8,22,2.7
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,9,25,2.4
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,10,22,2.7
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,17,21,2.9
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,18,29,2.1
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,19,24,2.5
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,20,16,3.8
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-09,Tuesday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-09,Tuesday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-09,Tuesday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-09,Tuesday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-09,Tuesday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-09,Tuesday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-09,Tuesday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-09,Tuesday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,6,9,6.7
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,7,15,4.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,8,15,4.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,9,15,4.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,10,10,6.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,11,7,8.6
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,12,8,7.5
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,13,7,8.6
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,14,8,7.5
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,15,9,6.7
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,16,13,4.6
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,17,17,3.5
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,18,17,3.5
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,19,17,3.5
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,21,9,6.7
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,22,6,10.0
+2025-09-10,Wednesday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,7,11,5.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,8,15,4.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,9,15,4.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,10,15,4.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,11,7,8.6
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,12,8,7.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,13,7,8.6
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,14,8,7.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,15,8,7.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,16,10,6.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,17,15,4.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,18,17,3.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,19,17,3.5
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,20,14,4.3
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,22,9,6.7
+2025-09-10,Wednesday,Green Line,1,Union Metro Station,23,5,12.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,7,20,3.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,8,26,2.3
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,9,22,2.7
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,10,16,3.8
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,16,20,3.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,17,28,2.1
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,18,25,2.4
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,19,17,3.5
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-10,Wednesday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,8,22,2.7
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,9,25,2.4
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,10,22,2.7
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,17,21,2.9
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,18,29,2.1
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,19,24,2.5
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,20,16,3.8
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-10,Wednesday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-10,Wednesday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-10,Wednesday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-10,Wednesday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-10,Wednesday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-10,Wednesday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-10,Wednesday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-10,Wednesday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,6,9,6.7
+2025-09-11,Thursday,Green Line,0,Union Metro Station,7,15,4.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,8,15,4.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,9,15,4.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,10,10,6.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,11,7,8.6
+2025-09-11,Thursday,Green Line,0,Union Metro Station,12,8,7.5
+2025-09-11,Thursday,Green Line,0,Union Metro Station,13,7,8.6
+2025-09-11,Thursday,Green Line,0,Union Metro Station,14,8,7.5
+2025-09-11,Thursday,Green Line,0,Union Metro Station,15,9,6.7
+2025-09-11,Thursday,Green Line,0,Union Metro Station,16,13,4.6
+2025-09-11,Thursday,Green Line,0,Union Metro Station,17,17,3.5
+2025-09-11,Thursday,Green Line,0,Union Metro Station,18,17,3.5
+2025-09-11,Thursday,Green Line,0,Union Metro Station,19,17,3.5
+2025-09-11,Thursday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,21,9,6.7
+2025-09-11,Thursday,Green Line,0,Union Metro Station,22,6,10.0
+2025-09-11,Thursday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,7,11,5.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,8,15,4.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,9,15,4.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,10,15,4.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,11,7,8.6
+2025-09-11,Thursday,Green Line,1,Union Metro Station,12,8,7.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,13,7,8.6
+2025-09-11,Thursday,Green Line,1,Union Metro Station,14,8,7.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,15,8,7.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,16,10,6.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,17,15,4.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,18,17,3.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,19,17,3.5
+2025-09-11,Thursday,Green Line,1,Union Metro Station,20,14,4.3
+2025-09-11,Thursday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-11,Thursday,Green Line,1,Union Metro Station,22,9,6.7
+2025-09-11,Thursday,Green Line,1,Union Metro Station,23,5,12.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,7,20,3.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,8,26,2.3
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,9,22,2.7
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,10,16,3.8
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,16,20,3.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,17,28,2.1
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,18,25,2.4
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,19,17,3.5
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-11,Thursday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,8,22,2.7
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,9,25,2.4
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,10,22,2.7
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,17,21,2.9
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,18,29,2.1
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,19,24,2.5
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,20,16,3.8
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-11,Thursday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-11,Thursday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-11,Thursday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-11,Thursday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-11,Thursday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-11,Thursday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-11,Thursday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-11,Thursday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,6,9,6.7
+2025-09-12,Friday,Green Line,0,Union Metro Station,7,15,4.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,8,15,4.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,9,15,4.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,10,10,6.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,11,7,8.6
+2025-09-12,Friday,Green Line,0,Union Metro Station,12,8,7.5
+2025-09-12,Friday,Green Line,0,Union Metro Station,13,7,8.6
+2025-09-12,Friday,Green Line,0,Union Metro Station,14,8,7.5
+2025-09-12,Friday,Green Line,0,Union Metro Station,15,9,6.7
+2025-09-12,Friday,Green Line,0,Union Metro Station,16,13,4.6
+2025-09-12,Friday,Green Line,0,Union Metro Station,17,17,3.5
+2025-09-12,Friday,Green Line,0,Union Metro Station,18,17,3.5
+2025-09-12,Friday,Green Line,0,Union Metro Station,19,17,3.5
+2025-09-12,Friday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,21,10,6.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,22,9,6.7
+2025-09-12,Friday,Green Line,0,Union Metro Station,23,6,10.0
+2025-09-12,Friday,Green Line,0,Union Metro Station,24,5,12.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,7,11,5.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,8,15,4.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,9,15,4.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,10,15,4.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,11,7,8.6
+2025-09-12,Friday,Green Line,1,Union Metro Station,12,8,7.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,13,7,8.6
+2025-09-12,Friday,Green Line,1,Union Metro Station,14,8,7.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,15,8,7.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,16,10,6.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,17,15,4.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,18,17,3.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,19,17,3.5
+2025-09-12,Friday,Green Line,1,Union Metro Station,20,14,4.3
+2025-09-12,Friday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,22,10,6.0
+2025-09-12,Friday,Green Line,1,Union Metro Station,23,9,6.7
+2025-09-12,Friday,Green Line,1,Union Metro Station,24,5,12.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,7,20,3.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,8,26,2.3
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,9,22,2.7
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,10,16,3.8
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,16,20,3.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,17,28,2.1
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,18,25,2.4
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,19,17,3.5
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,23,15,4.0
+2025-09-12,Friday,Red Line,0,Emirates Towers Metro Station,24,5,12.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,8,22,2.7
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,9,25,2.4
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,10,22,2.7
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,17,21,2.9
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,18,29,2.1
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,19,24,2.5
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,20,16,3.8
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,23,15,4.0
+2025-09-12,Friday,Red Line,1,Emirates Towers Metro Station,24,10,6.0
+2025-09-12,Friday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-12,Friday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-12,Friday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-12,Friday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-12,Friday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-12,Friday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-12,Friday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,5,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,6,7,8.6
+2025-09-13,Saturday,Green Line,0,Union Metro Station,7,9,6.7
+2025-09-13,Saturday,Green Line,0,Union Metro Station,8,8,7.5
+2025-09-13,Saturday,Green Line,0,Union Metro Station,9,9,6.7
+2025-09-13,Saturday,Green Line,0,Union Metro Station,10,7,8.6
+2025-09-13,Saturday,Green Line,0,Union Metro Station,11,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,12,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,13,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,14,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,15,6,10.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,16,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,17,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,18,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,19,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,20,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,21,10,6.0
+2025-09-13,Saturday,Green Line,0,Union Metro Station,22,9,6.7
+2025-09-13,Saturday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,5,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,6,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,7,7,8.6
+2025-09-13,Saturday,Green Line,1,Union Metro Station,8,9,6.7
+2025-09-13,Saturday,Green Line,1,Union Metro Station,9,9,6.7
+2025-09-13,Saturday,Green Line,1,Union Metro Station,10,8,7.5
+2025-09-13,Saturday,Green Line,1,Union Metro Station,11,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,12,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,13,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,14,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,15,6,10.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,16,8,7.5
+2025-09-13,Saturday,Green Line,1,Union Metro Station,17,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,18,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,19,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,20,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,21,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,22,10,6.0
+2025-09-13,Saturday,Green Line,1,Union Metro Station,23,7,8.6
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,5,13,4.6
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,6,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,7,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,8,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,9,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,10,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,16,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,17,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,18,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,19,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-13,Saturday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,5,8,7.5
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,6,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,7,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,8,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,9,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,10,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,17,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,18,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,19,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,20,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-13,Saturday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-13,Saturday,Tram,0,Al Sufouh,6,3,20.0
+2025-09-13,Saturday,Tram,0,Al Sufouh,7,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,8,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,9,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,10,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,11,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,12,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,13,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,14,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,15,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,16,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,17,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,18,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,19,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,20,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,21,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,22,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,23,7,8.6
+2025-09-13,Saturday,Tram,0,Al Sufouh,24,8,7.5
+2025-09-13,Saturday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-13,Saturday,Tram,1,Al Sufouh,6,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,7,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,8,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,9,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,10,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,11,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,12,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,13,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,14,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,15,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,16,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,17,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,18,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,19,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,20,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,21,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,22,8,7.5
+2025-09-13,Saturday,Tram,1,Al Sufouh,23,7,8.6
+2025-09-13,Saturday,Tram,1,Al Sufouh,24,4,15.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,8,7,8.6
+2025-09-14,Sunday,Green Line,0,Union Metro Station,9,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,10,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,11,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,12,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,13,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,14,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,15,6,10.0
+2025-09-14,Sunday,Green Line,0,Union Metro Station,16,8,7.5
+2025-09-14,Sunday,Green Line,0,Union Metro Station,17,9,6.7
+2025-09-14,Sunday,Green Line,0,Union Metro Station,18,9,6.7
+2025-09-14,Sunday,Green Line,0,Union Metro Station,19,8,7.5
+2025-09-14,Sunday,Green Line,0,Union Metro Station,20,9,6.7
+2025-09-14,Sunday,Green Line,0,Union Metro Station,21,8,7.5
+2025-09-14,Sunday,Green Line,0,Union Metro Station,22,8,7.5
+2025-09-14,Sunday,Green Line,0,Union Metro Station,23,5,12.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,8,7,8.6
+2025-09-14,Sunday,Green Line,1,Union Metro Station,9,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,10,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,11,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,12,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,13,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,14,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,15,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,16,6,10.0
+2025-09-14,Sunday,Green Line,1,Union Metro Station,17,9,6.7
+2025-09-14,Sunday,Green Line,1,Union Metro Station,18,8,7.5
+2025-09-14,Sunday,Green Line,1,Union Metro Station,19,9,6.7
+2025-09-14,Sunday,Green Line,1,Union Metro Station,20,8,7.5
+2025-09-14,Sunday,Green Line,1,Union Metro Station,21,9,6.7
+2025-09-14,Sunday,Green Line,1,Union Metro Station,22,9,6.7
+2025-09-14,Sunday,Green Line,1,Union Metro Station,23,6,10.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,8,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,9,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,10,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,11,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,12,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,13,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,14,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,15,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,16,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,17,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,18,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,19,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,20,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,21,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,22,15,4.0
+2025-09-14,Sunday,Red Line,0,Emirates Towers Metro Station,23,5,12.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,8,11,5.5
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,9,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,10,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,11,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,12,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,13,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,14,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,15,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,16,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,17,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,18,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,19,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,20,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,21,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,22,15,4.0
+2025-09-14,Sunday,Red Line,1,Emirates Towers Metro Station,23,10,6.0
+2025-09-14,Sunday,Tram,0,Al Sufouh,9,3,20.0
+2025-09-14,Sunday,Tram,0,Al Sufouh,10,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,11,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,12,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,13,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,14,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,15,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,16,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,17,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,18,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,19,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,20,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,21,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,22,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,23,8,7.5
+2025-09-14,Sunday,Tram,0,Al Sufouh,24,7,8.6
+2025-09-14,Sunday,Tram,0,Al Sufouh,25,1,60.0
+2025-09-14,Sunday,Tram,1,Al Sufouh,9,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,10,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,11,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,12,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,13,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,14,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,15,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,16,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,17,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,18,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,19,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,20,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,21,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,22,7,8.6
+2025-09-14,Sunday,Tram,1,Al Sufouh,23,8,7.5
+2025-09-14,Sunday,Tram,1,Al Sufouh,24,3,20.0

@@ -1,0 +1,16 @@
+from_name,to_name,busiest_hour,buses_busiest_hour,routes,buses_per_day,length_m
+"Satwa, Masjid 2","Satwa, Post Office",7,53,15,812,197.0
+Naif Intersection 1,"Burj Nahar, Intersection 1",7,43,15,688,472.0
+"Burj Nahar, Intersection 2",Naif Intersection 2,9,42,15,658,361.0
+Sharaf DG Metro Bus Stop 1-2,Nahda Street,21,42,15,574,377.0
+Dubai Carmel School 1,"Al Qusais, Public Transport Depot 1",20,41,7,525,720.0
+"Satwa, Masjid 1","Satwa, Clinic",21,40,11,624,176.0
+Nahda Street,Raffa 2,20,40,15,574,152.0
+Raffa 1,Rolla,17,39,15,576,174.0
+Rolla,Sharaf DG Metro Bus Stop 1-1,17,38,15,576,353.0
+"Al Nahda 1, DEWA-1",Al Maaref Private School,20,35,6,485,229.0
+Sharaf DG Metro Bus Stop 1-1,Four Point Sheraton Hotel1,17,32,13,481,689.0
+Sharaf DG Metro Bus Stop 3-1,Sharaf DG Metro Bus Stop 1-2,20,32,12,433,356.0
+"Al Quoz, Al Khail Gate Entrance 1","Al Quoz, Al Khail Gate 1",20,32,5,394,513.0
+Four Point Sheraton Hotel 2,Sharaf DG Metro Bus Stop 3-1,20,31,12,433,317.0
+"Hudheiba, Turnoff 2","Hoot, Eppco",8,30,7,449,402.0

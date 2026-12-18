@@ -1,0 +1,22 @@
+date,day,line,trips,first_departure,last_arrival,span_hours
+2025-09-08,Monday,Green Line,407,05:00,24:04,19.1
+2025-09-08,Monday,Red Line,659,05:00,24:07,19.1
+2025-09-08,Monday,Tram,278,06:00,25:06,19.1
+2025-09-09,Tuesday,Green Line,407,05:00,24:04,19.1
+2025-09-09,Tuesday,Red Line,659,05:00,24:07,19.1
+2025-09-09,Tuesday,Tram,278,06:00,25:06,19.1
+2025-09-10,Wednesday,Green Line,407,05:00,24:04,19.1
+2025-09-10,Wednesday,Red Line,659,05:00,24:07,19.1
+2025-09-10,Wednesday,Tram,278,06:00,25:06,19.1
+2025-09-11,Thursday,Green Line,407,05:00,24:04,19.1
+2025-09-11,Thursday,Red Line,659,05:00,24:07,19.1
+2025-09-11,Thursday,Tram,278,06:00,25:06,19.1
+2025-09-12,Friday,Green Line,427,05:00,25:04,20.1
+2025-09-12,Friday,Red Line,689,05:00,25:08,20.1
+2025-09-12,Friday,Tram,278,06:00,25:06,19.1
+2025-09-13,Saturday,Green Line,301,05:00,24:03,19.1
+2025-09-13,Saturday,Red Line,551,05:00,24:07,19.1
+2025-09-13,Saturday,Tram,278,06:00,25:06,19.1
+2025-09-14,Sunday,Green Line,227,08:00,24:02,16.0
+2025-09-14,Sunday,Red Line,468,08:00,24:07,16.1
+2025-09-14,Sunday,Tram,232,09:00,25:02,16.0

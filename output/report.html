@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai public transport: what the open timetable shows</title>
+<meta name="description" content="Dubai&#x27;s open GTFS timetable, read for one week: the evening peak sets the bus fleet, 28 of 65 metro feeder routes run less often than every 20 minutes, 15 street links carry 30 or more buses an hour, and four metro stations have thin bus links. Analysis by Muhammad Owais.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dubai metro, tram, bus and marine services: what the open GTFS timetable shows">
+<meta property="og:description" content="Dubai&#x27;s open GTFS timetable, read for one week: the evening peak sets the bus fleet, 28 of 65 metro feeder routes run less often than every 20 minutes, 15 street links carry 30 or more buses an hour, and four metro stations have thin bus links. Analysis by Muhammad Owais.">
+<meta property="og:image" content="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/charts/vehicles_in_service.png">
+<meta property="og:url" content="https://datawithowais.github.io/dubai-transit-gtfs-analysis/output/report.html">
+<meta name="author" content="Muhammad Owais">
+<style>
+  :root { --ink:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#c2410c; --bg:#ffffff; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width:860px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 6px; }
+  h2 { font:600 13px/1.4 Arial, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:40px 0 10px; }
+  .meta { color:var(--muted); font:13px/1.5 Arial, sans-serif; }
+  p { margin:0 0 12px; }
+  ul { margin:0 0 12px; padding-left:20px; }
+  img { width:100%; height:auto; margin:8px 0 4px; }
+  .note { color:var(--muted); font:12px/1.5 Arial, sans-serif; margin-bottom:8px; }
+  .scroll { overflow-x:auto; }
+  table.t { border-collapse:collapse; width:100%; font:13px/1.4 Arial, sans-serif; }
+  table.t th, table.t td { padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
+  table.t th:first-child, table.t td:first-child { text-align:left; }
+  table.t thead th { color:var(--muted); font-weight:600; }
+  footer { margin-top:48px; color:var(--muted); font:12px/1.6 Arial, sans-serif; border-top:1px solid var(--line); padding-top:12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Dubai public transport: what the open timetable shows about service and access</h1>
+<p class="meta">Muhammad Owais &middot; analysis of the RTA static GTFS feed &middot; feed valid 29 August 2025 to 31 December 2025 &middot; study week 8 September 2025 to 14 September 2025</p>
+
+<p>Dubai's Roads and Transport Authority (RTA) publishes its full public transport timetable as GTFS, the standard file format that journey planners read. The feed used here covers 201 routes: 3 metro route patterns on the Red and Green Lines, the tram, 182 bus routes and 15 marine services, with 66,562 scheduled trips and 2,819 stops. This report reads that timetable for one ordinary week in September 2025 and asks practical questions: when is the fleet busiest, how frequent is the service, how does the weekend differ, where do buses crowd onto the same streets, and how well do buses connect to metro stations.</p>
+
+<h2>Six things the timetable shows, and what to do about each</h2>
+
+<p><strong>1. The evening peak, not the morning, sets the size of the bus fleet.</strong> On a weekday up to 944 buses are in service at once, at 18:00, against 824 at 08:00. Between 10:00 and 15:00 the number falls to 595, so about 349 buses stand idle in the middle of the day. The metro shows the same shape: the evening peak is higher than the morning one.<br>
+<em>Action:</em> plan maintenance, cleaning and driver breaks into the midday window. As the bus fleet moves to electric power, that window is also the natural time for daytime charging, so depot chargers can be sized for it. Measures that spread the evening peak would reduce the number of buses that have to be bought.</p>
+
+<p><strong>2. The metro is frequent; many of the buses that feed it are not.</strong> In the weekday morning peak the Red Line runs 26 trains an hour at Emirates Towers, one about every 2.3 minutes. The 65 metro feeder bus routes have a median peak headway of 20 minutes, and 28 of them run less often than every 20 minutes (median 30 minutes). A rider who arrives at random waits on average half the headway, so about 15 minutes on those routes, often in the heat. The best feeders show what is possible: 10 of the 12 bus routes that run every 10 minutes or better are feeders.<br>
+<em>Action:</em> review the 28 low-frequency feeders against station tap-in and tap-out data. Where two feeders overlap, merging them gives one more frequent route for the same buses. Where a long headway must stay, run it at fixed, easy-to-remember times and give the stop at the station shade and cooling.</p>
+
+<p><strong>3. Weekend service is cut mainly on the metro and on Sunday mornings.</strong> Friday keeps almost the full weekday timetable (12,138 bus trips against 12,308 on Monday) and the metro runs about an hour later at night. On Saturday the Red Line drops to at most 15 trains an hour (one every 4 minutes) all day, and metro trips fall to 80% of Monday. On Sunday the metro opens at 08:00 instead of 05:00 and the tram at 09:00, while the first Sunday bus leaves at 04:00. Sunday has 80% of Monday's bus trips and 65% of its metro trips.<br>
+<em>Action:</em> check early Sunday demand in smart card data, especially on buses that run parallel to the metro before 08:00 and at stations near airports, hospitals and large workplaces. If the early buses are busy, an earlier Sunday metro opening may be worth its cost.</p>
+
+<p><strong>4. Bus traffic is concentrated on a few streets.</strong> Adding all routes together, 15 stop-to-stop links carry 30 or more buses in their busiest hour in one direction, 5.5 km in total. The busiest, in Satwa, has 53 buses from 15 routes at 07:00, one about every 68 seconds. Most of the others are in Bur Dubai and Deira (Al Raffa, Rolla, Sharaf DG and Naif) and in Al Nahda and Al Qusais. On these links a single slow junction or full stop delays 15 routes at once.<br>
+<em>Action:</em> check bus lanes, signal priority and stop capacity on these links first. Where a stop is shared by more than ten routes, more boarding space or splitting routes between two stops will keep buses from queuing.</p>
+
+<p><strong>5. A few metro stations have very thin bus connections.</strong> The median metro station has 31 bus departures an hour within 400 m in the morning peak. 4 stations have fewer than six: Dubai Healthcare City, Energy, National Paints, Jumeirah Golf Estates. Each is served by a single bus route within that distance.<br>
+<em>Action:</em> compare these stations with their tap-in data and with planned development nearby. Extending or adding a feeder, and providing a short shaded walking route to the nearest stop, would make the metro reachable without a car or taxi.</p>
+
+<p><strong>6. The open feed needs a current, versioned release.</strong> The most recent copy found that can be downloaded without registration is valid only until 31 December 2025. Its feed_info file has no start date, end date, version or contact. A few details need correcting: 6 bus trips on routes F06 and F37 are scheduled faster than is plausible (the route shape and the timetable disagree), 14 stops share exact coordinates with another stop (8 of them are paired platforms at metro stations), 5 calendar entries are unused, and the Union interchange is listed under two different names.<br>
+<em>Action:</em> publish the feed at a stable address with version and validity dates, and add these checks to the routine before each release. Journey-planner apps, researchers and consultants all depend on it.</p>
+
+<p class="note">All figures come from the published timetable for the week of 8 September 2025 to 14 September 2025, not from ridership or actual operations.</p>
+
+<h2>The network in one week</h2>
+<div class="scroll"><table class="t"><thead><tr><th>Mode</th><th>Day</th><th>Routes</th><th>Trips</th><th>Vehicle-hours</th><th>Vehicle-km</th><th>First departure</th><th>Last arrival</th></tr></thead><tbody><tr><td>Metro</td><td>Monday</td><td>3</td><td>1,066</td><td>1,059</td><td>40,696</td><td>05:00</td><td>24:07</td></tr><tr><td>Metro</td><td>Friday</td><td>3</td><td>1,116</td><td>1,110</td><td>42,678</td><td>05:00</td><td>25:08</td></tr><tr><td>Metro</td><td>Saturday</td><td>3</td><td>852</td><td>892</td><td>34,544</td><td>05:00</td><td>24:07</td></tr><tr><td>Metro</td><td>Sunday</td><td>3</td><td>695</td><td>734</td><td>28,521</td><td>08:00</td><td>24:07</td></tr><tr><td>Tram</td><td>Monday</td><td>1</td><td>278</td><td>98</td><td>1,920</td><td>06:00</td><td>25:06</td></tr><tr><td>Tram</td><td>Friday</td><td>1</td><td>278</td><td>98</td><td>1,920</td><td>06:00</td><td>25:06</td></tr><tr><td>Tram</td><td>Saturday</td><td>1</td><td>278</td><td>98</td><td>1,920</td><td>06:00</td><td>25:06</td></tr><tr><td>Tram</td><td>Sunday</td><td>1</td><td>232</td><td>82</td><td>1,603</td><td>09:00</td><td>25:02</td></tr><tr><td>Bus</td><td>Monday</td><td>180</td><td>12,308</td><td>13,071</td><td>293,873</td><td>03:20</td><td>31:06</td></tr><tr><td>Bus</td><td>Friday</td><td>180</td><td>12,138</td><td>12,617</td><td>293,569</td><td>03:20</td><td>31:09</td></tr><tr><td>Bus</td><td>Saturday</td><td>176</td><td>11,121</td><td>11,540</td><td>280,911</td><td>03:36</td><td>31:06</td></tr><tr><td>Bus</td><td>Sunday</td><td>169</td><td>9,874</td><td>9,886</td><td>268,220</td><td>04:00</td><td>31:06</td></tr><tr><td>Marine</td><td>Monday</td><td>13</td><td>680</td><td>128</td><td>1,099</td><td>07:00</td><td>23:45</td></tr><tr><td>Marine</td><td>Friday</td><td>13</td><td>688</td><td>131</td><td>1,136</td><td>07:00</td><td>24:30</td></tr><tr><td>Marine</td><td>Saturday</td><td>15</td><td>852</td><td>163</td><td>1,382</td><td>07:00</td><td>24:39</td></tr><tr><td>Marine</td><td>Sunday</td><td>15</td><td>840</td><td>156</td><td>1,340</td><td>07:00</td><td>24:06</td></tr></tbody></table></div>
+<p class="note">Monday to Thursday timetables are identical in this feed, so Monday stands for all four. Vehicle-hours and vehicle-km count scheduled running time and distance only, not layovers or trips to and from the depot. Metro counts are train trips, not cars.</p>
+
+<h2>Vehicles running through the day</h2>
+<img src="charts/vehicles_in_service.png" alt="Scheduled buses and metro trains running at each moment on Monday, Friday and Sunday">
+<p class="note">The number of trips running at the same moment is the minimum fleet needed on the road, before spares and layover time.</p>
+
+<h2>Metro and tram frequency</h2>
+<img src="charts/metro_trains_per_hour.png" alt="Trains per hour on the Red and Green Lines by hour of day, weekday, Saturday and Sunday">
+<div class="scroll"><table class="t"><thead><tr><th>Line</th><th>Day</th><th>Trips</th><th>First departure</th><th>Last arrival</th><th>Most trains an hour</th></tr></thead><tbody><tr><td>Red Line</td><td>Monday</td><td>659</td><td>05:00</td><td>24:07</td><td>28</td></tr><tr><td>Red Line</td><td>Friday</td><td>689</td><td>05:00</td><td>25:08</td><td>28</td></tr><tr><td>Red Line</td><td>Saturday</td><td>551</td><td>05:00</td><td>24:07</td><td>15</td></tr><tr><td>Red Line</td><td>Sunday</td><td>468</td><td>08:00</td><td>24:07</td><td>15</td></tr><tr><td>Green Line</td><td>Monday</td><td>407</td><td>05:00</td><td>24:04</td><td>17</td></tr><tr><td>Green Line</td><td>Friday</td><td>427</td><td>05:00</td><td>25:04</td><td>17</td></tr><tr><td>Green Line</td><td>Saturday</td><td>301</td><td>05:00</td><td>24:03</td><td>10</td></tr><tr><td>Green Line</td><td>Sunday</td><td>227</td><td>08:00</td><td>24:02</td><td>9</td></tr><tr><td>Tram</td><td>Monday</td><td>278</td><td>06:00</td><td>25:06</td><td>8</td></tr><tr><td>Tram</td><td>Friday</td><td>278</td><td>06:00</td><td>25:06</td><td>8</td></tr><tr><td>Tram</td><td>Saturday</td><td>278</td><td>06:00</td><td>25:06</td><td>8</td></tr><tr><td>Tram</td><td>Sunday</td><td>232</td><td>09:00</td><td>25:02</td><td>8</td></tr></tbody></table></div>
+<p class="note">Trains an hour are counted in one direction at a station on each line's central section (Emirates Towers Metro Station for the Red Line, Union Metro Station for the Green Line, Al Sufouh for the tram). Times after 24:00 belong to the night after the service day.</p>
+
+<h2>Bus frequency in the morning peak</h2>
+<img src="charts/bus_peak_frequency.png" alt="Number of bus routes by morning peak headway band">
+<div class="scroll"><table class="t"><thead><tr><th>Route group</th><th>Routes</th><th>Trips (Monday)</th><th>Median peak headway (min)</th><th>Median speed (km/h)</th><th>Vehicle-km</th></tr></thead><tbody><tr><td>City and other</td><td>90</td><td>5,969</td><td>23</td><td>19.5</td><td>140,104</td></tr><tr><td>Express (X)</td><td>9</td><td>709</td><td>20</td><td>22.1</td><td>23,723</td></tr><tr><td>Intercity (E)</td><td>14</td><td>1,044</td><td>27.8</td><td>27.4</td><td>56,839</td></tr><tr><td>Metro feeder (F)</td><td>65</td><td>4,533</td><td>20</td><td>19.2</td><td>70,242</td></tr><tr><td>Night (N)</td><td>2</td><td>53</td><td></td><td>30.2</td><td>2,966</td></tr></tbody></table></div>
+<p class="note">Headway is the time between buses: here, the median gap between departures from the first stop, 07:00 to 09:00, in the direction with more trips. Route groups follow the route number prefix (F for metro feeder, X for express, E for intercity, N for night). The full route table is in <a href="bus_routes_monday.csv">bus_routes_monday.csv</a>.</p>
+
+<h2>Streets where buses crowd together</h2>
+<img src="charts/bus_corridors_map.png" alt="Map of Dubai bus links coloured by buses per hour in the busiest hour, with metro and tram stations">
+<div class="scroll"><table class="t"><thead><tr><th>From stop</th><th>To stop</th><th>Buses in busiest hour</th><th>Hour</th><th>Routes</th><th>Buses a day</th></tr></thead><tbody><tr><td>Satwa, Masjid 2</td><td>Satwa, Post Office</td><td>53</td><td>07:00</td><td>15</td><td>812</td></tr><tr><td>Naif Intersection 1</td><td>Burj Nahar, Intersection 1</td><td>43</td><td>07:00</td><td>15</td><td>688</td></tr><tr><td>Burj Nahar, Intersection 2</td><td>Naif Intersection 2</td><td>42</td><td>09:00</td><td>15</td><td>658</td></tr><tr><td>Sharaf DG Metro Bus Stop 1-2</td><td>Nahda Street</td><td>42</td><td>21:00</td><td>15</td><td>574</td></tr><tr><td>Dubai Carmel School 1</td><td>Al Qusais, Public Transport Depot 1</td><td>41</td><td>20:00</td><td>7</td><td>525</td></tr><tr><td>Satwa, Masjid 1</td><td>Satwa, Clinic</td><td>40</td><td>21:00</td><td>11</td><td>624</td></tr><tr><td>Nahda Street</td><td>Raffa 2</td><td>40</td><td>20:00</td><td>15</td><td>574</td></tr><tr><td>Raffa 1</td><td>Rolla</td><td>39</td><td>17:00</td><td>15</td><td>576</td></tr><tr><td>Rolla</td><td>Sharaf DG Metro Bus Stop 1-1</td><td>38</td><td>17:00</td><td>15</td><td>576</td></tr><tr><td>Al Nahda 1, DEWA-1</td><td>Al Maaref Private School</td><td>35</td><td>20:00</td><td>6</td><td>485</td></tr><tr><td>Sharaf DG Metro Bus Stop 1-1</td><td>Four Point Sheraton Hotel1</td><td>32</td><td>17:00</td><td>13</td><td>481</td></tr><tr><td>Sharaf DG Metro Bus Stop 3-1</td><td>Sharaf DG Metro Bus Stop 1-2</td><td>32</td><td>20:00</td><td>12</td><td>433</td></tr><tr><td>Al Quoz, Al Khail Gate Entrance 1</td><td>Al Quoz, Al Khail Gate 1</td><td>32</td><td>20:00</td><td>5</td><td>394</td></tr><tr><td>Four Point Sheraton Hotel 2</td><td>Sharaf DG Metro Bus Stop 3-1</td><td>31</td><td>20:00</td><td>12</td><td>433</td></tr><tr><td>Hudheiba, Turnoff 2</td><td>Hoot, Eppco</td><td>30</td><td>08:00</td><td>7</td><td>449</td></tr></tbody></table></div>
+<p class="note">A link is the stretch between two consecutive stops in one direction. All routes using it are added together, and the busiest hour of the day is shown. Movements inside bus stations are left out. All 3,629 links are in <a href="bus_links_monday.csv">bus_links_monday.csv</a>.</p>
+
+<h2>Bus connections at metro stations</h2>
+<img src="charts/station_bus_access.png" alt="Metro stations with the fewest bus departures within 400 metres">
+<div class="scroll"><table class="t"><thead><tr><th>Metro station</th><th>Bus stops within 400 m</th><th>Bus routes</th><th>Of which feeders</th><th>Bus departures an hour, 07-09</th><th>Nearest bus stop (m)</th></tr></thead><tbody><tr><td>Dubai Healthcare City Metro Station</td><td>2</td><td>1</td><td>0</td><td>3</td><td>170</td></tr><tr><td>Energy Metro Station</td><td>1</td><td>1</td><td>1</td><td>3.5</td><td>86</td></tr><tr><td>National Paints Metro Station</td><td>1</td><td>1</td><td>1</td><td>3.5</td><td>40</td></tr><tr><td>Jumeirah Golf Estates Metro Station</td><td>1</td><td>1</td><td>1</td><td>5</td><td>78</td></tr><tr><td>Al Qiyadah Metro Station</td><td>2</td><td>1</td><td>0</td><td>6</td><td>171</td></tr><tr><td>Creek Metro Station</td><td>2</td><td>1</td><td>0</td><td>6</td><td>38</td></tr><tr><td>Al Fardan Exchange Metro Station</td><td>1</td><td>2</td><td>1</td><td>6.5</td><td>136</td></tr><tr><td>InsuranceMarket Metro station</td><td>2</td><td>3</td><td>2</td><td>7</td><td>24</td></tr><tr><td>Discovery Gardens Metro Station</td><td>2</td><td>2</td><td>2</td><td>7.5</td><td>25</td></tr><tr><td>EXPO Metro Station</td><td>1</td><td>2</td><td>1</td><td>7.5</td><td>25</td></tr></tbody></table></div>
+<p class="note">Distances are straight lines from the station platforms to bus stops, so real walking distances are longer. All 53 metro and 10 tram stations are in <a href="rail_station_bus_access.csv">rail_station_bus_access.csv</a>.</p>
+
+<h2>Data quality checks on the feed</h2>
+<div class="scroll"><table class="t"><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Service dates covered by the calendar</td><td>20250829 to 20251231</td></tr><tr><td>Holiday or special-day exceptions (calendar_dates.txt rows)</td><td>0</td></tr><tr><td>Two or more stops share exact coordinates</td><td>14</td></tr><tr><td>Bus trip faster than is plausible (shape and timetable disagree)</td><td>6</td></tr><tr><td>Calendar entry not used by any trip</td><td>5</td></tr><tr><td>Recommended feed_info field missing</td><td>4</td></tr><tr><td>Same rail station under different spellings</td><td>1</td></tr></tbody></table></div>
+<p class="note">Each item is listed with its ID in <a href="feed_issues_to_fix.csv">feed_issues_to_fix.csv</a>.</p>
+
+<h2>What this data cannot show</h2>
+<ul>
+<li>The feed is a timetable. It says nothing about how many people ride, how full vehicles are, or whether services ran on time. Ridership data (smart card taps) would be needed to judge whether frequencies match demand.</li>
+<li>It is a single snapshot valid from 29 August 2025 to 31 December 2025. Seasonal changes, such as summer or Ramadan timetables, are outside its window, and later timetable changes are not included.</li>
+<li>Walking distances are straight lines and ignore road crossings, footbridges and shade, which matter a great deal in Dubai's climate.</li>
+<li>Route groups are inferred from route numbers, and Monday to Thursday are treated as one day type because the feed gives them the same timetable.</li>
+</ul>
+
+<footer>
+Source: Roads and Transport Authority (RTA), Dubai, static GTFS feed published on Dubai's open data platform (Dubai Pulse) under the Dubai Open Data Licence; copy archived by the Mobility Database (feed mdb-3359), downloaded 18 December 2026. This is an independent analysis of the published timetable and does not describe actual operations or ridership. Code: Python and pandas, MIT licence. Generated 18 December 2026.
+</footer>
+</main>
+</body>
+</html>
